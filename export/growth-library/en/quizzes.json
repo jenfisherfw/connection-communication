@@ -1,0 +1,465 @@
+[
+ {
+  "id": "feedback-basics",
+  "area": "feedback",
+  "title": "Feedback Fundamentals",
+  "subtitle": "Do you know what makes feedback land?",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "A direct report missed a deadline for the second time. What is the strongest opening line?",
+    "options": [
+     "\"You are always late with deliverables.\"",
+     "\"The report was due Tuesday and came in Thursday. Can we talk about what got in the way?\"",
+     "\"I am sure you are busy, but this is getting frustrating.\"",
+     "\"Let's just make sure it does not happen again.\""
+    ],
+    "answer": 1,
+    "why": "It names a specific, observable fact, avoids labels like \"always,\" and invites their perspective before drawing conclusions."
+   },
+   {
+    "q": "The SBI model stands for:",
+    "options": [
+     "Situation, Behavior, Impact",
+     "Strength, Barrier, Improvement",
+     "Summary, Background, Insight",
+     "Specific, Brief, Immediate"
+    ],
+    "answer": 0,
+    "why": "Situation, Behavior, Impact keeps feedback grounded in what happened and why it mattered, not in judgments about the person."
+   },
+   {
+    "q": "When is feedback most effective?",
+    "options": [
+     "At the annual review",
+     "Close to the moment, in private",
+     "In the team meeting so everyone learns",
+     "Only when it is positive"
+    ],
+    "answer": 1,
+    "why": "Timely, private feedback is easier to connect to the event and protects dignity. Praise can be public; correction rarely should be."
+   }
+  ]
+ },
+ {
+  "id": "conflict-styles",
+  "area": "conflict",
+  "title": "Conflict Style Check",
+  "subtitle": "Spot the move that de escalates",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Two team leads are arguing in a meeting. Tension is rising. What do you do first?",
+    "options": [
+     "Pick the stronger argument and decide on the spot",
+     "Pause the discussion and schedule a focused conversation with both",
+     "Let them work it out; adults can handle it",
+     "Change the subject to the next agenda item"
+    ],
+    "answer": 1,
+    "why": "Pausing lowers the temperature and protects both people from losing face publicly, while still committing to resolve it."
+   },
+   {
+    "q": "Which question best uncovers the interest behind a position?",
+    "options": [
+     "\"Why are you being so difficult?\"",
+     "\"What would need to be true for this to work for you?\"",
+     "\"Can you just compromise?\"",
+     "\"Who else agrees with you?\""
+    ],
+    "answer": 1,
+    "why": "Interest based questions move people off fixed positions and toward what they actually need."
+   },
+   {
+    "q": "After a heated exchange, a repair attempt sounds like:",
+    "options": [
+     "\"Well, you started it.\"",
+     "\"Let's forget it happened.\"",
+     "\"I came in hot earlier. I want to understand your view better.\"",
+     "\"I was right, but I will let it go.\""
+    ],
+    "answer": 2,
+    "why": "Owning your part without conditions signals safety and makes it easier for the other person to re engage."
+   }
+  ]
+ },
+ {
+  "id": "listening-levels",
+  "area": "listening",
+  "title": "Levels of Listening",
+  "subtitle": "Are you listening to reply or to understand?",
+  "minutes": 2,
+  "xp": 30,
+  "questions": [
+   {
+    "q": "An employee says \"I'm fine, just tired.\" Their tone is flat. The best response is:",
+    "options": [
+     "\"Great, let's get started.\"",
+     "\"Get some sleep tonight!\"",
+     "\"You sound a bit flat today. Anything you want to share?\"",
+     "\"Everyone is tired.\""
+    ],
+    "answer": 2,
+    "why": "Reflecting what you notice, gently and without pressure, shows you are listening to more than the words."
+   },
+   {
+    "q": "Which is a reflective statement?",
+    "options": [
+     "\"Here's what I would do.\"",
+     "\"So the shifting priorities are making it hard to plan your week.\"",
+     "\"That happened to me too.\"",
+     "\"Have you tried a to do list?\""
+    ],
+    "answer": 1,
+    "why": "Reflecting back the core of what you heard confirms understanding before you move to solutions."
+   }
+  ]
+ },
+ {
+  "id": "trust-builders",
+  "area": "trust",
+  "title": "Psychological Safety",
+  "subtitle": "What builds or breaks trust on a team",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "A team member admits a mistake in standup. Your best response:",
+    "options": [
+     "\"How did that happen?\"",
+     "\"Thanks for flagging it early. What do you need to fix it?\"",
+     "\"Let's talk after.\"",
+     "Say nothing and move on"
+    ],
+    "answer": 1,
+    "why": "Thanking people for surfacing problems rewards candor, which is the foundation of psychological safety."
+   },
+   {
+    "q": "Which leader behavior most predicts team trust?",
+    "options": [
+     "Always having the answer",
+     "Following through on small commitments",
+     "Being the hardest worker",
+     "Keeping problems private"
+    ],
+    "answer": 1,
+    "why": "Trust is built in small moments. Doing what you said you would do, consistently, compounds over time."
+   }
+  ]
+ },
+ {
+  "id": "change-communication",
+  "area": "change",
+  "title": "Communicating Change",
+  "subtitle": "What people need to hear when things shift",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "You are announcing a new performance review process. What should come first?",
+    "options": [
+     "The new timeline and forms",
+     "Why the change is happening and what problem it solves",
+     "Reassurance that nothing will really change",
+     "Who made the decision"
+    ],
+    "answer": 1,
+    "why": "People resist what they do not understand. Leading with the why gives them a reason to engage with the what and the how."
+   },
+   {
+    "q": "Your team asks a question about the reorg that you cannot answer yet. The best response is:",
+    "options": [
+     "Make your best guess so they feel informed",
+     "\"I can't talk about that.\"",
+     "\"I don't know yet. I'll tell you by Friday what I learn, even if it's that we still don't know.\"",
+     "Change the subject"
+    ],
+    "answer": 2,
+    "why": "Honesty about uncertainty, paired with a specific follow up date, builds more trust than a confident guess that later proves wrong."
+   },
+   {
+    "q": "In the ADKAR model of change, what comes right after Awareness of the need for change?",
+    "options": [
+     "Ability",
+     "Desire to support it",
+     "Knowledge of how",
+     "Reinforcement"
+    ],
+    "answer": 1,
+    "why": "ADKAR runs Awareness, Desire, Knowledge, Ability, Reinforcement. Training people (Knowledge) before they want the change (Desire) rarely sticks."
+   },
+   {
+    "q": "Three weeks after a big change, people are quieter than usual and productivity has dipped. This most likely means:",
+    "options": [
+     "The change failed",
+     "People are in the normal transition dip and need support",
+     "You should reverse the decision",
+     "The team is not committed"
+    ],
+    "answer": 1,
+    "why": "A temporary dip is a normal part of transition. It is the moment to check in, name what people are letting go of, and celebrate early wins."
+   }
+  ]
+ },
+ {
+  "id": "positive-culture",
+  "area": "culture",
+  "title": "Building a Positive Culture",
+  "subtitle": "Culture is what leaders tolerate and repeat",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "What shapes team culture most?",
+    "options": [
+     "The values posted on the wall",
+     "What leaders do, reward, and tolerate every day",
+     "The annual engagement survey",
+     "Team offsites"
+    ],
+    "answer": 1,
+    "why": "Culture is built in daily moments. People watch what you do, what you praise, and what you let slide far more than what you say."
+   },
+   {
+    "q": "A project failed. Which first question builds a learning culture?",
+    "options": [
+     "\"Whose fault was this?\"",
+     "\"What did we learn, and what will we do differently?\"",
+     "\"Why didn't anyone flag this?\"",
+     "\"How do we explain this to leadership?\""
+    ],
+    "answer": 1,
+    "why": "Blame teaches people to hide problems. Learning questions teach them to surface problems early, which is where real performance comes from."
+   },
+   {
+    "q": "You want more candor on your team. What is the most powerful first move?",
+    "options": [
+     "Announce that everyone should speak up",
+     "Ask for feedback on yourself, then visibly act on it",
+     "Add an anonymous suggestion box",
+     "Require everyone to share one idea per meeting"
+    ],
+    "answer": 1,
+    "why": "When a leader asks for critique and then changes something because of it, the team learns that candor is safe and that it matters."
+   },
+   {
+    "q": "A high performer is consistently dismissive of colleagues. Leaving it alone signals:",
+    "options": [
+     "That results matter more than how we treat each other",
+     "Nothing, as long as targets are met",
+     "Trust in their judgment",
+     "That you are a hands off leader"
+    ],
+    "answer": 0,
+    "why": "The behavior a leader tolerates becomes the standard. Addressing it, privately and clearly, protects the culture everyone else is building."
+   }
+  ]
+ },
+ {
+  "id": "meeting-essentials",
+  "area": "meetings",
+  "title": "Meeting Essentials",
+  "subtitle": "Is this meeting worth everyone's time?",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Before sending a meeting invite, the first question to ask is:",
+    "options": [
+     "Who should attend?",
+     "Could this be solved without a meeting?",
+     "How long should it be?",
+     "Which room is free?"
+    ],
+    "answer": 1,
+    "why": "Many status updates and announcements work better in writing. Save live time for decisions, problem solving, and connection."
+   },
+   {
+    "q": "Which agenda item is strongest?",
+    "options": [
+     "\"Budget\"",
+     "\"Discuss Q3 budget\"",
+     "\"Decide which two Q3 projects to fund (decision needed)\"",
+     "\"Budget updates and other items\""
+    ],
+    "answer": 2,
+    "why": "Framing agenda items as questions or decisions tells people what to prepare and makes it obvious when the meeting is done."
+   },
+   {
+    "q": "Two people have done most of the talking. The best facilitation move is:",
+    "options": [
+     "Let it run; they clearly care",
+     "\"Let's hear from someone who hasn't spoken yet. Sam, what's your take?\"",
+     "End the meeting early",
+     "Cut the loudest person off"
+    ],
+    "answer": 1,
+    "why": "Inviting a specific quieter voice, warmly, balances the room without shaming anyone. Rounds and silent writing work well too."
+   },
+   {
+    "q": "What should every meeting end with?",
+    "options": [
+     "A thank you",
+     "Decisions made, owners, and deadlines, confirmed out loud",
+     "The date of the next meeting",
+     "A summary of everything discussed"
+    ],
+    "answer": 1,
+    "why": "Most meeting value is lost after the meeting. Naming who does what by when, and sending it in writing, turns talk into action."
+   }
+  ]
+ },
+ {
+  "id": "one-on-one-basics",
+  "area": "oneonones",
+  "title": "1:1 Fundamentals",
+  "subtitle": "The most important meeting on your calendar",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Whose meeting is a 1:1?",
+    "options": [
+     "The manager's, to get status updates",
+     "The direct report's, to raise what matters to them",
+     "HR's, for documentation",
+     "The team's"
+    ],
+    "answer": 1,
+    "why": "Let your report set most of the agenda. Status can go in a shared doc; the 1:1 is for their priorities, blockers, and growth."
+   },
+   {
+    "q": "You are slammed this week. What should you do with your 1:1s?",
+    "options": [
+     "Cancel them; your team will understand",
+     "Keep them, even if shorter",
+     "Move them all to Friday evening",
+     "Replace them with a team meeting"
+    ],
+    "answer": 1,
+    "why": "Repeatedly cancelled 1:1s tell people they are not a priority. A short 15 minute check in protects the relationship."
+   },
+   {
+    "q": "Which question opens up the most useful conversation?",
+    "options": [
+     "\"Everything good?\"",
+     "\"Any updates?\"",
+     "\"What's been the hardest part of your week?\"",
+     "\"Are you on track?\""
+    ],
+    "answer": 2,
+    "why": "Specific, open questions get past the reflexive \"all good\" and surface what people actually need help with."
+   },
+   {
+    "q": "How often should career growth come up in 1:1s?",
+    "options": [
+     "Only at annual reviews",
+     "Regularly, such as once a month or quarter",
+     "Only when they ask",
+     "Never; that is HR's job"
+    ],
+    "answer": 1,
+    "why": "People who feel their manager invests in their growth stay longer and do better work. Make it a recurring topic."
+   }
+  ]
+ },
+ {
+  "id": "digital-clarity",
+  "area": "digital",
+  "title": "Digital Communication",
+  "subtitle": "Clear and kind when nobody can see your face",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "You need to give constructive feedback to someone on your remote team. The best channel is:",
+    "options": [
+     "A quick chat message",
+     "An email with the details",
+     "A video call, followed by a short written recap",
+     "A comment in the shared doc"
+    ],
+    "answer": 2,
+    "why": "Text strips out tone, so feedback reads harsher than intended. Talk live, then confirm the agreed next steps in writing."
+   },
+   {
+    "q": "A manager sends \"Can we talk tomorrow?\" late at night with no context. The likely effect:",
+    "options": [
+     "None, it's efficient",
+     "The person worries all night",
+     "It shows urgency in a helpful way",
+     "It saves time"
+    ],
+    "answer": 1,
+    "why": "Vague messages from a manager create anxiety. Add context: \"Can we talk tomorrow about the client launch? Nothing urgent.\""
+   },
+   {
+    "q": "What is the strongest first line for a long email?",
+    "options": [
+     "\"Hope you're doing well!\"",
+     "\"As discussed in the meeting last week...\"",
+     "\"Decision needed by Friday: which vendor should we choose?\"",
+     "\"Just following up\""
+    ],
+    "answer": 2,
+    "why": "Put the ask and deadline first. Busy readers decide from the first line whether to act now or later."
+   },
+   {
+    "q": "Your team spans time zones. Which habit builds the most trust?",
+    "options": [
+     "Expecting replies within an hour",
+     "Scheduling messages for the recipient's working hours",
+     "Holding all meetings in your time zone",
+     "Using only email"
+    ],
+    "answer": 1,
+    "why": "Respecting people's off hours signals that you value their wellbeing, and it sets a norm the whole team can follow."
+   }
+  ]
+ },
+ {
+  "id": "leader-presence",
+  "area": "presence",
+  "title": "Presence & Presenting",
+  "subtitle": "How leaders land a message",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "You have five minutes at an all hands. How should you start?",
+    "options": [
+     "With your agenda",
+     "With the single most important point",
+     "With a long story",
+     "With an apology for running short on time"
+    ],
+    "answer": 1,
+    "why": "Lead with the headline. If people remember only one thing, make sure it is the thing that matters."
+   },
+   {
+    "q": "Someone asks a tough question you cannot fully answer in front of the group. The best response:",
+    "options": [
+     "Answer confidently anyway",
+     "\"Great question. Here's what I know, here's what I don't, and I'll follow up by Thursday.\"",
+     "\"Let's take that offline\" and move on",
+     "Ask someone else to answer"
+    ],
+    "answer": 1,
+    "why": "Honesty plus a specific follow up builds credibility. \"Let's take it offline\" without a commitment sounds like dodging."
+   },
+   {
+    "q": "What most affects whether people trust a leader's message?",
+    "options": [
+     "Polished slides",
+     "Consistency between what they say and what they do",
+     "A confident tone",
+     "Using data"
+    ],
+    "answer": 1,
+    "why": "People watch actions more than words. A message lands when it matches what they have seen you do."
+   }
+  ]
+ }
+]

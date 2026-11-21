@@ -1,0 +1,79 @@
+[
+ {
+  "id": "feedback",
+  "title": "Retroalimentación",
+  "tagline": "Clara, amable y específica",
+  "icon": "message-square",
+  "color": "#052864"
+ },
+ {
+  "id": "conflict",
+  "title": "Conflicto y reparación",
+  "tagline": "Calma primero, luego resuelve",
+  "icon": "git-merge",
+  "color": "#F2685A"
+ },
+ {
+  "id": "listening",
+  "title": "Escucha activa",
+  "tagline": "Escucha lo que no se dice",
+  "icon": "headphones",
+  "color": "#058F9D"
+ },
+ {
+  "id": "trust",
+  "title": "Confianza y conexión",
+  "tagline": "Crea seguridad en tu equipo",
+  "icon": "heart",
+  "color": "#8B5CF6"
+ },
+ {
+  "id": "recognition",
+  "title": "Reconocimiento",
+  "tagline": "Haz visible el buen trabajo",
+  "icon": "award",
+  "color": "#F5A524"
+ },
+ {
+  "id": "change",
+  "title": "Liderar el cambio",
+  "tagline": "Lleva a la gente contigo",
+  "icon": "trending-up",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "culture",
+  "title": "Cambios de cultura",
+  "tagline": "Da forma a cómo trabaja tu equipo",
+  "icon": "sun",
+  "color": "#E2487D"
+ },
+ {
+  "id": "meetings",
+  "title": "Reuniones eficaces",
+  "tagline": "Menos, más cortas, mejores",
+  "icon": "calendar",
+  "color": "#2E9E5B"
+ },
+ {
+  "id": "oneonones",
+  "title": "Reuniones 1:1 que importan",
+  "tagline": "Su reunión, no la tuya",
+  "icon": "users",
+  "color": "#9C3F96"
+ },
+ {
+  "id": "digital",
+  "title": "Comunicación digital",
+  "tagline": "Correo, chat y equipos remotos",
+  "icon": "send",
+  "color": "#0B8FB3"
+ },
+ {
+  "id": "presence",
+  "title": "Presencia y presentaciones",
+  "tagline": "Que tu mensaje llegue",
+  "icon": "volume-2",
+  "color": "#D9731A"
+ }
+]

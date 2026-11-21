@@ -1,0 +1,637 @@
+[
+ {
+  "id": "weekly-priorities",
+  "category": "time",
+  "icon": "target",
+  "minutes": 15,
+  "title": "Planificador de prioridades semanales",
+  "summary": "Elige los pocos resultados que más importan esta semana, decide a qué dirás que no y reserva el tiempo para lograrlos.",
+  "sections": [
+   {
+    "heading": "Cuándo usarlo",
+    "body": "Úsalo al inicio de cada semana, idealmente el viernes por la tarde o el lunes por la mañana antes de abrir tu correo. Toma unos 15 minutos y convierte una larga lista de pendientes en tres resultados claros, una breve lista de “esta semana no” y tiempo protegido en tu calendario."
+   },
+   {
+    "heading": "Cómo usarlo",
+    "bullets": [
+     "Escribe resultados, no tareas: “Propuesta de presupuesto enviada a finanzas”, no “Trabajar en el presupuesto”.",
+     "Detente en tres. Si todo es prioridad, nada lo es.",
+     "Para cada resultado, pregúntate: ¿qué pasa si se retrasa una semana? Quédate con los que tienen consecuencias reales.",
+     "Nombra al menos dos cosas que vas a rechazar, posponer o delegar para hacer espacio.",
+     "Reserva los bloques de tiempo ahora, mientras tu calendario aún tiene espacio, y trátalos como reuniones.",
+     "Comparte tus tres prioridades con tu jefe o tu equipo para que sepan dónde está tu enfoque."
+    ]
+   },
+   {
+    "heading": "Planificador semanal",
+    "template": "PRIORIDADES SEMANALES\nSemana del: [fecha]\n\nMIS 3 RESULTADOS PRINCIPALES\n1. [Resultado]\n   Terminado significa: [resultado concreto]\n   Por qué importa: [impacto]\n2. [Resultado]\n   Terminado significa: [resultado concreto]\n   Por qué importa: [impacto]\n3. [Resultado]\n   Terminado significa: [resultado concreto]\n   Por qué importa: [impacto]\n\nTIEMPO PARA MI GENTE\n• 1:1 esta semana: [nombres]\n• Alguien a quien reconocer: [nombre, qué hizo]\n\nESTA SEMANA NO (decir que no, posponer o delegar)\n• [Tema] → [rechazar / mover al (fecha) / dar a (nombre)]\n• [Tema] → [rechazar / mover al (fecha) / dar a (nombre)]\n\nBLOQUES DE TIEMPO PROTEGIDOS\n• [Día, hora]: [Resultado 1]\n• [Día, hora]: [Resultado 2]\n• [Día, hora]: [Resultado 3]\n\nREVISIÓN DEL VIERNES\n☐ Resultado 1 logrado\n☐ Resultado 2 logrado\n☐ Resultado 3 logrado\nQué se interpuso: [notas]\nQué cambiaré la próxima semana: [notas]"
+   },
+   {
+    "heading": "Decir que no con cuidado",
+    "template": "“Gracias por pensar en mí. Esta semana mi enfoque está en [prioridad], así que ahora no puedo hacerlo bien. Podría [ayudarte el (fecha) / sugerirte a (nombre) / darte 15 minutos de opinión]. ¿Te funciona?”"
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Hacer una lista de diez prioridades y llamarlas tres.",
+     "Bloquear tiempo pero cederlo a la primera solicitud que llega.",
+     "Olvidar el tiempo para tu gente, como los 1:1 y el coaching.",
+     "Saltarte la revisión del viernes y nunca aprender qué te sigue desviando."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "time-audit",
+  "category": "time",
+  "icon": "calendar",
+  "minutes": 30,
+  "title": "Auditoría de calendario y tiempo",
+  "summary": "Revisa una semana de tu calendario para decidir qué mantener, acortar, delegar o eliminar, y protege tiempo para concentrarte y para tu gente.",
+  "sections": [
+   {
+    "heading": "Cuándo usarlo",
+    "body": "Úsalo cuando tus días se sienten llenos pero tu trabajo importante no avanza, cuando haces la mayor parte de tu trabajo real fuera de horario, o una vez por trimestre para reiniciar. Abre el calendario de la semana pasada, o el de la próxima, y date 30 minutos sin interrupciones."
+   },
+   {
+    "heading": "Cómo usarlo",
+    "bullets": [
+     "Haz una lista de cada reunión recurrente y de todo bloque de más de 30 minutos.",
+     "Para cada una, pregúntate: ¿me necesita a mí?, ¿necesita durar tanto?, ¿necesita ser tan frecuente?",
+     "Marca cada una como Mantener, Acortar, Delegar o Eliminar. Con honestidad: casi todos los calendarios tienen al menos tres cosas que cambiar.",
+     "Suma tus horas en reuniones, en trabajo de concentración y con tu gente. Compáralo con lo que tu rol necesita.",
+     "Cambia una o dos cosas esta semana, avisa a las personas afectadas y revisa de nuevo en un mes."
+    ]
+   },
+   {
+    "heading": "Hoja de auditoría",
+    "template": "AUDITORÍA DE CALENDARIO\nSemana revisada: [fechas]\n\nCÓMO USÉ MIS HORAS\n• Reuniones: [horas]\n• Trabajo de concentración: [horas]\n• 1:1 y coaching: [horas]\n• Correo y chat: [horas]\n• Cómo me gustaría que fuera: [notas]\n\nREVISIÓN DE REUNIONES\n1. [Nombre de la reunión], [duración], [frecuencia]\n   ¿Me necesita? [sí / no]\n   Decisión: [Mantener / Acortar / Delegar / Eliminar]\n   Próximo paso: [qué haré, para cuándo]\n2. [Nombre de la reunión], [duración], [frecuencia]\n   ¿Me necesita? [sí / no]\n   Decisión: [Mantener / Acortar / Delegar / Eliminar]\n   Próximo paso: [qué haré, para cuándo]\n3. [Nombre de la reunión], [duración], [frecuencia]\n   ¿Me necesita? [sí / no]\n   Decisión: [Mantener / Acortar / Delegar / Eliminar]\n   Próximo paso: [qué haré, para cuándo]\n\nPROTEGER DE AQUÍ EN ADELANTE\n☐ Bloque de concentración: [días, horas]\n☐ 1:1 regulares con cada colaborador directo\n☐ Tiempo abierto para mi equipo: [día, hora]\n☐ Un margen entre reuniones seguidas\n☐ Franja sin reuniones: [día u hora]\n\nVOLVER A REVISAR EL: [fecha]"
+   },
+   {
+    "heading": "Mensaje para dejar una reunión",
+    "template": "“Hola, [nombre]. Estoy revisando mi calendario para enfocarme en [prioridad]. Para [reunión], creo que [nombre] podría representar a nuestro equipo, o yo podría ponerme al día con las notas. ¿Te parece bien? Con gusto vuelvo cuando [tema] esté en la agenda.”"
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Auditar solo las reuniones de otros y no las que tú diriges.",
+     "Eliminar primero los 1:1. El tiempo con tu gente suele ser el mejor uso de la hora de un líder.",
+     "Dejar reuniones sin avisar, lo que puede verse como desinterés.",
+     "Liberar tiempo y dejar que se vuelva a llenar sin un plan."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "delegation-planner",
+  "category": "time",
+  "icon": "share-2",
+  "minutes": 20,
+  "title": "Planificador de delegación",
+  "summary": "Planifica qué delegar, a quién, con cuánta autoridad y cómo harás seguimiento, para que el trabajo se haga y tu gente crezca.",
+  "sections": [
+   {
+    "heading": "Cuándo usarlo",
+    "body": "Úsalo cuando notes que eres el cuello de botella, cuando alguien de tu equipo esté listo para un reto, o antes de tomarte días libres. Delegar bien es entregar un resultado y la autoridad para lograrlo, no solo una lista de pasos."
+   },
+   {
+    "heading": "Elige el nivel de autoridad",
+    "bullets": [
+     "Nivel 1, Investígalo: reúne datos y tráemelos. Yo decido.",
+     "Nivel 2, Recomienda: trae opciones y tu recomendación. Yo decido.",
+     "Nivel 3, Decide tras consultar: cuéntame qué planeas hacer y adelante, salvo que yo objete.",
+     "Nivel 4, Hazlo y cuéntame después: actúa y luego mantenme informado.",
+     "Nivel 5, Es todo tuyo: no hace falta reportar, salvo que algo cambie."
+    ]
+   },
+   {
+    "heading": "Cómo usarlo",
+    "bullets": [
+     "Elige trabajo que otra persona pueda hacer al 80 por ciento de tu calidad, o trabajo que la ayude a crecer.",
+     "Asigna según habilidad, interés y carga actual. Pregunta antes de asignar.",
+     "Di el nivel de autoridad en voz alta para que nadie tenga que adivinar.",
+     "Acuerden cómo se ve el éxito y cuándo harán seguimiento, y luego da espacio entre cada revisión.",
+     "Empieza con menos autoridad en tareas nuevas y auméntala a medida que crece la confianza."
+    ]
+   },
+   {
+    "heading": "Plan de delegación",
+    "template": "PLAN DE DELEGACIÓN\n\nTAREA O RESULTADO: [qué debe lograrse]\nENTREGADO A: [nombre]\nPOR QUÉ ESTA PERSONA: [meta de desarrollo, fortaleza, interés]\n\nNIVEL DE AUTORIDAD (elige uno)\n☐ 1. Investígalo, yo decido\n☐ 2. Recomienda, yo decido\n☐ 3. Cuéntame tu plan y adelante\n☐ 4. Hazlo y cuéntame después\n☐ 5. Es todo tuyo\n\nEL ÉXITO SE VE ASÍ\n• [resultado]\n• [nivel de calidad o estándar]\n• Fecha límite: [fecha]\n\nLO QUE NECESITA\n• Recursos y accesos: [lista]\n• Personas a involucrar: [nombres]\n• Límites: [presupuesto, alcance, qué no cambiar]\n\nPUNTOS DE SEGUIMIENTO\n• [fecha]: [qué revisaremos]\n• [fecha]: [qué revisaremos]\n\nCÓMO LA APOYARÉ\n• Disponible para preguntas: [cómo y cuándo]\n• Daré el crédito así: [cómo]"
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Delegar solo el trabajo aburrido y quedarte con todas las decisiones interesantes.",
+     "No decir el nivel de autoridad y luego anular decisiones.",
+     "Hacer seguimiento tan seguido que se siente como vigilancia.",
+     "Retomar el trabajo la primera vez que se hace distinto a como tú lo harías."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "meeting-agenda",
+  "category": "meetings",
+  "icon": "clipboard",
+  "minutes": 10,
+  "title": "Plantilla de agenda de reunión",
+  "summary": "Arma una agenda que diga el propósito, plantee cada punto como un resultado con responsable y tiempo asignado, y cierre con próximos pasos claros.",
+  "sections": [
+   {
+    "heading": "Cuándo usarlo",
+    "body": "Úsalo en cualquier reunión que convoques, desde una reunión semanal de equipo hasta una sesión de trabajo puntual. Envíala al menos un día antes para que la gente se prepare, o decida que no hace falta que asista. Si no puedes escribir el propósito en una oración, quizás la reunión aún no esté lista."
+   },
+   {
+    "heading": "Cómo usarlo",
+    "bullets": [
+     "Escribe el propósito como el resultado que buscas: “Acordar el plan de contratación del T3”, no “Hablar de contratación”.",
+     "Plantea cada punto como una decisión, un aporte que necesitas o una actualización, y nombra quién lo dirige.",
+     "Pon primero los puntos que requieren decisión, cuando hay más energía.",
+     "Asigna un tiempo a cada punto y respétalo. Deja para después lo que se extienda.",
+     "Adjunta la lectura previa y pide que la lean antes, no durante, la reunión.",
+     "Reserva siempre los últimos 5 minutos para confirmar quién hace qué y para cuándo."
+    ]
+   },
+   {
+    "heading": "Agenda",
+    "template": "[NOMBRE DE LA REUNIÓN]\n[Fecha], [hora de inicio y fin], [lugar o enlace]\nParticipantes: [nombres]\n\nPROPÓSITO\nAl final de esta reunión habremos [resultado].\n\nLECTURA PREVIA (por favor, revisar antes)\n• [documento o enlace]\n\nAGENDA\n1. [Punto] ([minutos] min)\n   Dirige: [nombre]\n   Meta: ☐ Decidir ☐ Recibir aportes ☐ Informar\n   Resultado esperado: [cómo se ve terminado]\n2. [Punto] ([minutos] min)\n   Dirige: [nombre]\n   Meta: ☐ Decidir ☐ Recibir aportes ☐ Informar\n   Resultado esperado: [cómo se ve terminado]\n3. [Punto] ([minutos] min)\n   Dirige: [nombre]\n   Meta: ☐ Decidir ☐ Recibir aportes ☐ Informar\n   Resultado esperado: [cómo se ve terminado]\n\nPENDIENTES PARA DESPUÉS\n• [temas a tratar más adelante]\n\nÚLTIMOS 5 MINUTOS: QUIÉN HACE QUÉ Y PARA CUÁNDO\n• [Acción], [responsable], [fecha]\n• [Acción], [responsable], [fecha]\n• Decisiones tomadas: [lista]\n• Quién enviará el resumen: [nombre]"
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Puntos de agenda que son solo temas, como “Presupuesto”, así que nadie sabe qué se espera.",
+     "Invitar gente “por si acaso” en lugar de compartirle las notas.",
+     "Quedarse sin tiempo antes de las acciones, así que nada avanza.",
+     "Dejar que la voz más fuerte marque el ritmo. Invita por su nombre a quienes hablan menos."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "decision-meeting",
+  "category": "meetings",
+  "icon": "git-branch",
+  "minutes": 20,
+  "title": "Plantilla de reunión de decisión",
+  "summary": "Dirige una reunión que termine en una decisión clara, con opciones evaluadas, roles acordados, desacuerdos escuchados y un plan para comunicar el resultado.",
+  "sections": [
+   {
+    "heading": "Cuándo usarlo",
+    "body": "Úsalo cuando una decisión afecta a varias personas o equipos, cuando una decisión lleva varias reuniones estancada, o cuando hay desacuerdo. Completa la primera mitad antes de la reunión y compártela con los participantes, para que el tiempo juntos se use en evaluar opciones, no en explicarlas."
+   },
+   {
+    "heading": "Acuerden cómo se toma la decisión",
+    "bullets": [
+     "Decidir: una persona decide después de escuchar aportes. Rápido y claro.",
+     "Consultar: quien decide pide primero la opinión de personas concretas y luego decide.",
+     "Acordar: el grupo debe llegar a una opción que todos puedan apoyar. Más lento, pero genera compromiso.",
+     "Di al inicio qué enfoque usarán y quién decide."
+    ]
+   },
+   {
+    "heading": "Cómo dirigirla",
+    "bullets": [
+     "Empieza leyendo la pregunta de decisión en voz alta y verifica que todos la entiendan igual.",
+     "Acuerden los criterios antes de hablar de opciones, para que el debate se mantenga enfocado.",
+     "Pide las preocupaciones de forma directa: “¿Qué haría que esto fracase?”. Invita primero a quienes hablan menos.",
+     "Anota los desacuerdos en las notas. Discrepar y luego comprometerse es sano.",
+     "Si la decisión toca desempeño, conducta, salario o temas legales, involucra a Recursos Humanos antes de la reunión."
+    ]
+   },
+   {
+    "heading": "Plantilla de decisión",
+    "template": "REUNIÓN DE DECISIÓN\n[Fecha], [hora], [lugar o enlace]\n\nLA DECISIÓN\nNecesitamos decidir: [una pregunta clara]\nDecidir para el: [fecha]\nPor qué ahora: [contexto, costo de esperar]\n\nQUIÉN DECIDE Y CÓMO\nDecide: [nombre]\nEnfoque: ☐ Decidir ☐ Consultar ☐ Acordar\nAportes de: [nombres]\nSe mantiene informados a: [nombres o grupos]\n\nCRITERIOS (lo que debe lograr una buena opción)\n1. [criterio]\n2. [criterio]\n3. [criterio]\n\nOPCIONES\nA. [opción]\n   A favor: [lista]\n   En contra y riesgos: [lista]\nB. [opción]\n   A favor: [lista]\n   En contra y riesgos: [lista]\nC. [opción]\n   A favor: [lista]\n   En contra y riesgos: [lista]\n\nDECISIÓN\nElegimos: [opción]\nPorque: [razón, ligada a los criterios]\n\nDESACUERDOS Y PREOCUPACIONES\n• [nombre o rol]: [preocupación], cómo la atenderemos: [paso]\n\nCÓMO LO COMUNICAREMOS\n• Quién debe saberlo: [personas o equipos]\n• Quién se lo dirá: [nombre]\n• Cómo y cuándo: [canal, fecha]\n• Mensaje clave: [una o dos oraciones]\n\nPRÓXIMOS PASOS\n☐ [Acción], [responsable], [fecha]\n☐ [Acción], [responsable], [fecha]\nRevisar de nuevo el: [fecha, si hace falta]"
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Terminar sin decir la decisión en voz alta, y que cada quien se lleve una versión distinta.",
+     "Pedir aportes sobre una decisión que ya está tomada. Deja claro qué está abierto.",
+     "Tomar el silencio como acuerdo.",
+     "Olvidar avisar a las personas afectadas, que luego se enteran por terceros."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "meeting-recap",
+  "category": "meetings",
+  "icon": "send",
+  "minutes": 10,
+  "title": "Plantilla de correo de resumen de reunión",
+  "summary": "Envía un resumen breve en menos de una hora para que todos salgan con las mismas decisiones, responsables y fechas.",
+  "sections": [
+   {
+    "heading": "Cuándo usarla",
+    "body": "Úsala después de cualquier reunión en la que se haya decidido, asignado o dejado algo pendiente. Un resumen convierte una buena conversación en compromisos compartidos, da una visión clara a quienes no asistieron y te ahorra la conversación de “Yo pensaba que habíamos acordado…” dos semanas después."
+   },
+   {
+    "heading": "Cómo usarla",
+    "bullets": [
+     "Envíalo en menos de una hora, mientras todo está fresco y la gente aún puede corregirte.",
+     "Empieza por las decisiones. La mayoría solo necesita saber qué cambió.",
+     "Da a cada acción una sola persona responsable y una fecha real, no “cuanto antes” ni “la próxima semana”.",
+     "Anota las preguntas abiertas con la persona que buscará la respuesta.",
+     "Que sea lo bastante breve para leerlo en el teléfono en menos de un minuto.",
+     "Pide que respondan antes de una hora concreta si algo está mal o falta."
+    ]
+   },
+   {
+    "heading": "Plantilla de correo de resumen",
+    "template": "Asunto: Resumen: [nombre de la reunión], [fecha]\n\nHola a todos:\n\nGracias por su tiempo hoy. Esto es lo que acordamos.\n\nDecisiones\n• [Decisión 1]\n• [Decisión 2]\n\nAcciones\n1. [Tarea]: [responsable], antes del [fecha]\n2. [Tarea]: [responsable], antes del [fecha]\n3. [Tarea]: [responsable], antes del [fecha]\n\nPreguntas abiertas\n• [Pregunta]: [quién lo averiguará], antes del [fecha]\n\nPróxima reunión\n[Fecha y hora], [lugar o enlace]\nEnfoque: [tema principal]\n\nSi omití o expresé mal algo, respondan antes de las [hora] para corregirlo.\n\nGracias,\n[Tu nombre]"
+   },
+   {
+    "heading": "Ejemplo",
+    "body": "Decisiones: lanzaremos la nueva lista de bienvenida el 3 de marzo. Acciones: 1. Añadir los pasos de TI a la lista: Priya, antes del 21 de febrero. 2. Informar a los líderes de equipo: Marcus, antes del 26 de febrero. Preguntas abiertas: ¿nómina necesita un formulario nuevo? Dana lo confirmará antes del 20 de febrero. Próxima reunión: 27 de febrero, 10:00, sala B."
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Escribir un acta de quién dijo qué en lugar de lo que se decidió.",
+     "Asignar tareas a “el equipo”, lo que significa que nadie las asume.",
+     "Esperar al día siguiente, cuando los detalles ya se han olvidado.",
+     "Esconder las decisiones bajo un largo párrafo de resumen."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "one-on-one-template",
+  "category": "conversations",
+  "icon": "users",
+  "minutes": 15,
+  "title": "Plantilla para reuniones 1:1",
+  "summary": "Lleva reuniones uno a uno regulares que pongan primero su agenda y terminen con compromisos claros de ambas partes.",
+  "sections": [
+   {
+    "heading": "Cuándo usarla",
+    "body": "Úsala en tus reuniones uno a uno regulares con cada persona a tu cargo, cada semana o cada dos semanas. Este tiempo es suyo: es donde escuchas lo que de verdad está pasando, quitas obstáculos y apoyas su desarrollo. Las actualizaciones de estado pueden ir en otro lugar."
+   },
+   {
+    "heading": "Cómo usarla",
+    "bullets": [
+     "Comparte la plantilla con antelación e invítale a añadir sus temas primero.",
+     "Empieza por su agenda, aunque la tuya parezca urgente. Tus temas van al final.",
+     "Pregunta “¿Cómo puedo ayudarte?” y espera. El silencio le da espacio para pensar.",
+     "Pide retroalimentación sobre ti, no solo la des. Agradécela cuando llegue.",
+     "Anota los compromisos de ambos y revísalos la próxima vez.",
+     "Protege ese tiempo. Si tienes que moverlo, reprográmalo en lugar de cancelarlo."
+    ]
+   },
+   {
+    "heading": "Plantilla de agenda 1:1",
+    "template": "1:1: [su nombre] y [tu nombre]\nFecha: [fecha]\n\n1. Sus temas (primero)\n• [Tema]\n• [Tema]\n\n2. Logros desde la última vez\n• [Lo que salió bien]\n\n3. Retos\n• [Lo que cuesta o está bloqueado]\n\n4. ¿Cómo puedo ayudarte?\n• [Apoyo, decisión u obstáculo que quitar]\n\n5. Desarrollo\n• [Habilidad, meta u oportunidad en la que trabaja]\n\n6. Retroalimentación en ambos sentidos\n• Para esa persona: [una observación específica]\n• Para mí: “¿Qué podría hacer diferente?”\n\n7. Compromisos\n☐ Esa persona: [acción], antes del [fecha]\n☐ Yo: [acción], antes del [fecha]"
+   },
+   {
+    "heading": "Formato de notas continuas",
+    "body": "Mantén un documento compartido por persona, con la reunión más reciente arriba. Con el tiempo se convierte en un registro de sus logros y su crecimiento, lo que hace las evaluaciones más fáciles y justas.",
+    "template": "[Fecha]\nSus temas: [notas]\nLogros: [notas]\nRetos: [notas]\nAyuda necesaria: [notas]\nDesarrollo: [notas]\nRetroalimentación: [notas]\nCompromisos:\n☐ [Responsable]: [acción], antes del [fecha]\nPendiente: [temas abiertos para la próxima vez]\n\n[Fecha anterior]\n..."
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Convertir la 1:1 en una reunión de estado de proyectos.",
+     "Hablar tú la mayor parte del tiempo.",
+     "Cancelar cada vez que hay mucho trabajo, lo que indica que no es una prioridad.",
+     "Guardar la retroalimentación para la evaluación anual en lugar de darla en el momento."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "feedback-planner",
+  "category": "conversations",
+  "icon": "message-square",
+  "minutes": 10,
+  "title": "Planificador de conversaciones de retroalimentación",
+  "summary": "Planifica una retroalimentación específica y justa en diez minutos para que la conversación se centre en lo que pasó y en lo que sigue.",
+  "sections": [
+   {
+    "heading": "Cuándo usarla",
+    "body": "Úsala antes de dar una retroalimentación importante, ya sea un reconocimiento que quieres que llegue bien o un cambio que necesitas pedir. Planificar te ayuda a ser específico, mantener la calma y la curiosidad en lugar de ser vago o apresurado. Si el tema es un problema continuo de desempeño o de conducta, habla con RR. HH. antes de la conversación y sigue el proceso de tu empresa."
+   },
+   {
+    "heading": "Cómo usarla",
+    "bullets": [
+     "Elige un momento. Un ejemplo claro vale más que una lista de quejas.",
+     "Describe lo que viste u oíste, no tu suposición sobre sus motivos.",
+     "Explica el impacto en el trabajo, el equipo o los clientes.",
+     "Empieza con una pregunta y escucha antes de proponer una solución.",
+     "Acuerden cómo se ve un buen resultado a partir de ahora y fija una fecha de seguimiento.",
+     "Hazlo pronto, en privado y cuando ambos tengan tiempo para hablar."
+    ]
+   },
+   {
+    "heading": "Planificador de retroalimentación",
+    "template": "Retroalimentación para: [nombre]\nFecha para hablar: [fecha]\n\n1. El momento\nCuándo: [fecha, reunión o tarea]\n\n2. Lo que observé\n[Solo hechos: lo que dijo o hizo]\n\n3. El impacto\n[Efecto en el trabajo, el equipo o los clientes]\n\n4. Pregunta inicial\n“[¿Cómo sentiste que salió?]”\n\n5. Expectativa a partir de ahora\n[Cómo se ve un buen resultado la próxima vez]\n\n6. Seguimiento\nRevisar el: [fecha]\n☐ Anoté lo que acordamos\n☐ Reconocí el cambio cuando lo vi\n\nConsulta con RR. HH.\n☐ ¿Es parte de un problema continuo de desempeño o conducta? Si es así, habla primero con RR. HH."
+   },
+   {
+    "heading": "Ejemplo",
+    "body": "Momento: la llamada con el cliente del martes. Observación: interrumpiste al cliente tres veces mientras explicaba su preocupación. Impacto: dejó de dar detalles y terminamos sin saber qué necesita. Pregunta inicial: “¿Cómo crees que fue la llamada?” A partir de ahora: deja que el cliente termine y resume lo que oíste antes de responder. Seguimiento: después de la llamada del viernes."
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Usar palabras como “siempre” y “nunca”, que invitan a discutir.",
+     "Esconder el mensaje real entre dos elogios.",
+     "Esperar semanas, hasta que el momento es difícil de recordar.",
+     "Saltarte el seguimiento, así que nada cambia."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "recognition-note",
+  "category": "team",
+  "icon": "award",
+  "minutes": 5,
+  "title": "Plantilla de nota de reconocimiento",
+  "summary": "Escribe un agradecimiento específico que nombre lo que alguien hizo, por qué importó y la fortaleza que demostró.",
+  "sections": [
+   {
+    "heading": "Cuándo usarla",
+    "body": "Úsala cada vez que el esfuerzo de alguien marque la diferencia: un proyecto entregado, un cliente recuperado, un compañero ayudado o un hábito discreto que mantiene al equipo funcionando. El reconocimiento específico dice a las personas qué seguir haciendo. Un “buen trabajo” genérico se olvida antes del almuerzo."
+   },
+   {
+    "heading": "Cómo usarla",
+    "bullets": [
+     "Envíala pronto, idealmente uno o dos días después de lo que hizo.",
+     "Nombra la acción exacta, no solo el resultado.",
+     "Conéctala con el impacto en los clientes, el equipo o el objetivo.",
+     "Nombra la cualidad que demostró, como cuidado, valentía o buen criterio.",
+     "Pregunta a cada persona cómo le gusta que la reconozcan. A algunas les encanta un reconocimiento público; otras prefieren mucho más una nota privada."
+    ]
+   },
+   {
+    "heading": "Plantilla de nota de reconocimiento",
+    "template": "Hola, [nombre]:\n\nQuiero darte las gracias por [lo que hizo, de forma específica].\n\nGracias a eso, [el impacto en el equipo, el cliente o el objetivo].\n\nDemostró verdadero [cualidad, como cuidado, iniciativa o claridad], y no pasó desapercibido.\n\nGracias,\n[Tu nombre]"
+   },
+   {
+    "heading": "Ejemplo de reconocimiento público",
+    "template": "Un reconocimiento para [nombre] por [lo que hizo].\n\nGracias a eso, [el impacto].\n\nEs un gran ejemplo de [cualidad o valor del equipo]. ¡Gracias, [nombre]!"
+   },
+   {
+    "heading": "Ejemplo de reconocimiento privado",
+    "body": "Hola, Sam: gracias por mantener la calma y guiar al nuevo proveedor por nuestro proceso paso a paso el lunes. Gracias a eso, su primera entrega llegó a tiempo y sin errores. Demostró verdadera paciencia y claridad. Lo noté y te lo agradezco."
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Elogiar solo los resultados y nunca el esfuerzo o la conducta detrás de ellos.",
+     "Reconocer siempre a las mismas personas mientras otras pasan desapercibidas.",
+     "Mezclar el reconocimiento con una petición o una corrección.",
+     "Poner a alguien en un foco público que no quería."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "change-announcement-checklist",
+  "category": "change",
+  "icon": "check-square",
+  "minutes": 20,
+  "title": "Lista para anunciar un cambio",
+  "summary": "Planifica qué decir antes, durante y después de anunciar un cambio para que las personas lo escuchen con claridad, a tiempo y más de una vez.",
+  "sections": [
+   {
+    "heading": "Cuándo usarla",
+    "body": "Úsala cada vez que un cambio vaya a afectar la forma de trabajar de tu equipo: un proceso nuevo, una reorganización, una herramienta nueva, un cambio de prioridades o de liderazgo. Complétala unos días antes del anuncio y tenla a mano hasta terminar el último seguimiento."
+   },
+   {
+    "heading": "Cómo usarla",
+    "bullets": [
+     "Escribe el porqué en dos frases antes que cualquier otra cosa.",
+     "Sé honesto sobre lo que aún no sabes y di cuándo lo sabrás.",
+     "Informa primero a los gerentes para que puedan responder a sus equipos.",
+     "Planifica repetir el mensaje al menos tres veces, en más de un canal.",
+     "Agenda ahora las fechas de seguimiento, no después."
+    ]
+   },
+   {
+    "heading": "Lista",
+    "template": "LISTA PARA ANUNCIAR UN CAMBIO\nCambio: [nombre del cambio]\nFecha del anuncio: [fecha]\n\nANTES\n☐ Por qué lo hacemos: [dos frases]\n☐ Qué cambia: [lista]\n☐ Qué se mantiene igual: [lista]\n☐ Qué aún no sabemos: [lista, y cuándo lo sabremos]\n☐ Quién se entera primero: [gerentes, socios clave]\n☐ Reunión con gerentes: [fecha]\n☐ Mensajes clave compartidos con gerentes\n☐ Preguntas probables y respuestas preparadas\n☐ Todo lo relativo a empleos, salario o roles revisado con RR. HH.\n\nDURANTE\n☐ Canal principal: [reunión, llamada, correo]\n☐ Empieza con el porqué, luego el qué\n☐ Menciona lo que se mantiene igual\n☐ Di lo que aún no se sabe\n☐ Invita a preguntar: [cómo y dónde]\n☐ Comparte los próximos pasos y fechas\n\nDESPUÉS\n☐ Resumen escrito enviado: [fecha]\n☐ Repetir en: [reunión de equipo, chat, reuniones 1:1]\n☐ Registro de preguntas: [dónde]\n☐ Seguimiento 1: [fecha]\n☐ Seguimiento 2: [fecha]\n☐ Respuestas a preguntas abiertas compartidas: [fecha]"
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Empezar por el qué y saltarse el porqué.",
+     "Dejar que los equipos se enteren antes que sus gerentes.",
+     "Anunciarlo una sola vez y suponer que todos lo entendieron.",
+     "Adivinar respuestas en lugar de decir “todavía no lo sé”."
+    ]
+   },
+   {
+    "heading": "Una nota sobre decisiones de personal",
+    "body": "Si el cambio implica despidos, eliminación de puestos, salario u otros temas de empleo, trabaja con RR. HH. antes de decir nada. RR. HH. define el plan, el momento y las palabras para esas conversaciones. Tu papel es comunicar con cuidado y orientar a las personas hacia el apoyo adecuado."
+   }
+  ]
+ },
+ {
+  "id": "stakeholder-map",
+  "category": "change",
+  "icon": "map",
+  "minutes": 20,
+  "title": "Mapa de partes interesadas",
+  "summary": "Identifica a quién afecta un cambio, qué le importa a cada persona y qué conversación tener con ella y cuándo.",
+  "sections": [
+   {
+    "heading": "Cuándo usarlo",
+    "body": "Úsalo al inicio de cualquier cambio o proyecto que vaya más allá de tu propio equipo. Hacer el mapa temprano te ayuda a evitar sorpresas, encontrar apoyo y hablar con las personas adecuadas en el orden adecuado."
+   },
+   {
+    "heading": "Cómo usarlo",
+    "bullets": [
+     "Anota a todas las personas afectadas, incluso a quienes lo sentirán de forma indirecta.",
+     "Califica la influencia y el impacto como alto, medio o bajo para cada persona o grupo.",
+     "Escribe lo que les importa con sus palabras, no con las tuyas.",
+     "Habla primero con quienes tienen alta influencia y alto impacto.",
+     "Actualiza el mapa después de cada conversación; las inquietudes cambian."
+    ]
+   },
+   {
+    "heading": "Mapa de partes interesadas",
+    "template": "MAPA DE PARTES INTERESADAS\nCambio: [nombre del cambio]\nActualizado: [fecha]\n\n1. Persona o grupo: [nombre]\n• Influencia: [alta, media, baja]\n• Impacto en ellos: [alto, medio, bajo]\n• Lo que les importa: [metas, carga de trabajo, clientes]\n• Inquietudes probables: [qué les puede preocupar]\n• Conversación: [informar, pedir opinión, colaborar]\n• Cuándo y cómo: [fecha, 1:1, reunión, correo]\n• Responsable: [quién habla con ellos]\n\n2. Persona o grupo: [nombre]\n• Influencia: [alta, media, baja]\n• Impacto en ellos: [alto, medio, bajo]\n• Lo que les importa: [ ]\n• Inquietudes probables: [ ]\n• Conversación: [ ]\n• Cuándo y cómo: [ ]\n• Responsable: [ ]\n\n(Copia el bloque para cada persona o grupo.)"
+   },
+   {
+    "heading": "Cómo elegir la conversación",
+    "bullets": [
+     "Alta influencia, alto impacto: colabora desde el principio y diseñen el plan juntos.",
+     "Alta influencia, bajo impacto: mantenlos informados y pide su apoyo.",
+     "Baja influencia, alto impacto: escucha con atención y conversa con frecuencia.",
+     "Baja influencia, bajo impacto: comparte novedades claras en los momentos clave."
+    ]
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Incluir solo a los altos cargos y olvidar a la primera línea.",
+     "Suponer que conoces las inquietudes de alguien sin preguntar.",
+     "Llenar el mapa una vez y no volver a mirarlo."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hard-conversation-prep",
+  "category": "conversations",
+  "icon": "shield",
+  "minutes": 20,
+  "title": "Hoja de preparación para conversaciones difíciles",
+  "summary": "Prepárate para una conversación difícil y mantente claro, tranquilo y justo cuando las emociones suban.",
+  "sections": [
+   {
+    "heading": "Cuándo usarla",
+    "body": "Úsala antes de una conversación que te tienta evitar: contradecir a un colega, abordar tensiones en el equipo, decir que no a una petición o dar una noticia que no gustará. Veinte minutos de preparación te ayudan a separar hechos de sentimientos y a elegir tus palabras antes de sentir la presión."
+   },
+   {
+    "heading": "Cómo usarla",
+    "bullets": [
+     "Escribe tu objetivo para la otra persona y para ti. Si no puedes nombrar ambos, espera.",
+     "Separa lo que cualquiera podría comprobar de la historia que te estás contando.",
+     "Escribe tu frase de apertura palabra por palabra. La primera frase es la más difícil.",
+     "Prevé dos o tres reacciones probables y mantén la calma en tus respuestas.",
+     "Ten claro qué no se negocia antes de entrar.",
+     "Termina con un siguiente paso claro, aunque sea “pensémoslo y hablamos el jueves”."
+    ]
+   },
+   {
+    "heading": "Hoja de preparación",
+    "template": "Conversación con: [nombre]\nCuándo y dónde: [momento y lugar privados]\n\n1. Mi objetivo\nPara la otra persona: [lo que espero que gane]\nPara mí: [lo que necesito]\nPara ambos: [la relación que quiero después]\n\n2. Hechos frente a mi historia\nHechos: [lo que pasó, comprobable]\nMi historia: [lo que estoy suponiendo]\n\n3. Frase de apertura\n“[Quiero hablar de … porque …]”\n\n4. Reacciones probables y mi respuesta\n• Si [reacciona así], yo [responderé así]\n• Si [reacciona así], yo [responderé así]\n\n5. No negociable\n[Lo que no va a cambiar]\n\n6. Siguiente paso\n[Acción, responsable, fecha]\n\nConsulta con RR. HH.\n☐ Habla primero con RR. HH. si se trata de desempeño, conducta, acoso, seguridad o un tema legal."
+   },
+   {
+    "heading": "Cuándo debe intervenir RR. HH.",
+    "body": "Esta hoja te ayuda a comunicar, no a tomar decisiones de RR. HH. Habla con RR. HH. y sigue la política de la empresa antes de la conversación si afecta a problemas continuos de desempeño, posibles medidas disciplinarias, mala conducta, acoso o discriminación, seguridad, salud o adaptaciones, o cualquier cosa con riesgo legal. Si alguien comparte algo grave durante la charla, escucha, no prometas confidencialidad y llévalo a RR. HH. ese mismo día."
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Empezar con charla trivial que retrasa el tema real y aumenta la ansiedad.",
+     "Tratar tu historia como un hecho y defenderla.",
+     "Llenar cada silencio en lugar de dejar que la otra persona piense.",
+     "Terminar sin un siguiente paso acordado."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "new-hire-30-60-90",
+  "category": "team",
+  "icon": "calendar",
+  "minutes": 25,
+  "title": "Plan de 30, 60 y 90 días para una nueva persona",
+  "summary": "Da una buena bienvenida a una nueva persona del equipo y usa conversaciones a los 30, 60 y 90 días para generar confianza y expectativas claras.",
+  "sections": [
+   {
+    "heading": "Cuándo usarlo",
+    "body": "Úsalo antes de que la persona empiece y durante sus primeros tres meses. Sirve para nuevas contrataciones y para quienes llegan a tu equipo desde otra área de la empresa."
+   },
+   {
+    "heading": "Cómo usarlo",
+    "bullets": [
+     "Comparte el plan el primer día para que sepa qué esperar.",
+     "Agenda las tres conversaciones durante la primera semana.",
+     "Pregunta más de lo que dices; su mirada nueva es valiosa.",
+     "Escribe cómo se ve el éxito y revísenlo juntos.",
+     "Si surgen dudas sobre desempeño o conducta, habla pronto con RR. HH."
+    ]
+   },
+   {
+    "heading": "Bienvenida en la primera semana",
+    "template": "BIENVENIDA EN LA PRIMERA SEMANA\nNombre: [nombre]  Fecha de inicio: [fecha]\n\n☐ Equipo, accesos y contraseñas listos antes del primer día\n☐ Mensaje de bienvenida enviado al equipo\n☐ Almuerzo o café del primer día: [con quién]\n☐ Compañero de apoyo asignado: [nombre]\n☐ Reunión 1:1 para hablar del rol, las metas y este plan\n☐ Presentaciones a personas clave: [nombres]\n☐ Primera tarea pequeña para esta semana: [tarea]\n☐ Conversaciones de 30, 60 y 90 días agendadas"
+   },
+   {
+    "heading": "Conversaciones de seguimiento",
+    "template": "DÍA 30: APRENDER\n• ¿Qué te ha sorprendido hasta ahora?\n• ¿Qué tienes más claro y qué sigue siendo confuso?\n• ¿Quién te ha ayudado más? ¿A quién deberías conocer ahora?\n• ¿Cómo prefieres recibir comentarios?\nEl éxito se ve así: [conoce al equipo, las herramientas y las prioridades]\n\nDÍA 60: APORTAR\n• ¿De qué te sientes más orgulloso hasta ahora?\n• ¿Dónde te sientes atascado o frenado?\n• ¿Qué cambiarías si pudieras?\n• ¿Qué apoyo necesitas de mí?\nEl éxito se ve así: [asume tareas con poca guía]\n\nDÍA 90: ASUMIR\n• ¿Qué estás listo para asumir por completo?\n• ¿Qué metas quieres para el próximo trimestre?\n• ¿Cómo va el trabajo conmigo? ¿Qué debería hacer diferente?\n• ¿Te sientes parte del equipo?\nEl éxito se ve así: [trabaja con autonomía, construye relaciones]\n\nNotas y próximos pasos: [ ]"
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Convertir la primera semana en un montón de lecturas sin contacto con personas.",
+     "Saltarse las conversaciones cuando todo parece ir bien.",
+     "Esperar al día 90 para decir que las expectativas no estaban claras."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "team-communication-charter",
+  "category": "team",
+  "icon": "message-square",
+  "minutes": 30,
+  "title": "Acuerdo de comunicación del equipo",
+  "summary": "Acuerden en equipo qué canal usar para cada cosa, en cuánto tiempo responder y cómo señalar lo urgente.",
+  "sections": [
+   {
+    "heading": "Cuándo usarlo",
+    "body": "Úsalo cuando los mensajes se pierden, las personas sienten que deben responder a cualquier hora o el equipo es nuevo, está creciendo o trabaja desde distintos lugares. Constrúyanlo juntos en una reunión y revísenlo cada pocos meses."
+   },
+   {
+    "heading": "Cómo usarlo",
+    "bullets": [
+     "Redáctenlo juntos; las normas que las personas ayudan a escribir son las que se cumplen.",
+     "Mantenlo en una página para que sea fácil de recordar.",
+     "Da el ejemplo, sobre todo con las normas fuera del horario.",
+     "Compártelo con cada persona nueva en su primera semana.",
+     "Revísenlo cada trimestre y cambien lo que no funcione."
+    ]
+   },
+   {
+    "heading": "Acuerdo",
+    "template": "ACUERDO DE COMUNICACIÓN DEL EQUIPO\nEquipo: [nombre]  Acordado el: [fecha]\n\nQUÉ CANAL PARA QUÉ\n• Chat: [preguntas rápidas, novedades del día]\n• Correo: [socios externos, comunicaciones formales]\n• Reuniones: [decisiones, planificación, temas delicados]\n• Llamadas: [todo lo urgente o fácil de malinterpretar]\n\nTIEMPOS DE RESPUESTA\n• Chat: [en menos de 4 horas laborables]\n• Correo: [en menos de 1 día laborable]\n• Urgente: [en menos de 1 hora]\n\nFUERA DEL HORARIO\n• Horario de trabajo: [horas y zonas horarias]\n• Mensajes fuera del horario: [no se espera respuesta hasta el siguiente día laborable]\n• Usar envío programado cuando se pueda: [sí o no]\n\nDECISIONES\n• Dónde las registramos: [documento compartido, canal, herramienta]\n• Quién las registra: [responsable de la reunión]\n• Cómo las compartimos: [resumen en menos de 1 día]\n\nTEMAS URGENTES\n• Qué es urgente: [impacto en clientes, seguridad, plazo hoy]\n• Cómo señalarlo: [llamar y luego escribir con “URGENTE”]\n• A quién contactar si no estoy: [nombre]\n\nFecha de revisión: [fecha]"
+   },
+   {
+    "heading": "Preguntas para conversar juntos",
+    "bullets": [
+     "¿Qué hábitos con los mensajes nos ayudan y cuáles nos agotan?",
+     "¿Cuándo se nos pasó algo importante y por qué?",
+     "¿Qué significa de verdad “urgente” en nuestro trabajo?",
+     "¿Qué necesita cada uno para proteger su tiempo de concentración?"
+    ]
+   },
+   {
+    "heading": "Una nota sobre seguridad y conducta",
+    "body": "Este acuerdo trata la comunicación del día a día. Los temas de seguridad, acoso y conducta siguen la política de la empresa y se llevan a RR. HH. o al contacto adecuado, no a un hilo del chat del equipo."
+   }
+  ]
+ },
+ {
+  "id": "weekly-team-update",
+  "category": "team",
+  "icon": "send",
+  "minutes": 15,
+  "title": "Plantilla de novedades semanales del equipo",
+  "summary": "Envía una nota semanal breve que celebre los logros, mantenga claras las prioridades y saque a la luz los obstáculos a tiempo.",
+  "sections": [
+   {
+    "heading": "Cuándo usarla",
+    "body": "Úsala a la misma hora cada semana, por ejemplo el viernes por la tarde o el lunes por la mañana. Unas novedades breves y constantes reducen las reuniones de seguimiento y ayudan a quien se perdió una conversación a estar al día."
+   },
+   {
+    "heading": "Cómo usarla",
+    "bullets": [
+     "Hazla tan breve que se lea en dos minutos.",
+     "Nombra a las personas en los reconocimientos y di qué hicieron.",
+     "Limita las prioridades a tres para que tengan peso.",
+     "Pide ayuda con claridad: quién, qué y para cuándo.",
+     "Envíala el mismo día y a la misma hora cada semana."
+    ]
+   },
+   {
+    "heading": "Plantilla",
+    "template": "Asunto: Novedades del equipo, semana del [fecha]\n\nHola, equipo:\n\nLOGROS Y RECONOCIMIENTOS\n• [Nombre] [qué hizo y por qué importó]\n• [Logro]\n\nPRIORIDADES DE ESTA SEMANA\n1. [Prioridad]\n2. [Prioridad]\n3. [Prioridad]\n\nCAMBIOS Y DECISIONES\n• [Qué cambió o se decidió, y por qué]\n\nOBSTÁCULOS Y PEDIDOS\n• [Obstáculo]: necesitamos [qué] de [quién] para el [fecha]\n\nPRÓXIMAMENTE\n• [Fecha]: [evento, plazo o hito]\n\n¿Preguntas? Responde aquí o tráelas a [reunión].\n\nGracias,\n[Tu nombre]"
+   },
+   {
+    "heading": "Ejemplo",
+    "body": "Logros: Priya cerró el contrato con el proveedor dos días antes, lo que salvó nuestra fecha de lanzamiento. Prioridades: terminar las pruebas, capacitar a soporte y confirmar el plan de lanzamiento. Decisión: movimos el lanzamiento al día 18 para dar más tiempo a soporte. Pedido: necesitamos los textos finales de Marketing para el miércoles."
+   },
+   {
+    "heading": "Errores comunes",
+    "bullets": [
+     "Convertir las novedades en una larga lista de todas las tareas.",
+     "Agradecer a “todos” en lugar de nombrar a personas concretas.",
+     "Esconder un pedido urgente al final."
+    ]
+   }
+  ]
+ }
+]

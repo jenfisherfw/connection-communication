@@ -1,0 +1,34 @@
+[
+ {
+  "tag": "Connection",
+  "text": "What part of your work lately has given you the most energy?"
+ },
+ {
+  "tag": "Growth",
+  "text": "What is a skill you want to build this year, and how can I help?"
+ },
+ {
+  "tag": "Clarity",
+  "text": "Is there anything on your plate that feels unclear or misaligned?"
+ },
+ {
+  "tag": "Trust",
+  "text": "What is something I do that makes your job harder?"
+ },
+ {
+  "tag": "Change",
+  "text": "What worries you most about the changes coming up, and what would help?"
+ },
+ {
+  "tag": "Culture",
+  "text": "What is one thing about how our team works that you would never want to lose?"
+ },
+ {
+  "tag": "1:1",
+  "text": "What should we talk about today that we did not plan to?"
+ },
+ {
+  "tag": "Remote",
+  "text": "How are you doing with the remote setup? What would make it easier to stay connected?"
+ }
+]

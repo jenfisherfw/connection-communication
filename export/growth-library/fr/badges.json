@@ -1,0 +1,128 @@
+[
+ {
+  "id": "first-step",
+  "title": "Premier pas",
+  "description": "Terminez votre première activité",
+  "icon": "flag",
+  "color": "#052864"
+ },
+ {
+  "id": "streak-3",
+  "title": "Sur la lancée",
+  "description": "Atteignez une série de 3 jours",
+  "icon": "zap",
+  "color": "#F5A524"
+ },
+ {
+  "id": "streak-7",
+  "title": "Semaine solide",
+  "description": "Atteignez une série de 7 jours",
+  "icon": "sun",
+  "color": "#F2685A"
+ },
+ {
+  "id": "quiz-ace",
+  "title": "As du quiz",
+  "description": "Obtenez un score parfait à un quiz",
+  "icon": "check-circle",
+  "color": "#058F9D"
+ },
+ {
+  "id": "roleplay-1",
+  "title": "Dans l’arène",
+  "description": "Terminez une mise en situation avec l’IA",
+  "icon": "mic",
+  "color": "#8B5CF6"
+ },
+ {
+  "id": "reflector",
+  "title": "Esprit réfléchi",
+  "description": "Écrivez 3 réflexions",
+  "icon": "feather",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "change-champion",
+  "title": "Champion du changement",
+  "description": "Gagnez 100 XP en Conduire le changement",
+  "icon": "trending-up",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "culture-builder",
+  "title": "Bâtisseur de culture",
+  "description": "Gagnez 100 XP en Évolutions culturelles",
+  "icon": "sun",
+  "color": "#E2487D"
+ },
+ {
+  "id": "meeting-master",
+  "title": "Maître des réunions",
+  "description": "Gagnez 100 XP en Réunions efficaces",
+  "icon": "calendar",
+  "color": "#2E9E5B"
+ },
+ {
+  "id": "connector",
+  "title": "Connecteur",
+  "description": "Gagnez 100 XP en Des 1:1 qui comptent",
+  "icon": "users",
+  "color": "#9C3F96"
+ },
+ {
+  "id": "well-rounded",
+  "title": "Polyvalent",
+  "description": "Gagnez des XP dans chaque domaine",
+  "icon": "compass",
+  "color": "#052864"
+ },
+ {
+  "id": "level-5",
+  "title": "Manager de confiance",
+  "description": "Atteignez le niveau 5",
+  "icon": "star",
+  "color": "#F5A524"
+ },
+ {
+  "id": "lesson-1",
+  "title": "Esprit curieux",
+  "description": "Terminez votre première micro-leçon",
+  "icon": "book-open",
+  "color": "#058F9D"
+ },
+ {
+  "id": "lessons-4",
+  "title": "Apprentissage régulier",
+  "description": "Terminez 4 micro-leçons",
+  "icon": "layers",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "lessons-13",
+  "title": "Un trimestre solide",
+  "description": "Terminez 13 micro-leçons",
+  "icon": "bookmark",
+  "color": "#8B5CF6"
+ },
+ {
+  "id": "lessons-26",
+  "title": "À mi-parcours",
+  "description": "Terminez 26 micro-leçons",
+  "icon": "trending-up",
+  "color": "#F2685A"
+ },
+ {
+  "id": "change-ready",
+  "title": "Prêt pour le changement",
+  "description": "Terminez toutes les micro-leçons Conduire le changement",
+  "icon": "refresh-cw",
+  "color": "#F5A524"
+ },
+ {
+  "id": "lessons-52",
+  "title": "Maître de la communication",
+  "description": "Terminez les 52 micro-leçons",
+  "icon": "award",
+  "color": "#052864"
+ }
+]

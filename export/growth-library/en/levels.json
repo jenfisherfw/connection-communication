@@ -1,0 +1,37 @@
+[
+ {
+  "level": 1,
+  "title": "Emerging Leader",
+  "xp": 0
+ },
+ {
+  "level": 2,
+  "title": "Active Listener",
+  "xp": 150
+ },
+ {
+  "level": 3,
+  "title": "Clear Communicator",
+  "xp": 400
+ },
+ {
+  "level": 4,
+  "title": "Bridge Builder",
+  "xp": 800
+ },
+ {
+  "level": 5,
+  "title": "Trusted Leader",
+  "xp": 1400
+ },
+ {
+  "level": 6,
+  "title": "Culture Shaper",
+  "xp": 2200
+ },
+ {
+  "level": 7,
+  "title": "Connector in Chief",
+  "xp": 3200
+ }
+]

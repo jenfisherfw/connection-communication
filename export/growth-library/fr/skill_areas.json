@@ -1,0 +1,79 @@
+[
+ {
+  "id": "feedback",
+  "title": "Feedback",
+  "tagline": "Clair, bienveillant et précis",
+  "icon": "message-square",
+  "color": "#052864"
+ },
+ {
+  "id": "conflict",
+  "title": "Conflit et réparation",
+  "tagline": "Apaiser d’abord, résoudre ensuite",
+  "icon": "git-merge",
+  "color": "#F2685A"
+ },
+ {
+  "id": "listening",
+  "title": "Écoute active",
+  "tagline": "Entendre ce qui n’est pas dit",
+  "icon": "headphones",
+  "color": "#058F9D"
+ },
+ {
+  "id": "trust",
+  "title": "Confiance et lien",
+  "tagline": "Créer un climat de sécurité dans l’équipe",
+  "icon": "heart",
+  "color": "#8B5CF6"
+ },
+ {
+  "id": "recognition",
+  "title": "Reconnaissance",
+  "tagline": "Rendre visible le travail bien fait",
+  "icon": "award",
+  "color": "#F5A524"
+ },
+ {
+  "id": "change",
+  "title": "Conduire le changement",
+  "tagline": "Emmener les gens avec vous",
+  "icon": "trending-up",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "culture",
+  "title": "Évolutions culturelles",
+  "tagline": "Façonner la manière dont votre équipe travaille",
+  "icon": "sun",
+  "color": "#E2487D"
+ },
+ {
+  "id": "meetings",
+  "title": "Réunions efficaces",
+  "tagline": "Moins nombreuses, plus courtes, meilleures",
+  "icon": "calendar",
+  "color": "#2E9E5B"
+ },
+ {
+  "id": "oneonones",
+  "title": "Des 1:1 qui comptent",
+  "tagline": "Leur réunion, pas la vôtre",
+  "icon": "users",
+  "color": "#9C3F96"
+ },
+ {
+  "id": "digital",
+  "title": "Communication numérique",
+  "tagline": "E-mail, messagerie et équipes à distance",
+  "icon": "send",
+  "color": "#0B8FB3"
+ },
+ {
+  "id": "presence",
+  "title": "Présence et prise de parole",
+  "tagline": "Faire passer le message dans la salle",
+  "icon": "volume-2",
+  "color": "#D9731A"
+ }
+]

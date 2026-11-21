@@ -1,0 +1,3733 @@
+[
+ {
+  "id": "lesson-01",
+  "week": 1,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Feedback that lands",
+  "subtitle": "Situation, behavior, impact, then a question",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Feedback that lands",
+    "body": "You want to be honest without making someone defensive. Most feedback misses because it is vague, loaded, or ends as a verdict instead of a conversation."
+   },
+   {
+    "kind": "idea",
+    "title": "Start with the situation",
+    "body": "Name one specific moment: when and where it happened. A clear anchor keeps you both talking about the same event, not a general impression of the person.",
+    "bullets": [
+     "\"In Tuesday’s client call...\"",
+     "\"In the draft you sent this morning...\"",
+     "Skip \"always\" and \"never\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Describe behavior, then impact",
+    "body": "Say what you saw or heard, the way a camera would record it. Then share the effect it had on you, the team, or the work. Behavior plus impact explains why it matters without guessing at motives.",
+    "bullets": [
+     "Behavior: what someone could observe",
+     "Impact: the real result it had",
+     "Leave out labels like \"careless\" or \"rude\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "End with a question",
+    "body": "Feedback lands best as the start of a conversation. A genuine question invites their view, surfaces context you may not have, and turns a critique into shared problem solving.",
+    "bullets": [
+     "\"How did it look from your side?\"",
+     "\"What got in the way?\"",
+     "\"What would help next time?\""
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "From verdict to conversation",
+    "instead": "\"You’re not a team player. You need to fix your attitude in meetings.\"",
+    "tryThis": "\"In this morning’s standup, you cut Priya off twice while she was explaining the delay. She stopped talking, and we didn’t hear the full issue. What was going on for you?\"",
+    "why": "A label invites an argument about who they are. A specific moment, its impact, and a real question invite them to look at it with you."
+   },
+   {
+    "kind": "check",
+    "question": "Your analyst sent a report to a client with errors. You want to raise it with her. Which opening is strongest?",
+    "options": [
+     "\"I know you’re busy and doing great work, so don’t worry, but please be more careful.\"",
+     "\"You’ve been careless with details lately. Can you double check things?\"",
+     "\"Yesterday’s client report had three wrong totals, and the client called me. What happened?\"",
+     "\"We need to talk about quality. I expect better from someone at your level.\""
+    ],
+    "answer": 2,
+    "explain": "It names the moment, the facts, and the impact, then asks for her view. The warm first option softens the point until it disappears, and the others are labels or verdicts."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "Pick one piece of feedback you have been putting off. Write it in four lines: situation, behavior, impact, question. Read it aloud once, cut any labels, then deliver it within two days."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Anchor feedback in one specific moment.",
+     "Describe what you saw and the impact it had.",
+     "End with a real question, not a verdict."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-02",
+  "week": 2,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Three levels of listening",
+  "subtitle": "To respond, to understand, and to what is unsaid",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Three levels of listening",
+    "body": "You are busy, so you listen for the moment you can help. But people often stop talking the second they sense you already have the answer."
+   },
+   {
+    "kind": "idea",
+    "title": "Level one: listening to respond",
+    "body": "At this level, part of your mind is building your reply while the other person talks. You catch the facts, but you filter them through what you plan to say next. It is fast and useful for simple updates, and it misses almost everything else.",
+    "bullets": [
+     "You interrupt to fix or advise",
+     "You hear the problem you expected",
+     "They leave feeling processed, not heard"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Level two: listening to understand",
+    "body": "Here you set your reply aside and stay curious. You ask what they mean, reflect back what you heard, and check that you got it right before offering anything.",
+    "bullets": [
+     "\"Say more about that.\"",
+     "\"So the hard part is the timeline, not the work?\"",
+     "Let a pause sit for a few seconds"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Level three: listening to what is unsaid",
+    "body": "The deepest level notices tone, energy, hesitation, and what keeps coming up or gets skipped. You do not guess at hidden motives. You gently name what you notice and let them decide what it means.",
+    "bullets": [
+     "A flat \"it’s fine\" after a big change",
+     "A topic they mention twice, then drop",
+     "A long pause before a yes"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "Naming what you notice",
+    "instead": "\"Great, sounds like you’ve got it handled. Let me know if anything comes up.\"",
+    "tryThis": "\"You said it’s fine, but you went quiet when we got to the new reporting line. What’s on your mind about that?\"",
+    "why": "You describe what you observed without deciding what it means. That gives them a safe opening to share the real concern."
+   },
+   {
+    "kind": "check",
+    "question": "Marco says, \"The reorg is fine, I guess,\" and looks away. You have five minutes. What is the best response?",
+    "options": [
+     "\"You said fine, but it sounded like there was more. What’s sitting with you?\"",
+     "\"I’m sure it will work out. Change is hard at first for everyone, and you’ll do great.\"",
+     "\"Okay, good. Let’s move on to the project plan, since we’re short on time.\"",
+     "\"Can I walk you through why the reorg makes sense for the team?\""
+    ],
+    "answer": 0,
+    "explain": "It reflects what you noticed and invites him to share. The reassuring option sounds kind, but it closes the door before you know what he is feeling."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "In your next one to one, wait three seconds before you reply each time the other person stops talking. Once in the conversation, name something you noticed in their tone and ask about it."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Notice when you are only listening to respond.",
+     "Reflect back and check before you advise.",
+     "Name what you notice, then let them explain it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-03",
+  "week": 3,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "How trust is built",
+  "subtitle": "Reliability, candor, and care, repeated",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "How trust is built",
+    "body": "You can’t announce trust into existence, and one big gesture rarely earns it. Trust grows from small moments people watch you handle, again and again."
+   },
+   {
+    "kind": "idea",
+    "title": "Reliability: do what you said",
+    "body": "People trust leaders whose words predict their actions. Small promises count the most because there are so many of them. When you can’t keep one, say so early and reset it.",
+    "bullets": [
+     "Make fewer, clearer commitments",
+     "Write down what you promised",
+     "\"I said Friday. It will be Tuesday, and here’s why.\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Candor: tell the truth kindly",
+    "body": "Trust drops when people sense you are holding back or spinning. Share what you know, admit what you don’t, and give honest feedback in private. Candor without care feels harsh, so pair the truth with respect.",
+    "bullets": [
+     "\"I don’t know yet. I’ll tell you when I do.\"",
+     "Admit your own mistakes first",
+     "No surprises in reviews"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Care: show it in small ways",
+    "body": "People need to believe you have their interests in mind, not only the results. Care shows up in remembering what matters to them, protecting their time, and giving credit in public.",
+    "bullets": [
+     "Follow up on something personal they shared",
+     "Ask before adding to a full plate",
+     "Name their contribution to your boss"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "When you have to break a promise",
+    "instead": "\"Sorry, things got crazy. We’ll get to your promotion case eventually.\"",
+    "tryThis": "\"I told you I’d submit your promotion case this month, and I missed the deadline. That’s on me. I’ve booked time Thursday to finish it, and I’ll send you a copy.\"",
+    "why": "Owning a miss, with a specific fix, can build more trust than a perfect record. Vague apologies teach people your promises are soft."
+   },
+   {
+    "kind": "check",
+    "question": "Your team learns a budget cut is coming. Details are not final, and people are asking you about it. Which response builds the most trust?",
+    "options": [
+     "\"Don’t worry about it. I’ll protect this team no matter what happens.\"",
+     "\"I can’t comment on rumors. Let’s keep our focus on this quarter’s work.\"",
+     "\"I really care about you all, so let’s not stress over details yet.\"",
+     "\"Yes, cuts are coming. I don’t know the details yet. I’ll share them Friday.\""
+    ],
+    "answer": 3,
+    "explain": "It is candid about what is known and unknown, and it makes a promise you can keep. The protective and caring options sound warm, but they promise what you can’t control or avoid the truth."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "List every commitment you made to your team in the last two weeks. Pick one you are at risk of missing. Today, tell the person where it stands and give a new date you can keep."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Small promises kept build big trust.",
+     "Say what you know and what you don’t.",
+     "Show care in specific, repeated actions."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-04",
+  "week": 4,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Purpose, decision, owner",
+  "subtitle": "What every meeting needs to be worth the time",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Purpose, decision, owner",
+    "body": "Your calendar is full of meetings that end with \"great discussion\" and no clear next step. A week later, the same people meet to have the same talk again."
+   },
+   {
+    "kind": "idea",
+    "title": "Purpose: why are we here?",
+    "body": "Write one sentence in the invite that says what the meeting is for. If you can’t write it, you may not need the meeting. A clear purpose also tells people what to prepare and who really needs to attend.",
+    "bullets": [
+     "\"Choose a vendor for the Q3 rollout.\"",
+     "\"Agree on the top three hiring priorities.\"",
+     "Not just \"Sync\" or \"Catch up\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Decision: what will be different?",
+    "body": "Most meetings exist to decide something, even a small thing. Name the decision at the start, and say how it will be made: will you decide after hearing input, or will the group agree together? Then say it out loud before you close.",
+    "bullets": [
+     "State it at the start and the end",
+     "Say who makes the final call",
+     "If nothing needs deciding, try an update by email"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Owner: who does what by when?",
+    "body": "A decision without an owner is a wish. Every action leaves the room with one name and one date, not a team or \"we.\" Send a short recap within a day so nobody remembers it differently.",
+    "bullets": [
+     "One name per action",
+     "A real date, not \"soon\"",
+     "A recap of three lines is enough"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "Closing the meeting",
+    "instead": "\"Great discussion, everyone. Let’s keep thinking about it and circle back.\"",
+    "tryThis": "\"So we’re going with Vendor B. Lena owns the contract by the 15th, and Sam tells the support team by Friday. Did I miss anything?\"",
+    "why": "Saying the decision and owners out loud catches confusion while everyone is still in the room."
+   },
+   {
+    "kind": "check",
+    "question": "You are setting up a meeting about a messy handoff between two teams. Which invite will most likely lead to a useful meeting?",
+    "options": [
+     "\"Handoff sync. Let’s get everyone together and talk it all through openly.\"",
+     "\"Goal: agree on one handoff checklist. I’ll decide if we can’t agree. 30 min.\"",
+     "\"Team connection time! Bring ideas, snacks, and good energy about handoffs.\"",
+     "\"Discuss the handoff problems so far. All of both teams are invited, please.\""
+    ],
+    "answer": 1,
+    "explain": "It names the purpose, the decision, and how it will be made. The \"openly\" option sounds inclusive, but without a goal it often becomes a long venting session."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "Pick one recurring meeting you lead. Add a one line purpose to the invite. In the last five minutes, read back each decision, its owner, and its date, then send the recap the same day."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Write the purpose in one sentence.",
+     "Name the decision and who makes it.",
+     "Every action leaves with one owner and one date."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-05",
+  "week": 5,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Specific recognition beats generic praise",
+  "subtitle": "Say what they did and why it mattered",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Specific recognition beats generic praise",
+    "body": "You say \"great job\" often and mean it. Yet people still tell surveys they don’t feel recognized, because praise that could fit anyone doesn’t feel like it was about them."
+   },
+   {
+    "kind": "idea",
+    "title": "Generic praise fades fast",
+    "body": "\"Nice work\" is pleasant, but it gives no information. The person can’t tell what you noticed, so they can’t repeat it. Over time, generic praise starts to sound automatic, and people tune it out.",
+    "bullets": [
+     "It could be said to anyone",
+     "It names no action",
+     "It teaches nothing about what good looks like"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Name the action and the effect",
+    "body": "Specific recognition has two parts: what exactly they did, and what difference it made. The detail proves you were paying attention. The effect shows their work mattered beyond the task list.",
+    "bullets": [
+     "Action: \"You rewrote the onboarding guide...\"",
+     "Effect: \"...and new hires stopped asking the same five questions.\"",
+     "Add the effort if it was invisible"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Make it timely and honest",
+    "body": "Recognition lands best close to the moment, while the work is still fresh. Keep it sincere and proportional. Inflated praise for small things makes your real praise worth less.",
+    "bullets": [
+     "Same day or same week",
+     "Match the size of the praise to the work",
+     "Recognize effort and learning, not only wins"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "From generic to specific",
+    "instead": "\"Thanks for all your hard work on the launch. You’re a rock star!\"",
+    "tryThis": "\"Thanks for staying on the customer call Thursday until the bug was traced. Because of that, we launched on time and the client renewed.\"",
+    "why": "The person learns exactly what you value, and they know you saw it. That makes the behavior more likely to happen again."
+   },
+   {
+    "kind": "check",
+    "question": "Jada quietly fixed a data error that would have sent wrong numbers to the board. Which message recognizes her best?",
+    "options": [
+     "\"Jada, you are amazing! Seriously, the best teammate anyone could ask for. Thank you!\"",
+     "\"Thanks for your attention to detail, Jada. Keep up the great work this quarter.\"",
+     "\"Jada, you caught the error in the board report, so leaders saw accurate numbers.\"",
+     "\"Great job, team! Another strong week. I really appreciate all of you so much.\""
+    ],
+    "answer": 2,
+    "explain": "It names her specific action and why it mattered. The first option is warm and enthusiastic, but it could describe anyone and says nothing about what she did."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "Think of one person whose work helped you or the team this week. Send them a two sentence message: what they did, and the difference it made. Copy their manager if that fits your culture."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Name the specific action, not just the person.",
+     "Say what difference it made.",
+     "Recognize soon, sincerely, and in proportion."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-06",
+  "week": 6,
+  "focus": "change",
+  "minutes": 4,
+  "title": "What resistance is protecting",
+  "subtitle": "Why people push back on change, and how to listen for it",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "What resistance is protecting",
+    "body": "You announce a change and get eye rolls, silence, or a flood of objections. It is tempting to label people as resistant, but pushback usually means something they value feels at risk."
+   },
+   {
+    "kind": "idea",
+    "title": "Resistance is information",
+    "body": "People rarely resist change for no reason. They resist losing something: skill, status, control, relationships, or a way of working that made them good at their job. When you treat pushback as data instead of defiance, you learn what the change really costs.",
+    "bullets": [
+     "Competence: \"I was great at the old way.\"",
+     "Control: \"Nobody asked us.\"",
+     "Belonging: \"My team is being split up.\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Listen for the loss under the objection",
+    "body": "The first objection is often not the real one. \"The new tool is clunky\" may mean \"I am afraid I will look slow in front of my team.\" Ask what worries them most, and keep asking until you hear what they are protecting.",
+    "bullets": [
+     "\"What concerns you most about this?\"",
+     "\"What would you hate to lose?\"",
+     "\"What would make this workable for you?\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Respond to the real concern",
+    "body": "Once you know what people are protecting, you can address it directly. Offer training to those worried about skill. Give choices on how, even when the what is fixed. Be honest about real losses instead of pretending there are none.",
+    "bullets": [
+     "Acknowledge the loss out loud",
+     "Separate what is fixed from what is open",
+     "Bring their ideas into the how"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "Meeting pushback with curiosity",
+    "instead": "\"I hear you, but this is happening, so we all need to get on board.\"",
+    "tryThis": "\"You’ve run this process well for six years, so it makes sense this feels like a loss. What part of the old way do you most want to protect?\"",
+    "why": "You name the loss and invite them to say what matters. That turns a standoff into a conversation about how to make the change work."
+   },
+   {
+    "kind": "check",
+    "question": "Rafael, your most experienced specialist, says the new scheduling system \"will never work here.\" What is the best first move?",
+    "options": [
+     "\"You know this work better than anyone. What worries you about how it will play out?\"",
+     "\"I know change is hard, and I really appreciate you. Let’s just give it a fair try.\"",
+     "\"Leadership already decided, so let’s focus our energy on making it succeed.\"",
+     "\"Can I show you the data on how well it worked at our other sites?\""
+    ],
+    "answer": 0,
+    "explain": "It respects his expertise and asks for the concern underneath. The appreciative option sounds kind, but it skips past what he is protecting, and data rarely answers a fear of loss."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "Think of one person pushing back on a current change. In your next conversation, ask, \"What would you hate to lose in this change?\" Listen without defending the change, then write down what they named."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Pushback usually protects something people value.",
+     "Ask until you hear the loss beneath the objection.",
+     "Address the real concern, and be honest about real losses."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-07",
+  "week": 7,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Lead with why",
+  "subtitle": "Telling the change story people can repeat",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Lead with why",
+    "body": "You know every detail of the change: the timeline, the tools, the new org chart. Your team hears the details first and spends the meeting wondering why any of it is happening."
+   },
+   {
+    "kind": "idea",
+    "title": "Why comes before what and how",
+    "body": "When people understand the reason, they can fill gaps and make good choices you never planned for. When they only get the what, every detail feels arbitrary. Start with the problem the change solves, in plain words.",
+    "bullets": [
+     "Why: the problem or opportunity",
+     "What: the change itself",
+     "How: what happens next and when"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "A simple change story",
+    "body": "A good change story has three parts that fit in under a minute. Where we are today and why that is not working. Where we are going and what it will make possible. What the first steps are, including the hard parts.",
+    "bullets": [
+     "From: \"Customers wait four days for answers.\"",
+     "To: \"We want them helped in one day.\"",
+     "First steps: \"New routing starts in March. The first weeks will be bumpy.\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Make it theirs",
+    "body": "A story told only from the top sounds like a press release. Connect the why to your team’s daily work and to things they already care about. Then invite questions, and admit what is still unknown.",
+    "bullets": [
+     "Use a real customer or team moment",
+     "Say what it means for this team",
+     "Avoid buzzwords and slogans"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "Opening the change conversation",
+    "instead": "\"Starting next month we’re moving to a new CRM. Training is mandatory, and here’s the schedule.\"",
+    "tryThis": "\"Last month, we lost two clients because their history was split across three systems. The new CRM puts it in one place. Training starts next month, and I’ll tell you what I know about the rough spots.\"",
+    "why": "The real problem makes the change make sense. People are more willing to sit through hard training when they know what it fixes."
+   },
+   {
+    "kind": "check",
+    "question": "You must announce that your team will move to a shared service model. Which opening is the strongest?",
+    "options": [
+     "\"I’m so excited to share this! It’s a bold new chapter, and I know we’ll crush it together.\"",
+     "\"Here’s the new structure, the reporting lines, and the timeline. Questions at the end.\"",
+     "\"Leadership decided on a shared model. I wasn’t part of it, but we have to make it work.\"",
+     "\"Clients get different answers from each region. A shared model fixes that. Here’s what changes.\""
+    ],
+    "answer": 3,
+    "explain": "It starts with a real problem, links the change to it, then moves to details. The excited option sounds positive, but hype without a reason makes people more skeptical, not less."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "Pick a change your team is living through. Write a three sentence story: where we are, where we are going, and the first step. Say it aloud in under a minute, then share it with one person and ask what is unclear."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Start with the problem the change solves.",
+     "Tell it as from, to, and first steps.",
+     "Connect it to your team and admit what is unknown."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-08",
+  "week": 8,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Their meeting, not yours: a simple 1:1 structure",
+  "subtitle": "Give the agenda back to the person you lead.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Whose 1:1 is it?",
+    "body": "You block time to connect, then spend it asking for status updates you could have read in a tracker. Your report leaves without what they came for, and the meeting slowly turns into a chore for you both."
+   },
+   {
+    "kind": "idea",
+    "title": "Status belongs somewhere else",
+    "body": "A 1:1 is the one meeting built around one person. When it becomes a status check, you lose the space where concerns, ideas, and growth come up. Move updates to a shared doc or team channel, and protect the 1:1 for what cannot be said anywhere else."
+   },
+   {
+    "kind": "idea",
+    "title": "A simple three part flow",
+    "body": "Structure frees people to talk because they know what is coming. Keep it light and steady so it works in 20 minutes or in 45.",
+    "bullets": [
+     "Their topics first: what is on your mind this week?",
+     "Your topics second: only what truly needs a conversation.",
+     "Growth and support: what would help you do your best work?",
+     "Close with next steps you both write down."
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Let them own the agenda",
+    "body": "Ask your report to add topics to a shared note before you meet. At first it may stay blank, so seed it with a question or two. Within a few weeks most people start bringing real issues, because they see you act on them. Your job is to listen more than you talk and to follow through."
+   },
+   {
+    "kind": "example",
+    "title": "Opening the meeting",
+    "instead": "\"So, where are we on the Q3 report?\"",
+    "tryThis": "\"This is your time. What’s most useful to talk about today?\"",
+    "why": "Starting with your agenda signals that the meeting is for you. Opening with their priorities invites what you most need to hear, including problems that are still small."
+   },
+   {
+    "kind": "check",
+    "question": "Priya, new to your team, arrives at her 1:1 with nothing on the shared agenda for the third week in a row. What is the best next move?",
+    "options": [
+     "\"No agenda again? Let’s just run through your project list, then.\"",
+     "\"Don’t worry about the agenda, you’re doing great. We can just chat.\"",
+     "Start with one open question, then add a written prompt to the doc for next week.",
+     "Pause your 1:1s until she has topics to bring, so you both respect each other’s time."
+    ],
+    "answer": 2,
+    "explain": "New people often do not yet know what a 1:1 is for. An open question gets the talk going today, and a written prompt shows her how to use the time. Reassurance alone sounds kind but leaves the meeting without purpose, and pausing tells her she is on her own."
+   },
+   {
+    "kind": "action",
+    "title": "Hand over the first five minutes",
+    "body": "Before your next 1:1, send one line: \"What would make our time most useful this week?\" In the meeting, let them speak first and hold your own items until they finish. Afterward, note one thing you will follow up on, and do it within two days."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "The 1:1 is their meeting. Move status updates somewhere else.",
+     "Use a steady flow: their topics, your topics, growth, next steps.",
+     "Follow through on what you hear so people keep bringing real issues."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-09",
+  "week": 9,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Separate the person from the problem in conflict",
+  "subtitle": "Be firm on the issue and kind to the people.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "When conflict gets personal",
+    "body": "Two people disagree about a deadline, and within minutes they are questioning each other’s competence. Once conflict turns personal, the real problem gets much harder to solve."
+   },
+   {
+    "kind": "idea",
+    "title": "Name the problem, not the person",
+    "body": "Labels like \"careless\" or \"difficult\" put people on the defensive and shut the conversation down. Describe the issue as something outside both of you, something you can look at together. \"The handoff keeps breaking\" invites problem solving. \"You keep dropping the ball\" invites a defense."
+   },
+   {
+    "kind": "idea",
+    "title": "Sit on the same side of the table",
+    "body": "Picture the problem on a whiteboard with both of you facing it. That small shift moves your language from blame to shared work.",
+    "bullets": [
+     "Say \"we\" and \"the issue\" more often than \"you\".",
+     "Agree on the facts before you debate causes.",
+     "Ask what each person needs from a fix.",
+     "Assume the other person wants a good outcome too."
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Acknowledge feelings, then return to the issue",
+    "body": "Separating the person from the problem does not mean ignoring emotion. Frustration is real information. Name it briefly, show you heard it, and bring the talk back to what you can change. If a conflict involves harassment, discrimination, or safety, pause and bring in HR under your company policy."
+   },
+   {
+    "kind": "example",
+    "title": "Reframing a heated moment",
+    "instead": "\"Your team always misses our deadlines.\"",
+    "tryThis": "\"Our last three handoffs slipped. Let’s find where the process breaks.\"",
+    "why": "The first line accuses a whole group and invites a defense. The second names a pattern both sides can see and turns it into a shared problem to solve."
+   },
+   {
+    "kind": "check",
+    "question": "In a team meeting, Lee says, \"Marco never reads the specs.\" Marco looks upset. As their leader, what is the best response?",
+    "options": [
+     "\"Let’s pause. What happened with the latest spec, and where did it get missed?\"",
+     "\"Lee, that isn’t fair to Marco. Let’s keep this respectful, please.\"",
+     "\"I can see you’re both frustrated. Let’s take this offline, and each of you can tell me your side.\"",
+     "\"Marco, can you just confirm whether you read the spec this time?\""
+    ],
+    "answer": 0,
+    "explain": "Turning to the specific spec moves everyone from blame to a shared fact they can fix. Defending Marco sounds kind but keeps the focus on people. Hearing each side privately feels caring, yet it frames the issue as a contest between two people."
+   },
+   {
+    "kind": "action",
+    "title": "Rewrite one sentence",
+    "body": "Think of a current disagreement on your team. Write down how you would naturally describe it, then rewrite that sentence so it names the problem and not a person. Use the new version the next time the topic comes up."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Describe the issue as something you both face.",
+     "Agree on the facts before you debate causes.",
+     "Acknowledge feelings, then return to what you can change."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-10",
+  "week": 10,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Write for the reader: the ask first, context second",
+  "subtitle": "Make your messages easy to act on.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Buried in paragraph four",
+    "body": "You spent twenty minutes on a careful message, and the reply asks the one thing you thought was obvious. Busy readers skim, and if your request is hidden under background, they miss it."
+   },
+   {
+    "kind": "idea",
+    "title": "Lead with what you need",
+    "body": "Put the ask in the first line or the subject: what you need, from whom, and by when. Context still matters, but it comes second, for readers who want it. This respects their time and gets you faster, clearer answers.",
+    "bullets": [
+     "The ask: \"Can you approve the revised plan?\"",
+     "The deadline: \"by Thursday at noon\"",
+     "The context: two or three short lines below"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Write for how people read",
+    "body": "Most people read on a phone, between meetings, in a few seconds. Short paragraphs, clear labels, and one topic per message make your words easier to act on. If a message needs a scroll to reach the point, split it or move the detail into a linked doc."
+   },
+   {
+    "kind": "idea",
+    "title": "Clear is kind",
+    "body": "Directness in writing can feel abrupt, so warmth matters. A friendly closing line or a thank you keeps the tone human. What feels unkind is making someone guess what you want. A clear ask with a warm close is both efficient and respectful."
+   },
+   {
+    "kind": "example",
+    "title": "Opening a request",
+    "instead": "\"Hi team, as you know we’ve been looking at vendors since spring, and after a lot of back and forth...\"",
+    "tryThis": "\"Decision needed by Friday: pick Vendor A or B. My recommendation and the tradeoffs are below.\"",
+    "why": "The second version tells readers right away what to do and when. Anyone who wants the full story can keep reading, and anyone in a hurry can still act."
+   },
+   {
+    "kind": "check",
+    "question": "You need your director to approve extra budget by Friday. Which opening line for your email works best?",
+    "options": [
+     "Start with the project history, so she understands why the budget changed before you ask.",
+     "\"Hope you’re having a great week! I wanted to share a quick update on how things are going.\"",
+     "\"Sorry to bother you, I know you’re busy. Do you have a minute for a budget question?\"",
+     "\"Can you approve $4,000 more for the vendor by Friday? Details are below.\""
+    ],
+    "answer": 3,
+    "explain": "The last option states the ask, the amount, and the deadline, with context just below. The warm opener sounds friendly but hides the request. The apology adds a round trip before she even sees the question."
+   },
+   {
+    "kind": "action",
+    "title": "Flip one message",
+    "body": "Before you send your next request, find the sentence that holds the ask. Move it to the top, add a deadline if there is one, and trim the background to three lines or fewer. Notice how quickly the reply comes back."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Put the ask and the deadline in the first line.",
+     "Keep context short and below the request.",
+     "A clear ask with a warm close is both efficient and kind."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-11",
+  "week": 11,
+  "focus": "change",
+  "minutes": 4,
+  "title": "What changes, what stays, and what we don’t know yet",
+  "subtitle": "Three columns that calm uncertainty.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Silence fills with rumors",
+    "body": "You want to wait until every detail is settled before you say anything. But while you wait, people fill the gap with guesses, and the guesses are usually worse than the truth."
+   },
+   {
+    "kind": "idea",
+    "title": "Sort the news into three columns",
+    "body": "When change is announced, people mostly want to know what it means for them. A simple way to answer is to sort everything you know into three groups and share all three.",
+    "bullets": [
+     "What is changing: be specific about the what and the when.",
+     "What is staying the same: name the things people can count on.",
+     "What we do not know yet: say it plainly, with when you expect to know."
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Stability is part of the message",
+    "body": "Leaders often skip the \"what stays the same\" column because it feels obvious. It is not obvious to your team. Hearing that their manager, their core work, or their schedule is not changing gives people solid ground to stand on while other things shift."
+   },
+   {
+    "kind": "idea",
+    "title": "Unknowns build trust when named",
+    "body": "Saying \"I don’t know yet\" can feel like weakness. In practice it builds credibility, as long as you add when you will know and follow up on that date. Guessing, or promising things you cannot control, costs far more trust later."
+   },
+   {
+    "kind": "example",
+    "title": "Answering a hard question",
+    "instead": "\"I can’t really talk about that right now.\"",
+    "tryThis": "\"That part isn’t decided yet. I expect to know by the end of the month, and I’ll tell you then.\"",
+    "why": "The first line sounds like a secret, which feeds worry. The second is honest about the unknown and gives people a date to hold on to."
+   },
+   {
+    "kind": "check",
+    "question": "Your team moves to a new scheduling system next quarter. Leaders have not decided whether shift lengths will change. Someone asks, \"Are our shifts changing?\" What is the best reply?",
+    "options": [
+     "\"Nothing is changing for you, so there’s no need to worry about it.\"",
+     "\"That isn’t decided yet. I’ll update you by the 15th, even if it’s still open.\"",
+     "\"I totally get the worry. Let’s just wait and see what leadership decides, okay?\"",
+     "\"I can’t say much yet, but I’m sure it will all work out fine for everyone here.\""
+    ],
+    "answer": 1,
+    "explain": "The best reply names the unknown and commits to a date. Saying nothing is changing may turn out false. The empathetic option sounds warm but leaves people with no timeline, and a vague promise that it will work out asks for trust without giving a reason."
+   },
+   {
+    "kind": "action",
+    "title": "Draft your three columns",
+    "body": "Pick a change your team is facing now. On one page, write three headings: changing, staying the same, not known yet. Add two or three items under each, and include a date for each unknown. Share it at your next team meeting."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Share what is changing, what is staying, and what is not known yet.",
+     "Naming what stays the same gives people stable ground.",
+     "Pair every unknown with a date, then follow up on it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-12",
+  "week": 12,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Culture is what you model, reward, and tolerate",
+  "subtitle": "Your team watches what you do more than what you say.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "The values on the wall",
+    "body": "Your team has values written down, but people learn the real rules by watching. When what you say and what you allow do not match, the unwritten rules win."
+   },
+   {
+    "kind": "idea",
+    "title": "What you model",
+    "body": "People copy what leaders do, especially under pressure. If you say rest matters but send messages at midnight, your team learns that being always on is the real expectation. Small, visible habits teach more than any statement.",
+    "bullets": [
+     "How you react to bad news.",
+     "Whether you admit your own mistakes.",
+     "Who you listen to in meetings."
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "What you reward",
+    "body": "Recognition, praise, and the best assignments tell people what really counts. If you only celebrate fast results, you teach people to cut corners. Notice and name the behaviors you want more of, such as sharing credit, raising risks early, and helping a peer."
+   },
+   {
+    "kind": "idea",
+    "title": "What you tolerate",
+    "body": "The behavior you let slide becomes the standard. When a strong performer interrupts or dismisses others and nothing happens, everyone notices. Addressing it does not need to be harsh. A calm, private, specific conversation shows the team that the values apply to everyone. Serious conduct issues go to HR and company policy."
+   },
+   {
+    "kind": "example",
+    "title": "Naming the behavior you want",
+    "instead": "\"Great job this sprint, everyone.\"",
+    "tryThis": "\"Sam flagged the data issue on day two, before it hit customers. That’s exactly the kind of early warning we need.\"",
+    "why": "Generic praise tells people nothing about what matters. Naming a specific behavior and why it counts shows the team what to repeat."
+   },
+   {
+    "kind": "check",
+    "question": "Your team says it values collaboration. Your top performer hits every target but often dismisses teammates’ ideas in meetings. What is the most effective step?",
+    "options": [
+     "Leave it alone for now, since results matter most and the team is hitting its goals.",
+     "Praise the whole team for great collaboration at your next meeting, so the message lands gently.",
+     "Raise it privately with specific moments, and explain that collaboration is part of doing well.",
+     "Put up a team values poster and remind everyone in writing how much collaboration matters."
+    ],
+    "answer": 2,
+    "explain": "A private, specific conversation shows the value is real and applies to everyone. Group praise sounds supportive but avoids the issue, and the person may not see it as about them. Ignoring it or relying on posters teaches the team that results excuse behavior."
+   },
+   {
+    "kind": "action",
+    "title": "Audit one week",
+    "body": "Take five minutes to list what you modeled, praised, and let slide in the past week. Circle one item that does not match your team’s values. Choose one small, visible change you will make in the next few days."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "People learn culture by watching what leaders do.",
+     "Praise the specific behaviors you want repeated.",
+     "What you tolerate becomes the standard, so address it calmly and privately."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-13",
+  "week": 13,
+  "focus": "change",
+  "minutes": 4,
+  "title": "The emotional curve of change, from shock to commitment",
+  "subtitle": "Meet people where they are, not where the plan says they should be.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Your timeline is not theirs",
+    "body": "You have known about the change for weeks and already made peace with it. Your team heard about it this morning. If you expect them to be where you are, you will mistake normal reactions for resistance."
+   },
+   {
+    "kind": "idea",
+    "title": "Change has an emotional arc",
+    "body": "Most people move through a similar pattern when a big change hits, though not in a straight line and not at the same speed. Knowing the pattern helps you respond to what people actually need right now.",
+    "bullets": [
+     "Shock and denial: \"This can’t be right.\"",
+     "Frustration and worry: \"Why is this happening to us?\"",
+     "Exploring: \"Okay, how might this work?\"",
+     "Commitment: \"Here’s how we make it work.\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Each stage needs something different",
+    "body": "In shock, people need clear facts and time to absorb them. In frustration, they need to be heard without being argued with. When they start exploring, they need room to try things and ask questions. In commitment, they need recognition and a role in shaping what comes next."
+   },
+   {
+    "kind": "idea",
+    "title": "Dips are normal, not failure",
+    "body": "People often slide back when a new problem appears or when the change gets real in their daily work. A team that seemed on board can dip again in month two. Treat that as part of the process. Keep checking in, and avoid labeling people as negative for having a normal reaction."
+   },
+   {
+    "kind": "example",
+    "title": "Responding to frustration",
+    "instead": "\"I need everyone to stay positive about this.\"",
+    "tryThis": "\"It makes sense this is frustrating. What part worries you most?\"",
+    "why": "Asking for positivity tells people their feelings are a problem. Acknowledging the frustration and asking about it helps people move through it, and often surfaces real issues you can fix."
+   },
+   {
+    "kind": "check",
+    "question": "Two weeks after a reorganization, Dana, usually upbeat, has gone quiet and stopped speaking up in meetings. What is the best first step?",
+    "options": [
+     "Check in privately, name what you have noticed, and ask how the change is landing for her.",
+     "\"Hey, cheer up! This change is going to be great for all of us, you’ll see.\"",
+     "Give her space. People adjust at their own pace, so it is kinder not to bring it up.",
+     "In your next team meeting, restate why the change was needed and what the goals are, to rebuild energy."
+    ],
+    "answer": 0,
+    "explain": "A private, curious check in meets Dana where she is and helps you learn what she needs. Giving space sounds respectful, but silence can leave her feeling unseen. Cheering her up dismisses her reaction, and repeating the case for change to the group does not reach her concern."
+   },
+   {
+    "kind": "action",
+    "title": "Map your team",
+    "body": "Write the names of your direct reports. Next to each, note where you think they are on the curve right now and one thing that might help them. Pick one person and have a short, open check in with them this week."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "People move through shock, frustration, exploring, and commitment at their own pace.",
+     "Each stage needs something different from you.",
+     "Dips are normal, so keep listening instead of labeling."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-14",
+  "week": 14,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Say it seven times, seven ways: repetition in change",
+  "subtitle": "One announcement is a start, not a message received.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "\"But I already told them\"",
+    "body": "You announced the change clearly, so you are surprised when people still seem confused weeks later. By the time you are tired of saying it, most of your team is just starting to hear it."
+   },
+   {
+    "kind": "idea",
+    "title": "Why once is never enough",
+    "body": "People are busy, distracted, and often anxious during change, so a single message rarely sticks. Each person also needs to hear it at the moment it becomes relevant to their work. Repetition is not a sign that people are not listening. It is how understanding builds."
+   },
+   {
+    "kind": "idea",
+    "title": "Vary the channel and the voice",
+    "body": "Saying the same words in the same place only reaches the same people. Mix where and how the message shows up, and who delivers it.",
+    "bullets": [
+     "Team meetings and quick huddles.",
+     "Written summaries and short how-to guides.",
+     "Managers repeating it in 1:1s.",
+     "Stories from peers who have tried it."
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Keep the core steady",
+    "body": "Repetition works when the core message stays the same. Pick one or two sentences that capture what is changing and why, and use them every time. Then adapt the details to each audience. A steady core builds trust, while a shifting message breeds doubt."
+   },
+   {
+    "kind": "example",
+    "title": "When questions keep coming",
+    "instead": "\"As I said in my email last month...\"",
+    "tryThis": "\"Quick reminder of where we’re headed and why, since this is a big shift.\"",
+    "why": "The first line makes people feel blamed for not remembering. The second treats repetition as normal and invites people back in without embarrassment."
+   },
+   {
+    "kind": "check",
+    "question": "Two weeks ago you announced a new expense process in an all hands email. Many people still use the old forms. What is the best next step?",
+    "options": [
+     "Resend the original email with \"REMINDER\" in the subject line so it stands out more.",
+     "Cover it again in team huddles, share a short how-to guide, and ask managers to mention it.",
+     "\"I know change is hard! Take your time, and use whichever form you feel comfortable with.\"",
+     "Ask the group at your next meeting, \"Who didn’t read my email?\" so people own the miss."
+    ],
+    "answer": 1,
+    "explain": "Using several channels and voices reaches people where they are. Resending the same email reaches the same people the same way. The patient option sounds kind but leaves two processes running, and calling people out creates embarrassment instead of clarity."
+   },
+   {
+    "kind": "action",
+    "title": "Plan your next three touches",
+    "body": "Pick one change your team is living through. Write your core message in one or two sentences. Then list three different ways you will share it in the next two weeks, such as a huddle, a short note, or a manager talking point."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "One announcement is a start, not a finish.",
+     "Vary the channel and the messenger to reach more people.",
+     "Keep the core message steady every time you repeat it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-15",
+  "week": 15,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Bottom line up front: speak so busy people listen",
+  "subtitle": "Lead with the point, then give the path",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Lead with the point",
+    "body": "You prepared the whole story, and five sentences in, your senior leader is already glancing at their phone. Busy people decide in the first thirty seconds whether to keep listening."
+   },
+   {
+    "kind": "idea",
+    "title": "Start where they need to start",
+    "body": "Most of us tell things in the order we lived them: background, struggle, finding, ask. Busy listeners need the reverse. Open with your conclusion or request, then add only the context that supports it.",
+    "bullets": [
+     "Your point or ask in one sentence",
+     "Two or three facts or reasons behind it",
+     "What you need from them, and by when"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Find your one sentence first",
+    "body": "If you cannot say your point in one sentence, you are not ready to speak yet. Write that sentence down before the meeting or update. If it takes three tries, that is the thinking getting done before you spend anyone else’s time.",
+    "bullets": [
+     "Test it: could they act on this sentence alone?",
+     "Cut warm up phrases like \"just wanted to flag\"",
+     "Save the full history for anyone who asks"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "Updating your director",
+    "instead": "\"So, last week we started looking at the vendor numbers, and there were some surprises, and then Priya pulled more data, and...\"",
+    "tryThis": "\"We should renew with Vendor B. It costs 12% less and met every deadline this year. I need your sign off by Friday.\"",
+    "why": "Your director knows in ten seconds what you want and why. If they want the full story, they will ask, and now they have a reason to listen to it."
+   },
+   {
+    "kind": "idea",
+    "title": "Point first is not cold",
+    "body": "Leading with the point can feel abrupt, especially on teams or in cultures that value relationship first. You can keep the warmth. What matters is that the point does not get buried under it.",
+    "bullets": [
+     "A warm opener: one sentence, not five",
+     "Then the point, said clearly",
+     "Then an open invitation for questions"
+    ]
+   },
+   {
+    "kind": "check",
+    "question": "You have two minutes with your VP in the hallway to raise a staffing gap that will delay a launch. What do you open with?",
+    "options": [
+     "\"Do you have a second? I’ve been meaning to talk to you about how stretched the team has been lately.\"",
+     "\"The launch will slip two weeks unless we add one contractor. Can I send you the numbers today?\"",
+     "\"Quick background first: since March we lost two people, and hiring has been slow because of the freeze.\"",
+     "\"I know you’re slammed, so I’ll put everything in an email and you can read it whenever works for you.\""
+    ],
+    "answer": 1,
+    "explain": "It names the impact, the fix, and a next step in two sentences. The friendly opener and the background are both true, but they make the VP wait for the point. The email puts off a decision you could start right now."
+   },
+   {
+    "kind": "action",
+    "title": "Rewrite one message",
+    "body": "Pick one email or chat update you send this week. Before you hit send, move your ask or conclusion to the first line, and cut any background they do not need in order to act. Notice whether the reply comes faster."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Point first",
+    "bullets": [
+     "Open with your conclusion or ask, then the reasons",
+     "Write your one sentence before you speak",
+     "Keep warmth short so the point stays on top"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-16",
+  "week": 16,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Feedback upward and to peers",
+  "subtitle": "Speak up when you hold no authority",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Feedback without the org chart behind you",
+    "body": "Giving feedback to your own team is hard enough. Giving it to your manager or a peer can feel risky, because you hold no authority and the relationship has to last long after the talk."
+   },
+   {
+    "kind": "idea",
+    "title": "Ask before you offer",
+    "body": "Upward and peer feedback land best when the other person has opened the door. Asking permission is not timid. It turns a surprise into a conversation they chose.",
+    "bullets": [
+     "\"Would it help if I shared how that meeting landed for my team?\"",
+     "\"Are you open to an observation about the handoff?\"",
+     "Accept a \"not now\" and come back later"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Tie it to what they care about",
+    "body": "Your manager and your peers have their own goals. Feedback is easier to hear when it connects to something they already want, like a smooth launch, a strong team, or happy customers. Frame it as helping them succeed, not as correcting them."
+   },
+   {
+    "kind": "idea",
+    "title": "Stay on the work, and own your part",
+    "body": "Describe one specific moment and its effect on the work. Then name your own part, if you had one. Owning your piece lowers defenses and shows you are a partner, not a critic.",
+    "bullets": [
+     "One moment, not a pattern of grievances",
+     "The effect on people, customers, or deadlines",
+     "What you could do differently too"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "To a peer who misses handoffs",
+    "instead": "\"You always drop the ball on handoffs, and my team is tired of covering for yours.\"",
+    "tryThis": "\"On the last two releases, the specs reached us the day before launch, and we had to rush testing. I want us both to hit our dates. Can we look at the handoff together?\"",
+    "why": "It names specific events and their impact, links them to a shared goal, and invites joint problem solving instead of blame."
+   },
+   {
+    "kind": "check",
+    "question": "Your manager often moves your 1:1s at the last minute, and you have stopped bringing important topics. What is the best way to raise it?",
+    "options": [
+     "Wait for your next review, then mention it as one way your working relationship could improve.",
+     "Tell them warmly that you understand how busy they are, so it is fine if your 1:1s move around.",
+     "Ask if you can share an observation, then say the last three moves left two decisions waiting.",
+     "Mention it to a peer first to see whether their 1:1s with your manager get moved just as often."
+    ],
+    "answer": 2,
+    "explain": "Asking first respects their position, and naming specific moves and their effect on the work makes it concrete. Saying it is fine sounds kind but hides the real cost. Waiting for a review or checking with a peer delays a fix and can feel like going around them."
+   },
+   {
+    "kind": "action",
+    "title": "Prepare one conversation",
+    "body": "Choose one manager or peer you have feedback for. Write three lines: the moment you saw, its effect on the work, and the shared goal it connects to. Then write your opening permission question, so you are ready when the moment comes."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Feedback across and up",
+    "bullets": [
+     "Ask permission so they choose the conversation",
+     "Connect it to a goal they already care about",
+     "Name the moment, the impact, and your own part"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-17",
+  "week": 17,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Listening when the feedback is about you",
+  "subtitle": "Receive first, respond later",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "When the feedback is about you",
+    "body": "You ask for honest feedback, and then someone actually gives it. Your body wants to explain, defend, or fix, and the other person is watching to see whether it was safe to speak."
+   },
+   {
+    "kind": "idea",
+    "title": "Your first job is to make it safe",
+    "body": "How you react the first time decides whether you hear the truth again. People remember your face and your first sentence more than anything you do afterward. Aim to receive first and respond later.",
+    "bullets": [
+     "Breathe and let them finish",
+     "Thank them for the courage, not for being right",
+     "Hold your explanations for now"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Get curious, not defensive",
+    "body": "Defensiveness often hides inside explaining. Even accurate context can sound like \"you’re wrong\" when it comes too fast. Ask questions that help you see what they saw.",
+    "bullets": [
+     "\"Can you give me an example?\"",
+     "\"What was the impact on you?\"",
+     "\"What would you have wanted me to do?\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Sort it later, then close the loop",
+    "body": "You do not have to agree with all of it on the spot. Take time to reflect, look for patterns, and test it with someone you trust. Then go back and tell them what you will do. Closing the loop is what turns feedback into trust."
+   },
+   {
+    "kind": "example",
+    "title": "When a team member says you interrupt",
+    "instead": "\"I don’t think that’s fair. I only jump in when meetings are running long.\"",
+    "tryThis": "\"Thank you for telling me. Can you think of a recent time it happened, so I can see it the way you did?\"",
+    "why": "You protect the relationship and gather real information. Your side of the story can wait until you understand the pattern."
+   },
+   {
+    "kind": "check",
+    "question": "In a skip level meeting, Amara says your updates feel rushed and people leave unsure of priorities. Which response helps most right now?",
+    "options": [
+     "\"That’s useful to hear. When did it feel most rushed to you?\"",
+     "\"I’m sorry you feel that way. Please know my door is always open.\"",
+     "\"I hear you. The reorg has squeezed our time, so it’s been tough.\"",
+     "\"Good point. Would a written summary after each meeting fix it?\""
+    ],
+    "answer": 0,
+    "explain": "Thanking her and asking for a specific moment keeps her talking and gives you something real to work with. The apology sounds warm but puts the issue on her feelings. Explaining, or jumping to a fix, closes the conversation before you understand it."
+   },
+   {
+    "kind": "action",
+    "title": "Ask one question, then just listen",
+    "body": "This week, ask one person: \"What is one thing I could do differently that would help you?\" Your only job is to listen, ask one follow up question, and say thank you. Write down what you heard, and tell them within a week what you will try."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Receive, then respond",
+    "bullets": [
+     "Your first reaction decides whether you hear the truth again",
+     "Ask for examples before you explain",
+     "Close the loop by saying what you will do"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-18",
+  "week": 18,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "The repair conversation: acknowledge, own, act",
+  "subtitle": "What you do after a mistake matters most",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "The repair conversation",
+    "body": "Every leader gets it wrong sometimes: a sharp word, a broken promise, a decision made without someone who should have been in the room. The lasting damage rarely comes from the mistake itself. It comes from what happens next."
+   },
+   {
+    "kind": "idea",
+    "title": "Acknowledge what happened",
+    "body": "Name the specific thing you did and how it likely landed. Skip vague lines like \"if anyone was upset.\" Being specific shows you understand, and that is what the other person needs most.",
+    "bullets": [
+     "Say what you did, in plain words",
+     "Name the impact you saw or heard about",
+     "Ask whether you missed anything"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Own it without a \"but\"",
+    "body": "An apology followed by \"but\" erases itself. Context may matter later, yet in the repair moment it sounds like an excuse. Keep the ownership clean, and resist the pull to make the other person comfort you."
+   },
+   {
+    "kind": "idea",
+    "title": "Act, then follow through",
+    "body": "Repair is a promise about the future. Say what you will do differently, and keep it small and concrete enough to keep. Trust returns through what people see you do after the conversation.",
+    "bullets": [
+     "One specific change, not a vow to be perfect",
+     "A set time to check back in",
+     "Follow through even when no one reminds you"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "After snapping at someone in a meeting",
+    "instead": "\"Sorry if I came off harsh yesterday, but we were under a lot of pressure.\"",
+    "tryThis": "\"Yesterday I cut you off and dismissed your idea in front of the team. That wasn’t fair to you. Next week I’ll ask you to walk everyone through it, and I’d like your read on how I’m doing.\"",
+    "why": "It names the act and the impact, owns it without excuses, and offers a concrete step that repairs it in front of the same people."
+   },
+   {
+    "kind": "check",
+    "question": "You approved a schedule change without asking Luis, the shift lead it affects most. He is clearly frustrated. Which opening starts the best repair?",
+    "options": [
+     "\"I’m so sorry, I feel terrible about it. I hope you know how much I value you.\"",
+     "\"I should have asked you first, but leadership needed an answer that afternoon.\"",
+     "\"Let’s not dwell on it. Going forward, I’ll try to be more inclusive with everyone.\"",
+     "\"I changed your schedule without asking you. Next time, I’ll check with you first.\""
+    ],
+    "answer": 3,
+    "explain": "It names what happened and commits to a specific change, which opens the door to hear the impact from him. The first option is warm but centers your feelings. The second adds a \"but\" that cancels the ownership, and the third is too vague to trust."
+   },
+   {
+    "kind": "action",
+    "title": "Make one small repair",
+    "body": "Think of one moment in the last month when you let someone down, even in a small way. Write down what you did, its likely impact, and one thing you will do differently. Then have a two minute repair conversation this week."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Repair builds trust",
+    "bullets": [
+     "Acknowledge the specific act and its impact",
+     "Own it cleanly, with no \"but\"",
+     "Follow through on one concrete change"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-19",
+  "week": 19,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "How decisions get made: decide, consult, or agree",
+  "subtitle": "Say which one before the discussion starts",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Decide, consult, or agree: say which",
+    "body": "You ask the team for input, then make a different call, and people feel ignored. Often the decision itself was fine. The real problem was that nobody knew how it would be made."
+   },
+   {
+    "kind": "idea",
+    "title": "Three ways to decide",
+    "body": "Most decisions fall into one of three modes. Each one is valid. Trouble starts when you use one mode and people believe you are using another.",
+    "bullets": [
+     "Decide: you make the call and explain it",
+     "Consult: you gather input, then you decide",
+     "Agree: the group decides together, and your voice counts the same as theirs"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Name the mode up front",
+    "body": "Before discussion starts, say which mode you are using and who makes the final call. That one sentence prevents most of the hurt feelings later. People can accept a decision they disagree with when the process was clear and honest."
+   },
+   {
+    "kind": "idea",
+    "title": "Match the mode to the stakes",
+    "body": "No single mode is always right. Choose based on urgency, who holds the knowledge, and how much commitment you need. And never pretend to consult once you have already decided.",
+    "bullets": [
+     "Decide when it is urgent, low impact, or confidential",
+     "Consult when others know things you need",
+     "Agree when shared commitment matters more than speed"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "Opening a discussion about a new tool",
+    "instead": "\"What does everyone think about switching tools? Let’s hear all the ideas.\"",
+    "tryThis": "\"I’ll make the call on our new tool by Friday. Before then, I want your input on what slows you down today, and I’ll share how your input shaped the choice.\"",
+    "why": "People know their role, the deadline, and that their input will be weighed and acknowledged, not put to a vote."
+   },
+   {
+    "kind": "check",
+    "question": "Your team spent an hour debating a new on call rotation. You already knew you had to pick the option that met a client contract. What would have helped most?",
+    "options": [
+     "Letting the team vote anyway, then explaining afterward why the contract required another option.",
+     "Thanking everyone warmly for a great debate and promising their ideas will shape future choices.",
+     "Saying at the start that the contract set the choice, and asking for input on how to make it work.",
+     "Skipping the meeting and sending the new rotation by email so that no one’s time was wasted."
+    ],
+    "answer": 2,
+    "explain": "Being clear that the core choice was set, while consulting on the details, gives people a real voice where they have one. A vote you overrule, or a warm promise about future input, wears down trust. Skipping the conversation loses useful ideas about the rollout."
+   },
+   {
+    "kind": "action",
+    "title": "Label your next decision",
+    "body": "Look at one decision coming up this week. Before you raise it, write down the mode: decide, consult, or agree. Then open the conversation by saying it out loud, and tell people when and how you will close the loop."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Be clear about how",
+    "bullets": [
+     "Decide, consult, and agree are all valid modes",
+     "Name the mode before the discussion starts",
+     "Never ask for input on a choice already made"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-20",
+  "week": 20,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Bring skeptics in early",
+  "subtitle": "Turn doubt into a better plan",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Bring skeptics in early",
+    "body": "Every change has its doubters, and it is tempting to work around them until the plan is done. But skeptics left out early often become blockers later."
+   },
+   {
+    "kind": "idea",
+    "title": "Skeptics see risks you miss",
+    "body": "The people who question a change often know the work best. Their doubts can point to real gaps in the plan: a process that will break, a customer who will notice, a workload nobody counted. Treat skepticism as data before you treat it as resistance."
+   },
+   {
+    "kind": "idea",
+    "title": "Invite them before the plan is fixed",
+    "body": "Involvement after everything is locked feels like theater. Bring skeptics in while there is still room to change something real, even if the overall direction is set. Be honest about what is open and what is not.",
+    "bullets": [
+     "Say what is decided and what is still open",
+     "Ask them to find the weak spots",
+     "Show what you changed because of them"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Give them a real role",
+    "body": "A skeptic who helps test or pilot a plan often becomes its most credible voice. Peers trust them because they were not easy to convince. Not everyone will come around, and that is fine. A fair hearing matters more than agreement."
+   },
+   {
+    "kind": "example",
+    "title": "Reaching out to a known doubter",
+    "instead": "\"I know you have concerns, but this is happening, so I need you on board.\"",
+    "tryThis": "\"You’ve seen rollouts like this go wrong before. Before we finalize, would you poke holes in the plan with me? I want to catch what we’re missing.\"",
+    "why": "It respects their experience, gives them a real job, and invites concerns while they can still shape the outcome."
+   },
+   {
+    "kind": "check",
+    "question": "Mei, a respected senior analyst, keeps raising doubts about a new reporting process in team meetings. Launch is six weeks away. What is the best next step?",
+    "options": [
+     "Thank her publicly for her passion and reassure the team that leaders already thought it through.",
+     "Meet with her one on one, ask what risks she sees, and invite her to help test it before launch.",
+     "Ask her to hold her concerns until after launch so the team can stay positive and focused for now.",
+     "Move ahead quietly and plan to win her over later, once early results start to prove the process."
+    ],
+    "answer": 1,
+    "explain": "Meeting privately and giving her a real role turns her knowledge into an asset while there is still time to adjust. Public thanks with reassurance sounds kind but brushes her concerns aside. Delaying or working around her lets both the risks and the frustration grow."
+   },
+   {
+    "kind": "action",
+    "title": "Have one skeptic conversation",
+    "body": "Name one person who doubts a change you are leading. This week, invite them to a 15 minute conversation built on one question: \"What do you think could go wrong?\" Listen, take notes, and tell them one thing you will look into."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Skeptics as partners",
+    "bullets": [
+     "Treat doubts as data about real risks",
+     "Invite skeptics while the plan can still change",
+     "Give them a role and show what you changed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-21",
+  "week": 21,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Equip your managers to cascade a change",
+  "subtitle": "The message is won or lost one level down",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Help your managers carry the change",
+    "body": "You announce a change at an all hands, and a week later each team has heard a different version. Most people hear about change from their direct manager, so that is where the message is won or lost."
+   },
+   {
+    "kind": "idea",
+    "title": "Managers first, then everyone",
+    "body": "Brief your managers before the wider announcement, even by a day. They need time to understand the change, form their own questions, and work through their own reactions. A manager who hears the news at the same time as their team cannot lead them through it."
+   },
+   {
+    "kind": "idea",
+    "title": "Give them a kit, not a script",
+    "body": "Managers need consistency and room to sound like themselves. A short kit helps them say the core message accurately in their own voice.",
+    "bullets": [
+     "The why, in two or three sentences",
+     "What changes, what stays, and what is not known yet",
+     "Likely questions, with honest answers",
+     "Where to send questions they cannot answer"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Build a path back up",
+    "body": "Cascading is not one way. Ask managers to share what they hear: questions, worries, rumors. Meet briefly after the first team conversations, then answer the common questions for everyone. This catches confusion early and shows managers they are partners in the change."
+   },
+   {
+    "kind": "example",
+    "title": "Briefing your managers",
+    "instead": "\"Here’s the announcement deck. Please share it with your teams this week.\"",
+    "tryThis": "\"Here’s the core message and the questions we expect. Practice it with each other today, put it in your own words, and on Thursday tell me what your team asked.\"",
+    "why": "Managers get to rehearse, make the message their own, and know their feedback matters, so the story stays consistent and real."
+   },
+   {
+    "kind": "check",
+    "question": "One of your managers, Daniel, says he disagrees with the change and does not want to present it to his team. What is the best response?",
+    "options": [
+     "Hear out his concerns, pass on what is useful, and agree on what he can honestly say to his team.",
+     "Tell him warmly that you understand, and offer to present it to his team yourself to spare him.",
+     "Remind him that managers support decisions, and ask him to deliver the message exactly as written.",
+     "Ask him to keep his concerns to himself until the change is fully rolled out and settled in."
+    ],
+    "answer": 0,
+    "explain": "Listening gives his concerns a path upward, and agreeing on honest words lets him lead without pretending. Taking over sounds kind but undercuts him with his own team. Insisting on the script or asking for silence tends to produce a flat message people see through."
+   },
+   {
+    "kind": "action",
+    "title": "Build a one page kit",
+    "body": "For a change you are leading now, write one page for your managers: the why, what changes and what stays, three likely questions with answers, and where to send the rest. Share it, and ask one manager to try it out loud with you."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Managers carry the message",
+    "bullets": [
+     "Brief managers before their teams",
+     "Give them a kit they can say in their own voice",
+     "Listen to what comes back up, and respond"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-22",
+  "week": 22,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Recognition that fits the person",
+  "subtitle": "Thank people in a way they can actually hear",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Recognition that fits the person",
+    "body": "You meant it as a thank you. Then the person you praised at the all-hands looked like they wanted to disappear. Recognition only works when it fits the person receiving it."
+   },
+   {
+    "kind": "idea",
+    "title": "Same words, different landing",
+    "body": "People differ in how they like to be seen. Some light up with public credit. Others find it exposing and would rather get a quiet note. Some value a bigger challenge or a seat at the table more than any words.",
+    "bullets": [
+     "Public: a shout-out in the team meeting or channel",
+     "Private: a short note or a word in your 1:1",
+     "Growth: a stretch assignment or time with senior leaders",
+     "Practical: time back, flexibility, or tools that make work easier"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Ask, don’t guess",
+    "body": "The fastest way to learn what fits is to ask. Do it before you need it, in a calm 1:1, not in the rush of a win. Write down what you hear so you still remember it six months from now.",
+    "bullets": [
+     "When you do great work, how do you like it to be noticed?",
+     "What kind of recognition feels awkward to you?",
+     "Whose opinion of your work matters most to you?"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Fit includes culture and context",
+    "body": "Background, language, and role shape what feels respectful. In some cultures, being singled out above the group feels uncomfortable. For remote people, a note their own leaders can see may matter more than applause on a late night call. Fit the form to the person, and keep the substance fair across the team."
+   },
+   {
+    "kind": "example",
+    "title": "From generic to fitted",
+    "instead": "\"Great job on the launch, everyone! Let’s give Priya a big round of applause.\"",
+    "tryThis": "\"Priya, I know you prefer things low key, so I wanted to tell you directly: your test plan caught the billing bug before customers did. I’ve also shared it with our director.\"",
+    "why": "It respects her preference, names the specific contribution, and still gives her visibility in a form she is comfortable with."
+   },
+   {
+    "kind": "check",
+    "question": "Marcus, a quiet engineer, solved a problem that saved the team a week. You know he dislikes the spotlight. What fits best?",
+    "options": [
+     "Praise him at the all-hands anyway, because quiet people need a push to be seen.",
+     "Skip recognition this time so he does not feel awkward or singled out.",
+     "Thank him privately for the specific fix and ask if he’d like it shared upward.",
+     "Give the whole team credit in the channel so no one person stands out."
+    ],
+    "answer": 2,
+    "explain": "A private, specific thank you matches how Marcus likes to be seen, and asking about sharing it upward lets him choose his visibility. Skipping recognition or blending it into team credit leaves his work unseen."
+   },
+   {
+    "kind": "action",
+    "title": "Ask one person this week",
+    "body": "In your next 1:1, ask one team member: \"When you do great work, what kind of recognition feels good to you, and what feels awkward?\" Write their answer in your notes and use it the next time they deliver."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Fit beats volume",
+    "bullets": [
+     "The same praise can feel like a gift to one person and a burden to another.",
+     "Ask how people like to be recognized before the moment comes.",
+     "Be specific, match the form to the person, and keep it fair across the team."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-23",
+  "week": 23,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Coaching questions that grow people",
+  "subtitle": "Help people find their own answers, and know when to just tell",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Coaching questions that grow people",
+    "body": "When someone brings you a problem, the quickest move is to hand them your answer. It solves today, but it teaches them to come back tomorrow with the next one."
+   },
+   {
+    "kind": "idea",
+    "title": "Your answer is not always the help",
+    "body": "Giving answers feels efficient and caring. Yet each time you solve it for them, you keep the thinking and the confidence for yourself. Coaching means helping people find their own next step, while you stay available for what they truly cannot see."
+   },
+   {
+    "kind": "idea",
+    "title": "Open questions that do the work",
+    "body": "Good coaching questions are short, open, and curious. They start with what or how more often than why, because why can sound like blame. Ask one question at a time, then let the silence work.",
+    "bullets": [
+     "What’s the real challenge here for you?",
+     "What have you tried so far?",
+     "What options do you see?",
+     "What would you do if I weren’t here?"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Know when to tell",
+    "body": "Coaching is not withholding. If there is a safety risk, a hard deadline, or a fact they simply do not have, say so plainly. A useful pattern is to ask first, then offer your view as one option rather than the answer."
+   },
+   {
+    "kind": "example",
+    "title": "From fixing to coaching",
+    "instead": "\"Just call the client and offer them a discount. That always works.\"",
+    "tryThis": "\"What outcome do you want from the client call? What are two ways you could get there?\"",
+    "why": "The question keeps ownership with them and builds their judgment. You can still share the discount idea after they have thought it through."
+   },
+   {
+    "kind": "check",
+    "question": "Dana asks how to handle a teammate who keeps missing handoffs. She has a week before the next team meeting. What is your best first response?",
+    "options": [
+     "Ask what she has noticed so far and what she thinks is driving it.",
+     "Offer to raise it with the teammate yourself to spare her the stress.",
+     "Share how you handled a similar teammate years ago, step by step.",
+     "Reassure her that it is probably a phase and will sort itself out."
+    ],
+    "answer": 0,
+    "explain": "Starting with her observations and her theory builds her thinking and gives you better information. Taking it over or reassuring her sounds kind but removes the chance to grow. Your own story may help later, after she has had her say."
+   },
+   {
+    "kind": "action",
+    "title": "Hold your answer once",
+    "body": "The next time someone asks you \"What should I do?\", pause and ask \"What options do you see?\" first. Listen to the whole answer before you add anything. Notice how often they already know."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Questions build capability",
+    "bullets": [
+     "Handing over answers solves today and creates dependence tomorrow.",
+     "Short, open what and how questions help people think for themselves.",
+     "Ask first, offer your view as one option, and tell plainly when it matters."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-24",
+  "week": 24,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "From positions to interests in conflict",
+  "subtitle": "Ask what people need, not just what they demand",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "From positions to interests in conflict",
+    "body": "Two people are dug in: one wants the deadline moved, the other refuses. As long as the talk stays on those positions, someone has to lose."
+   },
+   {
+    "kind": "idea",
+    "title": "Positions and interests",
+    "body": "A position is what someone says they want. An interest is why they want it: the need, worry, or goal underneath. Positions often clash. Interests often overlap, and that overlap is where solutions live.",
+    "bullets": [
+     "Position: \"I need the report by Friday.\"",
+     "Interest: \"My director presents on Monday and needs time to review it.\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Questions that get underneath",
+    "body": "Your job is to move the conversation from what to why. Ask each person, with real curiosity, what matters to them about their position. Then reflect back what you heard before anyone proposes a fix.",
+    "bullets": [
+     "What’s important to you about that?",
+     "What are you worried will happen if it slips?",
+     "What would a good outcome look like for you?",
+     "What do you think matters most to them?"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Build options together",
+    "body": "Once interests are on the table, invite both people to suggest options that serve both. Keep inventing separate from deciding: list several ideas first, then choose. If the conflict involves harassment, discrimination, or threats, it is not a matter for mediation, so bring in HR right away."
+   },
+   {
+    "kind": "example",
+    "title": "Before you split the difference",
+    "instead": "\"You two need to compromise. Split the difference and meet on Wednesday.\"",
+    "tryThis": "\"Before we pick a date, help me understand what each of you needs this deadline to protect.\"",
+    "why": "Splitting the difference often leaves both people unhappy. Naming interests first can reveal a solution neither had seen, like a draft on Friday and a final version on Tuesday."
+   },
+   {
+    "kind": "check",
+    "question": "Sales wants a feature shipped this month. Engineering says that is impossible. In your meeting with both leads, what is the strongest opening move?",
+    "options": [
+     "Ask engineering to find a way, since revenue is on the line this quarter.",
+     "Let each lead restate their position fully so everyone feels heard today.",
+     "Pick a middle date between the two asks so both leads give a little.",
+     "Ask what each side needs to achieve this month and what it must avoid."
+    ],
+    "answer": 3,
+    "explain": "Asking about needs moves both leads from positions to interests. Sales may need one customer use case, and engineering may need to protect quality, which opens options like a limited release. Restating positions keeps everyone dug in, and a middle date rarely serves either interest."
+   },
+   {
+    "kind": "action",
+    "title": "Ask one question underneath",
+    "body": "This week, when someone pushes hard for a specific outcome, ask: \"What’s important to you about that?\" Listen fully, then reflect it back in one sentence before you respond."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Look underneath",
+    "bullets": [
+     "Positions are what people ask for; interests are why they ask.",
+     "Curious questions move the conversation from what to why.",
+     "Build options together before deciding, and route serious conduct issues to HR."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-25",
+  "week": 25,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Async first: decisions across time zones and screens",
+  "subtitle": "Make decisions in writing so everyone can take part",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Async first: decisions across time zones and screens",
+    "body": "Your team spans four time zones. Every decision either waits for a meeting someone joins at midnight, or happens in a quick chat and half the team finds out later."
+   },
+   {
+    "kind": "idea",
+    "title": "Default to writing",
+    "body": "Async first means a decision starts as a short written proposal that people can read and answer on their own time. Live meetings become the exception, saved for things that truly need real time talk, like conflict or sensitive news.",
+    "bullets": [
+     "Fewer meetings at bad hours",
+     "A record of what was decided and why",
+     "Quieter voices get time to think and weigh in"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "A proposal people can act on",
+    "body": "A good async proposal is easy to answer. Put the ask first, then the context. Make it clear how the decision will be made and by when.",
+    "bullets": [
+     "The decision needed, in one sentence",
+     "The options and your recommendation",
+     "Who decides and who is consulted",
+     "The deadline for input, with the time zone"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Close the loop in writing",
+    "body": "Silence is not agreement. When the window closes, post the decision, the reasoning, and what happens next in the same thread. Tag anyone who must act. People who missed the discussion can catch up without another meeting."
+   },
+   {
+    "kind": "example",
+    "title": "A request that gets an answer",
+    "instead": "\"Thoughts on the new on-call schedule? Let me know.\"",
+    "tryThis": "\"Decision needed by Thursday 5 p.m. UTC: which on-call plan below do we adopt? I recommend option B. Maya decides after input. Reply with concerns or a thumbs up.\"",
+    "why": "The vague version invites scattered replies and no closure. The clear version names the ask, the owner, and the deadline, so people in every time zone know how to contribute."
+   },
+   {
+    "kind": "check",
+    "question": "You posted a proposal with a Wednesday deadline. By Wednesday, two people have replied and four have said nothing. What should you do?",
+    "options": [
+     "Treat the silence as agreement and quietly move ahead with the plan.",
+     "Post the decision with reasoning and next steps, and tag who must act.",
+     "Book a live call so everyone can discuss it together before deciding.",
+     "Extend the deadline a week so the quiet people have more time to reply."
+    ],
+    "answer": 1,
+    "explain": "The deadline was clear, so honor it: share the decision, the why, and what happens next in writing. Moving ahead quietly leaves people guessing. A call or an open extension teaches everyone that async deadlines do not really count."
+   },
+   {
+    "kind": "action",
+    "title": "Convert one meeting",
+    "body": "Pick one decision you would normally schedule a meeting for this week. Write it as a short proposal with the ask, the options, the owner, and a deadline with a time zone. Post it, then close the loop in the same thread."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Write it, then close it",
+    "bullets": [
+     "Start decisions in writing so every time zone can take part.",
+     "Lead with the ask, the owner, and the deadline.",
+     "When the window closes, post the decision and the why."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-26",
+  "week": 26,
+  "focus": "change",
+  "minutes": 4,
+  "title": "The messy middle: keeping momentum when change gets hard",
+  "subtitle": "Lead through the stretch where the old way still tempts people",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "The messy middle",
+    "body": "The launch energy is gone, the old way still tempts people, and the benefits are not visible yet. This is where many changes quietly stall."
+   },
+   {
+    "kind": "idea",
+    "title": "Expect the dip",
+    "body": "Most changes get harder before they get better. Productivity often drops while people learn new habits, and frustration rises. Naming this ahead of time turns it from a sign of failure into an expected stage.",
+    "bullets": [
+     "Say early: \"There will be a stretch where this feels slower.\"",
+     "Treat mistakes as part of learning, not proof the change is wrong",
+     "Watch for workarounds that quietly bring the old way back"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Make progress visible",
+    "body": "In the middle, people cannot see how far they have come. Show them. Share small measures that are moving, stories from colleagues who are making it work, and what you fixed because of their feedback."
+   },
+   {
+    "kind": "idea",
+    "title": "Listen for what is really stuck",
+    "body": "When momentum fades, ask before you push. Some friction is just the learning curve. Some points to a real problem in the design, like a tool that does not fit the work or a process that doubled someone’s workload. Fix what you can, and say plainly what you cannot."
+   },
+   {
+    "kind": "example",
+    "title": "Honest energy beats cheerleading",
+    "instead": "\"I know it’s tough, but we just need to push through and stay positive.\"",
+    "tryThis": "\"We’re in the hard middle part, and that’s expected. Here’s what has improved since March, one thing we changed because of your feedback, and what’s still rough.\"",
+    "why": "It names the stage honestly, shows real progress, and proves that people’s input matters. That builds more energy than a call to stay positive."
+   },
+   {
+    "kind": "check",
+    "question": "Three months into a new scheduling system, complaints are rising and some staff have gone back to spreadsheets. What should you do first?",
+    "options": [
+     "Remind everyone the system is required and spreadsheets are no longer allowed.",
+     "Celebrate the launch again with a team lunch to lift spirits and morale.",
+     "Ask the people using spreadsheets what the system fails to do for them.",
+     "Pause the rollout until everyone feels fully comfortable with the tool."
+    ],
+    "answer": 2,
+    "explain": "Workarounds are information. Asking what the system fails to do helps you tell a learning curve from a real design problem. Mandates, morale events, and open ended pauses all skip that step."
+   },
+   {
+    "kind": "action",
+    "title": "Send a midpoint update",
+    "body": "Write a five sentence update on a change you are leading: where we are, one thing that improved, one thing we changed because of feedback, what is still hard, and what comes next. Share it with your team this week."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Lead through the middle",
+    "bullets": [
+     "Name the dip early so it feels expected, not like failure.",
+     "Make progress, and feedback in action, visible.",
+     "Treat workarounds as signals, and fix what is truly broken."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-27",
+  "week": 27,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Early wins that build belief",
+  "subtitle": "Give people real proof that the change is worth it",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Early wins that build belief",
+    "body": "People are asked to believe a change will pay off long before it does. Without proof along the way, belief fades and the skeptics feel proven right."
+   },
+   {
+    "kind": "idea",
+    "title": "Plan wins, don’t wait for them",
+    "body": "An early win is a visible, real improvement that arrives soon after a change starts. Plan for one or two in the first weeks rather than hoping they appear. Choose something people care about, not just what is easy to measure.",
+    "bullets": [
+     "Visible to the people affected",
+     "Clearly linked to the change",
+     "Achievable in weeks, not quarters"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Make it real, not staged",
+    "body": "People can tell a genuine win from a polished one. Avoid inflating small results or claiming credit for things that would have happened anyway. Honest, modest wins build more trust than big claims that do not hold up."
+   },
+   {
+    "kind": "idea",
+    "title": "Credit the people, connect to the why",
+    "body": "When you share a win, name who made it happen and what they did. Then connect it to the reason for the change. This turns a single result into evidence that the whole effort is worth it."
+   },
+   {
+    "kind": "example",
+    "title": "From hype to proof",
+    "instead": "\"The new process is a huge success and everyone loves it!\"",
+    "tryThis": "\"In the first two weeks, Jordan’s team cut approval time from five days to two. That’s exactly why we made this change. Thank you, Jordan and team.\"",
+    "why": "It is specific, credited, and tied to the why. It gives skeptics something concrete to weigh instead of a claim to resist."
+   },
+   {
+    "kind": "check",
+    "question": "You are launching a new intake process for requests. Which first win is most likely to build belief?",
+    "options": [
+     "Cutting the wait for the most frustrating request type within a month.",
+     "A celebration once the full rollout is finished at the end of the year.",
+     "A survey showing that most leaders already support the change in principle.",
+     "A detailed dashboard tracking adoption rates across all departments."
+    ],
+    "answer": 0,
+    "explain": "A fast, visible fix to a real pain point gives people proof they can feel. A year end celebration comes too late, leader support is not a result, and adoption rates show usage, not value."
+   },
+   {
+    "kind": "action",
+    "title": "Pick your early win",
+    "body": "For a change you are leading, write down one improvement people could notice within 30 days. Name who will make it happen and how you will share it when it lands, with credit and a link to the why."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Proof builds belief",
+    "bullets": [
+     "Plan one or two visible wins in the first weeks.",
+     "Keep them honest and modest rather than inflated.",
+     "Credit the people and connect each win to the why."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-28",
+  "week": 28,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Leading a change you did not choose",
+  "subtitle": "Be honest about your doubts and still lead with commitment",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Leading a change you did not choose",
+    "body": "The decision came from above, and you have doubts too. Your team is watching to see whether you will sell it, sink it, or level with them."
+   },
+   {
+    "kind": "idea",
+    "title": "Get clear before you cascade",
+    "body": "Before you talk to your team, make sure you understand the change. Ask your own leader the questions your team will ask you. You do not have to agree with every part to explain it well.",
+    "bullets": [
+     "Why now, and what problem does it solve?",
+     "What is decided, and what is still open?",
+     "Where can my team shape how it happens?"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Be honest without undermining",
+    "body": "Your team will notice if you fake enthusiasm. They will also notice if you roll your eyes. Aim for the honest middle: say it was not your call, explain the reasoning as you understand it, and commit to making it work.",
+    "bullets": [
+     "Avoid: \"They’re making us do this.\"",
+     "Avoid: \"Honestly, it’s perfect.\"",
+     "Try: \"I had questions too. Here’s what I learned and how we’ll make it work.\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Concerns go up, commitment goes down",
+    "body": "Disagreement belongs in the right place. Bring specific concerns and evidence to your leader in private. With your team, focus on what you can shape together. If you hear about legal, safety, or ethical risks, take them to HR or the proper channel."
+   },
+   {
+    "kind": "example",
+    "title": "Own your role in the message",
+    "instead": "\"Look, I don’t love it either, but corporate decided, so we just have to deal with it.\"",
+    "tryThis": "\"This wasn’t my decision, and I asked a lot of questions about it. Here’s the reasoning I heard, and here’s where we still get a say in how it works for us.\"",
+    "why": "It is honest about your role, shares the why, and gives the team real influence. Blaming corporate invites the team to resist rather than shape the change."
+   },
+   {
+    "kind": "check",
+    "question": "In a team meeting, someone asks you directly, \"Do you actually agree with this?\" You had reservations. What is the best response?",
+    "options": [
+     "Say you fully agree, so the team doesn’t lose confidence in the plan.",
+     "Say you had questions, share what you learned, and commit to it.",
+     "Say you’d rather not share your personal view so you can stay neutral.",
+     "Say you understand their frustration and that you share it completely."
+    ],
+    "answer": 1,
+    "explain": "Honest and committed is the credible middle. Faking agreement erodes trust, refusing to answer feels evasive, and joining the frustration sounds supportive but signals that the change is optional."
+   },
+   {
+    "kind": "action",
+    "title": "Prepare your three lines",
+    "body": "For a change you did not choose, write three sentences: what was decided and why, what you asked or questioned, and where your team still has a say. Practice saying them out loud before your next team meeting."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Honest and committed",
+    "bullets": [
+     "Understand the why well enough to explain it, even if you have doubts.",
+     "Raise concerns upward; lead commitment with your team.",
+     "Show your team where they can still shape the change."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-29",
+  "week": 29,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Rituals that make values real",
+  "subtitle": "Turn the words on the wall into habits your team can see",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Rituals that make values real",
+    "body": "Most teams can recite their values. Fewer can point to a single weekly habit that proves those values matter when the calendar gets full."
+   },
+   {
+    "kind": "idea",
+    "title": "Values live in repeated moments",
+    "body": "A value is a promise about how you will act. People believe it when they see it acted out on a regular rhythm, not when they read it on a slide. A ritual is a small, repeated, shared practice that gives a value a place to show up every week.",
+    "bullets": [
+     "Small enough to keep doing when things get busy",
+     "Shared, so everyone takes part, not just you",
+     "Clearly tied to one value people can name"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Pick one value and give it a home",
+    "body": "Start with the value your team finds hardest to live right now. Then design a short practice that makes it visible. Keep it to five or ten minutes so it survives a hard week.",
+    "bullets": [
+     "Learning: a monthly “what we got wrong and fixed” round",
+     "Collaboration: thank a person from another team in your weekly meeting",
+     "Customer focus: open with one real customer story"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Protect the ritual from going hollow",
+    "body": "Rituals fade when they turn into a box to tick. Rotate who leads it, keep it honest, and ask the team every few months whether it still feels useful. If it no longer does, change the form and keep the value."
+   },
+   {
+    "kind": "example",
+    "title": "Naming the value out loud",
+    "instead": "\"Remember, we value learning here.\"",
+    "tryThis": "\"Let’s do our five minutes on what we got wrong this month. I’ll go first with mine.\"",
+    "why": "A reminder asks people to believe you. Going first in a shared practice shows them the value is safe to live, starting with the leader."
+   },
+   {
+    "kind": "check",
+    "question": "Your team says it values candor, but your “open floor” at the end of meetings has been silent for weeks. What is the best next step?",
+    "options": [
+     "Remind the team in the next meeting that candor is one of your core values",
+     "Drop the open floor for now, since nobody seems to need it",
+     "Share one honest concern of your own first, then ask who sees it differently",
+     "Tell people their input matters and you would love to hear more from them"
+    ],
+    "answer": 2,
+    "explain": "Silence usually means the practice does not yet feel safe. Modeling candor yourself and inviting a different view makes the ritual real. Warm encouragement and reminders ask for trust without earning it."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "Pick one team value. Add a five minute practice for it to your next team meeting, and go first yourself. Afterward, ask two people whether it felt useful and what would make it better."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "People trust values they see practiced, not values they read.",
+     "Keep rituals small, shared, and tied to one value.",
+     "Go first, rotate the lead, and refresh the form when it goes stale."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-30",
+  "week": 30,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Calm under pressure: pause, breathe, frame",
+  "subtitle": "Steady yourself first so your words steady the room",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Calm under pressure: pause, breathe, frame",
+    "body": "When a deadline slips or a meeting turns tense, everyone watches the leader. Your first ten seconds often set the tone more than anything you say after."
+   },
+   {
+    "kind": "idea",
+    "title": "Pause before you respond",
+    "body": "Under pressure, the fastest reply is rarely the best one. A short pause gives your thinking a chance to catch up with your feelings. It also signals to others that you are taking the moment seriously, not reacting to it.",
+    "bullets": [
+     "Silence for two or three seconds is fine",
+     "\"Give me a moment to think\" is a complete sentence",
+     "Avoid sending messages while you are still heated"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Breathe to slow your body down",
+    "body": "Stress speeds up your breathing and your speech, and people hear that urgency as alarm. One slow breath, with a longer exhale than inhale, helps you lower your voice and slow your pace. Calm is contagious, and so is panic."
+   },
+   {
+    "kind": "idea",
+    "title": "Frame what matters next",
+    "body": "Once you are steady, give people a simple frame: what happened, what matters most right now, and the next step. A clear frame turns a swirl of worry into something the team can act on.",
+    "bullets": [
+     "Name the facts you know, and what you do not know yet",
+     "Choose the one priority for the next hour or day",
+     "Say who does what, and when you will regroup"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "When the client escalates",
+    "instead": "\"This is a disaster. How did nobody catch this?\"",
+    "tryThis": "\"Okay. Let’s get clear on what we know, fix the client’s issue first, and look at causes on Thursday.\"",
+    "why": "Blame in the moment raises fear and slows the fix. A calm frame puts attention on the next step and promises a fair review later."
+   },
+   {
+    "kind": "check",
+    "question": "In a team call, a senior stakeholder says your project is \"clearly off the rails.\" You feel your face get hot. What is the best first move?",
+    "options": [
+     "Pause, take a breath, then ask which part concerns them most",
+     "Thank them warmly and promise the team will work harder",
+     "Explain right away all the reasons the delays were not your fault",
+     "Reassure everyone that the project is fine and fully on track"
+    ],
+    "answer": 0,
+    "explain": "Pausing and breathing keeps you from reacting, and asking which part concerns them lets you frame a real response. A warm promise to work harder sounds supportive but skips the actual issue."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "Write a three line frame on a sticky note or in your phone: \"What we know. What matters most now. Next step and when we regroup.\" The next time pressure rises, pause, take one slow breath, and use it."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "A short pause protects you from your fastest, least helpful reply.",
+     "A slow breath lowers your pace, and the room follows.",
+     "Frame the facts, the priority, and the next step."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-31",
+  "week": 31,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Building a feedback culture on your team",
+  "subtitle": "Make feedback normal, frequent, and two way",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Building a feedback culture on your team",
+    "body": "You can give great feedback and still lead a team where nobody gives it to each other. A feedback culture means it flows in every direction, not just from you."
+   },
+   {
+    "kind": "idea",
+    "title": "Make it small and frequent",
+    "body": "Feedback feels heavy when it only shows up in reviews or after something goes wrong. When it comes often, in small doses, it stops feeling like a verdict and starts feeling like help. Aim for many light touches instead of a few big conversations.",
+    "bullets": [
+     "Quick notes right after a meeting or a handoff",
+     "Both what worked and what to adjust",
+     "Short enough that nobody needs to prepare"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Ask for it first, and react well",
+    "body": "Your team learns how safe feedback is by watching what happens when someone gives it to you. Ask for it specifically, thank the person, and show what you changed. One defensive reaction can undo months of invitations."
+   },
+   {
+    "kind": "idea",
+    "title": "Build it into how the team works",
+    "body": "Do not rely on people to remember. Add short feedback moments to routines you already have, so giving it becomes part of the work.",
+    "bullets": [
+     "A two question review after each project: what helped, what to change",
+     "Peer feedback on drafts before they go to you",
+     "A standing 1:1 question: \"What should I do differently?\""
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "Asking in a way people can answer",
+    "instead": "\"Any feedback for me? My door is always open.\"",
+    "tryThis": "\"In today’s planning meeting, what is one thing I did that made it harder for you to speak up?\"",
+    "why": "A general invitation is easy to dodge. A specific, low stakes question about one recent moment is easy to answer honestly."
+   },
+   {
+    "kind": "check",
+    "question": "You asked your team for feedback, and one person said your meetings run long and feel one sided. What response best builds a feedback culture?",
+    "options": [
+     "Explain that the meetings run long because the topics are complex",
+     "Say you really appreciate their honesty and will keep it in mind",
+     "Ask everyone else whether they agree before deciding anything",
+     "Thank them, name one change you will try, and report back in two weeks"
+    ],
+    "answer": 3,
+    "explain": "Thanking, acting, and following up shows that feedback leads somewhere. \"I’ll keep it in mind\" sounds gracious but signals nothing will change, and polling the group can put the person on the spot."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "At the end of your next team meeting, ask one specific question about how you ran it. Write down what you hear, thank people, and tell them one thing you will change before the next meeting."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Small, frequent feedback feels like help, not judgment.",
+     "Your reaction to feedback teaches the team how safe it is.",
+     "Build feedback into routines so it does not depend on memory."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-32",
+  "week": 32,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Close the loop: you said, we did",
+  "subtitle": "Show people what happened to their input",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Close the loop: you said, we did",
+    "body": "Teams stop sharing ideas and concerns when their input seems to vanish. The problem is often not inaction. It is that nobody told them what happened."
+   },
+   {
+    "kind": "idea",
+    "title": "Silence reads as \"nobody cared\"",
+    "body": "When people raise an issue and hear nothing back, they fill the gap with the least generous story. Even when you acted, the effort is invisible unless you say so. Closing the loop is how input turns into trust."
+   },
+   {
+    "kind": "idea",
+    "title": "Use a simple three part update",
+    "body": "Keep it short and concrete. Link each piece of input to what happened, including the things you could not do.",
+    "bullets": [
+     "You said: the concern or idea, in their words",
+     "We did: the action taken, or what is in progress",
+     "We could not: what did not change, and why"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Be honest about the \"no\"",
+    "body": "Not every request can be met. A clear \"we looked at this and here is why it is not changing\" earns more respect than quiet avoidance. People can accept a no. What wears them down is never hearing an answer at all."
+   },
+   {
+    "kind": "example",
+    "title": "After a team survey",
+    "instead": "\"Thanks for filling out the survey. We are reviewing the results.\"",
+    "tryThis": "\"You said handoffs were confusing, so we added a shared checklist. You asked for fewer meetings; we cut one. Flexible Fridays are not possible this year, and here is why.\"",
+    "why": "Specific links between input and action prove the survey mattered. Naming the no keeps your word credible."
+   },
+   {
+    "kind": "check",
+    "question": "Last month your team raised three issues. You fixed one, one is in progress, and one was declined by senior leaders. What is the best way to update them?",
+    "options": [
+     "Celebrate the fix in a team message and let the other two wait",
+     "Share all three: what you did, what is underway, and why one is a no",
+     "Thank everyone for caring so much and say leadership is listening",
+     "Wait to update until all three are resolved, to avoid confusion"
+    ],
+    "answer": 1,
+    "explain": "A full, honest update shows every piece of input was taken seriously. Thanking people and saying leadership is listening feels warm, but without specifics it sounds like the input disappeared."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "List three things your team raised in the last two months. For each, write one line: what you did, what is in progress, or why it is not changing. Share the list at your next team meeting or in your team channel."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Input with no visible follow up feels ignored, even when you acted.",
+     "Use \"you said, we did, we could not\" to keep updates clear.",
+     "An honest no builds more trust than silence."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-33",
+  "week": 33,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Trust across teams and silos",
+  "subtitle": "Build working relationships before you need them",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Trust across teams and silos",
+    "body": "Your team can trust you completely and still clash with the team next door. Most cross team friction is not bad intent. It is missing context and missing relationships."
+   },
+   {
+    "kind": "idea",
+    "title": "Silos form around stories",
+    "body": "When teams rarely talk, each one builds a story about the other: \"they are slow,\" \"they never listen,\" \"they only care about their numbers.\" Those stories shape how people read every email. The fix starts with more contact and better information, not more rules."
+   },
+   {
+    "kind": "idea",
+    "title": "Invest before the crunch",
+    "body": "The worst time to meet a partner team is in the middle of a problem. Build the relationship while stakes are low, so you have goodwill to draw on when something goes wrong.",
+    "bullets": [
+     "Meet your peer leader for 20 minutes to learn their goals and pressures",
+     "Invite someone from that team to one of your meetings",
+     "Share early drafts that affect them, not just final plans"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Model the tone you want your team to use",
+    "body": "Your team notices how you talk about other groups. If you joke about \"those people in finance,\" your team will too. Speak about other teams with curiosity and fairness, and correct the story gently when you hear blame.",
+    "bullets": [
+     "Assume a reason before you assume a motive",
+     "Credit other teams by name when they help",
+     "Raise problems directly with the other leader, not around them"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "When another team misses a handoff",
+    "instead": "\"Typical. Operations dropped the ball again.\"",
+    "tryThis": "\"Operations missed the handoff. Before we decide what that means, I’ll ask their lead what got in the way and how we can make it easier.\"",
+    "why": "Blame hardens the silo and teaches your team to do the same. Curiosity opens a channel and often reveals a fixable process gap."
+   },
+   {
+    "kind": "check",
+    "question": "Your team keeps complaining that the product team changes priorities without warning. What should you do first?",
+    "options": [
+     "Tell your team you hear them and will keep shielding them from the chaos",
+     "Send the product lead a written list of every change that caused rework",
+     "Ask the product lead for a short call to understand their planning pressures",
+     "Ask your team to log every change so you have evidence for leadership"
+    ],
+    "answer": 2,
+    "explain": "A direct, curious conversation builds the relationship and context you need to solve the pattern together. Shielding your team sounds caring, but it deepens the us and them story."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "Choose one team you depend on. Send their leader a short note asking for 20 minutes to learn what they are working toward and what makes their job harder. Bring one question and listen more than you talk."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Silos run on missing context and untested stories.",
+     "Build relationships with partner teams before you need them.",
+     "How you talk about other teams sets the tone for yours."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-34",
+  "week": 34,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Change fatigue: prioritize, pause, protect",
+  "subtitle": "Help your team carry change without burning out",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Change fatigue: prioritize, pause, protect",
+    "body": "Your team is still absorbing the last change when the next one arrives. You cannot stop every initiative, but you can shape how much lands on people at once."
+   },
+   {
+    "kind": "idea",
+    "title": "Fatigue is a load problem",
+    "body": "Change fatigue is rarely about one change. It comes from many overlapping changes, each reasonable on its own, piling up with no end in sight. Watch for signs like cynical jokes, quiet withdrawal, slower decisions, and \"here we go again.\""
+   },
+   {
+    "kind": "idea",
+    "title": "Prioritize: make the load visible",
+    "body": "List every change your team is carrying right now, big and small. Then rank them with your own leader. Teams cope better when they know what matters most and what can wait.",
+    "bullets": [
+     "Name the top one or two changes for this quarter",
+     "Ask your leader which items can slow down or stop",
+     "Tell the team plainly what is lower priority"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Pause and protect",
+    "body": "Build in short pauses after big milestones so people can settle before the next push. Protect focus time and the routines that keep the team steady. If someone is showing serious strain, check in privately and point them to the support your organization offers, such as HR or an assistance program."
+   },
+   {
+    "kind": "example",
+    "title": "Announcing yet another change",
+    "instead": "\"I know it’s a lot, but we just have to push through.\"",
+    "tryThis": "\"This is the fourth change this quarter, and I know that is heavy. Here is what matters most, what we are pausing, and what we will not take on until spring.\"",
+    "why": "Naming the load shows you see it. Saying what you are pausing gives people real relief, not just sympathy."
+   },
+   {
+    "kind": "check",
+    "question": "Your team is mid rollout on a new system when leadership announces a reorganization. People seem drained. What is the most helpful move?",
+    "options": [
+     "Hold a team lunch to boost morale before the reorganization news sinks in",
+     "Wait a few weeks to share the reorganization so people can finish the rollout",
+     "Encourage the team to stay positive, since change is part of the job now",
+     "Agree with your leader on what to slow down, then tell the team what is paused"
+    ],
+    "answer": 3,
+    "explain": "Reducing the actual load, and saying so clearly, is what eases fatigue. A team lunch is kind, but it adds a nice moment without taking anything off people’s plates. Holding back news usually erodes trust."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "Write down every change your team is carrying. Circle the two that matter most. Bring the list to your leader and ask, \"Which of the rest can we slow down or stop?\" Share the answer with your team."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "Fatigue comes from the total load, not one change.",
+     "Make the load visible and agree on what matters most.",
+     "Real relief means pausing something, not just saying you understand."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-35",
+  "week": 35,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Listening sessions during change",
+  "subtitle": "Create space to hear what people really think",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Listening sessions during change",
+    "body": "During change, leaders tend to talk more and listen less. Meanwhile, the most useful information about what is working sits with the people living it."
+   },
+   {
+    "kind": "idea",
+    "title": "A session built for listening, not selling",
+    "body": "A listening session is a short meeting where your only job is to understand how the change is landing. It is not an update or a pitch. When people sense you are there to defend the plan, they say what is safe instead of what is true."
+   },
+   {
+    "kind": "idea",
+    "title": "Set it up so people can be honest",
+    "body": "Keep groups small, around six to eight people, and think about who is in the room. People speak more freely without their direct manager present. Share the purpose up front and say what you will do with what you hear.",
+    "bullets": [
+     "Three open questions: what is working, what is hard, what would help",
+     "Someone else takes notes, so you can focus on listening",
+     "No names attached when you share themes later"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Listen fully, then report back",
+    "body": "Ask, then wait. Reflect what you heard and ask for more before you respond. Resist the urge to correct or explain in the room. Within two weeks, share the themes and what you will do about them. If anything raised involves harassment, safety, or other policy matters, route it to HR rather than handling it in the session."
+   },
+   {
+    "kind": "example",
+    "title": "When someone pushes back in the session",
+    "instead": "\"I think there is a misunderstanding. Let me explain why we chose this approach.\"",
+    "tryThis": "\"That is useful. What has made it hardest for you so far? Say more about that.\"",
+    "why": "Explaining turns a listening session back into a pitch, and others go quiet. Asking for more shows that honest input is welcome."
+   },
+   {
+    "kind": "check",
+    "question": "In a listening session, someone says the new process \"makes no sense and nobody asked us.\" Others nod. What is the best response?",
+    "options": [
+     "Thank them, ask what part makes the least sense, and invite others to add",
+     "Reassure the group that leadership thought this through very carefully",
+     "Briefly explain the reasoning so the group has the full picture",
+     "Say you hear their frustration and will pass it on to leadership"
+    ],
+    "answer": 0,
+    "explain": "Asking for specifics and inviting others keeps the session focused on listening and surfaces what to fix. Promising to pass it on sounds supportive, but it ends the conversation before you understand the problem."
+   },
+   {
+    "kind": "action",
+    "title": "Try it this week",
+    "body": "Schedule one 30 minute listening session with a small group affected by a current change. Write your three open questions in advance, ask someone to take notes, and commit to sharing the themes within two weeks."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Remember",
+    "bullets": [
+     "A listening session is for understanding, not defending the plan.",
+     "Small groups, open questions, and no explaining in the room.",
+     "Share the themes and your response, or people stop talking."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-36",
+  "week": 36,
+  "focus": "communication",
+  "minutes": 5,
+  "title": "Running the meetings that run the organization",
+  "subtitle": "Make your recurring meetings decide, align, and travel well",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Running the meetings that run the organization",
+    "body": "Your recurring meetings are where priorities get set and messages start their trip through the organization. Yet many leaders run them on autopilot, then wonder why the same issues come back every week."
+   },
+   {
+    "kind": "idea",
+    "title": "Give every meeting one job",
+    "body": "A meeting that tries to inform, decide, and brainstorm at once usually does none of them well. Name the main job at the top of the agenda so people know how to prepare and how to take part. If the job is only to share updates, ask whether a short written note would do.",
+    "bullets": [
+     "Decide: a clear choice leaves the room",
+     "Solve: the group works on a real problem",
+     "Align: everyone hears the same message at the same time",
+     "Connect: the team builds trust and context"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Surface disagreement before the decision",
+    "body": "In senior meetings, people often keep their doubts quiet and raise them later in the hallway. That is how decisions get quietly undone. Ask for concerns while they can still change the outcome, and invite quieter voices by name, ideally with some notice.",
+    "bullets": [
+     "\"What would make this fail?\"",
+     "\"Who sees this differently?\"",
+     "\"What are we not saying?\""
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "Closing the meeting",
+    "instead": "\"Great discussion, everyone. Let’s keep moving on this.\"",
+    "tryThis": "\"Before we go: we decided to pilot the new schedule at two sites. Maya owns it, we check in on the 15th, and each of you tells your team by Friday using the same three points.\"",
+    "why": "Meetings run the organization only when decisions leave the room intact. Naming the decision, owner, date, and message out loud prevents ten different versions of what happened."
+   },
+   {
+    "kind": "idea",
+    "title": "Plan the message, not just the decision",
+    "body": "When the people in the room lead other teams, every decision becomes a message that will travel. Take two minutes at the end to agree on what can be shared, what stays in the room for now, and the key points everyone will use. Consistent words from every leader build trust faster than any memo."
+   },
+   {
+    "kind": "check",
+    "question": "Your weekly leadership meeting has just agreed to merge two support queues. Priya, one of your managers, stayed silent the whole time, and last month she had concerns about this idea. What is your best move?",
+    "options": [
+     "Move on. Priya is an experienced leader, and she would have spoken up if it really mattered to her.",
+     "Before closing, say: \"Priya, you raised concerns about this last month. What still worries you?\"",
+     "Thank everyone warmly for the great energy and send a friendly recap so the whole group feels included.",
+     "Message Priya privately after the meeting: \"Are you okay with what the group decided today?\""
+    ],
+    "answer": 1,
+    "explain": "Asking in the room, while the decision can still change, gives Priya a real chance to shape it and shows everyone that doubts are welcome. A warm recap or a private check in after the fact invites the hallway conversation you want to avoid."
+   },
+   {
+    "kind": "action",
+    "title": "Audit one recurring meeting",
+    "body": "Pick one recurring meeting you lead. In one sentence, write its main job and the decisions it should produce. Put that sentence at the top of the next agenda, and end that meeting by reading back each decision, owner, and date."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Meetings that move the work",
+    "bullets": [
+     "Give each meeting one clear job",
+     "Invite disagreement while it can still change the outcome",
+     "Close with the decision, the owner, the date, and the shared message"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-37",
+  "week": 37,
+  "focus": "communication",
+  "minutes": 5,
+  "title": "Fair recognition: who are you not seeing?",
+  "subtitle": "Notice the work that happens outside your line of sight",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Fair recognition: who are you not seeing?",
+    "body": "Most leaders believe they recognize people fairly. But praise tends to follow whoever is closest, loudest, or most like us, and the people doing quiet, steady work can go months without hearing that it matters."
+   },
+   {
+    "kind": "idea",
+    "title": "Recognition follows visibility",
+    "body": "You can only thank people for work you notice. Some work is easy to see, like a big presentation or a late night fix. Other work keeps everything running and stays invisible unless you go looking for it.",
+    "bullets": [
+     "People on other shifts, sites, or time zones",
+     "Remote teammates you rarely see in the hallway",
+     "Quieter people who do not talk about their wins",
+     "Behind the scenes work like training others or fixing processes"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Look at your own pattern",
+    "body": "Good intentions are not enough, so check the evidence. Scroll back through a month of your thank you messages, shout outs, and team meeting mentions. Notice whose names show up again and again, and whose names never appear. The gap is rarely about effort. It is usually about where you were looking."
+   },
+   {
+    "kind": "example",
+    "title": "Make it specific",
+    "instead": "\"Thanks for all your hard work, team!\"",
+    "tryThis": "\"Lin, the new hire checklist you built cut our onboarding questions in half. Three people mentioned it to me this week. Thank you.\"",
+    "why": "General praise lands on no one in particular. Naming the person, the action, and the impact shows you actually saw the work, which is what makes recognition feel real."
+   },
+   {
+    "kind": "idea",
+    "title": "Ask people what they value",
+    "body": "Recognition only works if it fits the person. Some people love a public shout out, while others would rather get a private note or a chance to take on a bigger project. Ask once, remember the answer, and widen your view by asking the team who has helped them lately.",
+    "bullets": [
+     "\"How do you like to be thanked?\"",
+     "\"Who made your week easier, and how?\""
+    ]
+   },
+   {
+    "kind": "check",
+    "question": "At your monthly team meeting you always thank the two people who lead client calls. Tomás, who works nights, has quietly rebuilt the handoff notes that make those calls go smoothly. What is the best way to start fixing this?",
+    "options": [
+     "Keep thanking the client leads, since their calls are what clients actually see and value.",
+     "Give Tomás a gift card with a warm note that says \"Thanks for everything you do behind the scenes!\"",
+     "Name Tomás and the handoff notes at the next meeting, and ask the night shift what else you are missing.",
+     "Thank the whole team equally from now on so that no one ever feels left out of recognition."
+    ],
+    "answer": 2,
+    "explain": "Naming the specific work in front of the team makes it visible, and asking the night shift widens what you can see next time. The gift card is kind but vague, and thanking everyone equally removes the specifics that make recognition meaningful."
+   },
+   {
+    "kind": "action",
+    "title": "Run a five minute recognition audit",
+    "body": "List the people you recognized in the last month. Circle one person who is missing and whose work you rely on. Before Friday, thank them for one specific thing they did and the difference it made."
+   },
+   {
+    "kind": "takeaway",
+    "title": "See more, thank better",
+    "bullets": [
+     "Recognition follows visibility, so look where you usually do not",
+     "Check your pattern with evidence, not good intentions",
+     "Name the person, the action, and the impact"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-38",
+  "week": 38,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "1:1s with the managers you lead",
+  "subtitle": "Turn status check ins into real leadership conversations",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "1:1s with the managers you lead",
+    "body": "When you lead other managers, your 1:1s can easily turn into project updates. Meanwhile the hardest parts of their job, leading people, stay out of the conversation until something goes wrong."
+   },
+   {
+    "kind": "idea",
+    "title": "Talk about their leadership, not just their work",
+    "body": "Your managers already report on numbers and deadlines in other places. Use the 1:1 for what only you can help with: how they lead. Make room for their people, their decisions, and their own growth as a leader.",
+    "bullets": [
+     "A people situation they are thinking about",
+     "A decision they are unsure about",
+     "A skill they want to build this quarter"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Coach before you solve",
+    "body": "When a manager brings you a problem, it is tempting to hand over the answer. That feels efficient, but it teaches them to bring every problem to you. Ask what they have tried and what options they see first. Offer your view after they have done their own thinking.",
+    "bullets": [
+     "\"What have you tried so far?\"",
+     "\"What options do you see?\"",
+     "\"What would you do if I weren’t here?\""
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "Opening the 1:1",
+    "instead": "\"So, any updates on the project?\"",
+    "tryThis": "\"Let’s start with your team. What’s one people situation on your mind this week?\"",
+    "why": "The first question sets the agenda. Starting with people signals that leading them is the real work, and it surfaces small issues while they are still easy to address."
+   },
+   {
+    "kind": "idea",
+    "title": "Be a channel in both directions",
+    "body": "Your managers are the link between you and most of the organization. Ask what they are hearing from their teams, and check how they plan to share key messages from your level. A few minutes on this keeps messages consistent and helps you learn about problems before they grow."
+   },
+   {
+    "kind": "check",
+    "question": "In your 1:1, Dana, a new manager, says: \"Two people on my team keep clashing in meetings, and I’m not sure what to do.\" You have handled this situation many times. What is the best response?",
+    "options": [
+     "\"That’s a tough one. What have you noticed so far, and what options are you weighing?\"",
+     "\"Here’s what works: meet with each of them separately, then bring them together. Make sense?\"",
+     "\"Don’t worry, you’re doing great. I’ll sit in on your next meeting and handle it.\""
+    ],
+    "answer": 0,
+    "explain": "Asking first helps Dana build her own judgment and shows you trust her to lead. Giving the answer right away skips her thinking, and stepping in yourself, though kind, can undercut her authority with her team."
+   },
+   {
+    "kind": "action",
+    "title": "Add one standing question",
+    "body": "Before your next 1:1 with each manager you lead, add one question to the top of your shared agenda: \"What’s one people situation on your mind?\" Ask it first, before any project updates, and listen for at least two minutes before you offer advice."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Lead the leaders",
+    "bullets": [
+     "Use 1:1s for their leadership, not just their status",
+     "Ask about their thinking before sharing yours",
+     "Keep messages flowing both ways through your managers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-39",
+  "week": 39,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Coaching others through conflict",
+  "subtitle": "Help people handle their own tough conversations",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Coaching others through conflict",
+    "body": "When someone brings you a conflict with a coworker, the quickest fix is to step in and sort it out. But every time you carry the message for them, you teach the team that conflict is the boss’s job."
+   },
+   {
+    "kind": "idea",
+    "title": "Don’t take the problem off their hands",
+    "body": "Your role is to help the person handle the conversation, not to have it for them. Avoid judging who is right after hearing only one side, and avoid passing messages between people. Both feel helpful in the moment and usually make the conflict harder to resolve.",
+    "bullets": [
+     "Listen fully before you respond",
+     "Stay curious about the other person’s view too",
+     "Keep ownership with the person who came to you"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Help them get clear",
+    "body": "People often arrive with a mix of facts, feelings, and stories about the other person. A few calm questions help them sort it out and find what they actually want. Clarity usually lowers the heat before the real conversation even starts.",
+    "bullets": [
+     "\"What happened, exactly?\"",
+     "\"What do you want to be different?\"",
+     "\"What might you have contributed?\"",
+     "\"What would you like them to understand?\""
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "When they ask you to step in",
+    "instead": "\"Don’t worry about it. I’ll talk to him today.\"",
+    "tryThis": "\"That sounds frustrating. What would you want him to understand, and how could you open that conversation?\"",
+    "why": "Acknowledging the feeling keeps trust, and the question puts them back in charge. You can still offer to practice with them or check in after they talk."
+   },
+   {
+    "kind": "idea",
+    "title": "Rehearse, then follow up",
+    "body": "A short rehearsal of the first sentence builds confidence and catches blaming words before they come out. Afterward, check in to ask how it went and what they learned. Know your limits too: harassment, discrimination, threats, or safety concerns are not coaching topics. Those go to HR and follow company policy."
+   },
+   {
+    "kind": "check",
+    "question": "Amara tells you that a teammate keeps taking credit for her work in client emails. She asks you to \"have a word with him.\" Nothing she describes involves harassment or safety. What is your best first step?",
+    "options": [
+     "Reassure her that you will handle it with him quietly so she does not have to feel awkward.",
+     "Forward her concern to HR right away so the situation is documented and handled formally.",
+     "Tell her that you believe her completely and that he has done this kind of thing before.",
+     "Acknowledge the frustration, then help her plan what to say to him, and offer to check in after."
+    ],
+    "answer": 3,
+    "explain": "Helping Amara prepare keeps the conversation where it belongs and builds her skill for next time. Handling it for her feels kind but teaches dependence, agreeing with her side can deepen the divide, and HR is for the serious concerns this situation does not involve."
+   },
+   {
+    "kind": "action",
+    "title": "Practice the coaching questions",
+    "body": "Write the four questions from this lesson on a sticky note or in your phone. The next time someone brings you a conflict this week, ask at least two of them before you offer any opinion of your own."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Coach the conversation",
+    "bullets": [
+     "Help people have the conversation instead of having it for them",
+     "Use questions to separate facts, feelings, and goals",
+     "Route harassment, discrimination, threats, and safety to HR"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-40",
+  "week": 40,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Team communication agreements",
+  "subtitle": "Turn unspoken habits into shared, simple norms",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Team communication agreements",
+    "body": "Every team has communication rules. Most of them are unspoken, so people guess. One person expects a reply within the hour, another checks messages twice a day, and both quietly decide the other is the problem."
+   },
+   {
+    "kind": "idea",
+    "title": "Unspoken norms create friction",
+    "body": "Many team tensions are not about personality. They come from different assumptions about how and when to communicate. Naming those assumptions turns blame into a practical question the team can solve together.",
+    "bullets": [
+     "How fast do we reply, and on which channel?",
+     "What counts as urgent, and how do we flag it?",
+     "What do we expect after hours or on days off?",
+     "Where do decisions get written down?"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Build the agreements together",
+    "body": "Agreements you hand down feel like rules. Agreements the team writes feel like promises. Ask everyone what helps and what gets in the way, then keep only a handful of specific behaviors that anyone could observe. Five clear agreements beat twenty vague values.",
+    "bullets": [
+     "\"Urgent means a phone call, not a chat message.\"",
+     "\"We reply to chat within four working hours.\"",
+     "\"Every meeting ends with written next steps.\""
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "When an agreement slips",
+    "instead": "\"Some people still aren’t following our norms. Please do better.\"",
+    "tryThis": "\"We agreed urgent requests come by phone. This week three came by chat after hours. Is that agreement still working for us, or do we need to adjust it?\"",
+    "why": "Naming the specific pattern without singling anyone out keeps the focus on the agreement. Asking whether it still works treats the team as owners, not rule breakers."
+   },
+   {
+    "kind": "idea",
+    "title": "Keep them alive",
+    "body": "Agreements fade unless you return to them. Post them where the team works, walk new hires through them, and review them every few months. Make it normal for anyone, including you, to point out a slip kindly. When you break one yourself, say so first."
+   },
+   {
+    "kind": "check",
+    "question": "Your hybrid team is frustrated: remote members feel left out of decisions made in quick office chats. You want to set a communication agreement. What is the best way to start?",
+    "options": [
+     "Write a clear policy that all decisions must be posted in the team channel, then share it at the next meeting.",
+     "Name the pattern at the next meeting, ask how it affects people, and draft one agreement together.",
+     "Ask the office staff to be more thoughtful about including remote colleagues from now on, starting this week."
+    ],
+    "answer": 1,
+    "explain": "Naming the pattern and drafting the agreement together builds ownership, so people actually keep it. A policy handed down may be sensible but feels imposed, and asking for more thoughtfulness is warm but too vague to change behavior."
+   },
+   {
+    "kind": "action",
+    "title": "Ask one question",
+    "body": "At your next team meeting, ask: \"What’s one communication habit that slows us down?\" Give everyone a minute to think, collect the answers, and pick one to turn into a specific agreement you will try for the next two weeks."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Agree on how you talk",
+    "bullets": [
+     "Name unspoken norms before they turn into blame",
+     "Write a few specific agreements together",
+     "Revisit them often and model them yourself"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-41",
+  "week": 41,
+  "focus": "change",
+  "minutes": 5,
+  "title": "Sharing hard news with dignity",
+  "subtitle": "Be clear, be human, and know what belongs with HR",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Sharing hard news with dignity",
+    "body": "Sooner or later you will share news people do not want to hear: a project cut, a restructure, or roles being eliminated. You want to be kind, and you also have limits on what you know and can say."
+   },
+   {
+    "kind": "idea",
+    "title": "Lead with the news",
+    "body": "When leaders are nervous, they warm up with long context and leave people bracing for the blow. Say the core message early, in plain words, then give the reasons briefly. Clarity is a form of respect, because it lets people start processing instead of guessing.",
+    "bullets": [
+     "Share it in person or on live video when you can",
+     "Choose a private, unhurried time",
+     "Avoid soft words that blur what is happening"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Know your lane, and say so",
+    "body": "Before the conversation, work with HR to separate what you can share, what you cannot, and what is not decided yet. HR and company policy lead on details like severance, benefits, selection, and timing for any layoff. You do not give legal opinions or guess. Saying \"I don’t know, and here is who does\" builds more trust than a confident wrong answer."
+   },
+   {
+    "kind": "example",
+    "title": "Telling the team",
+    "instead": "\"I can’t really say much, but don’t worry. I’m sure it will all work out.\"",
+    "tryThis": "\"I have hard news. Our team is being reduced by four roles. Everyone affected is hearing directly today, with HR. I’ll share what I know, I won’t guess at what I don’t, and I’ll stay after for questions.\"",
+    "why": "Vague comfort sounds kind but leaves people anxious and unsure whom to trust. A clear message with honest limits treats people as adults and shows them where to get real answers."
+   },
+   {
+    "kind": "idea",
+    "title": "Make room for the reaction",
+    "body": "People may go quiet, get angry, or cry. You do not need to fix it or defend the decision. Pause, acknowledge what you see, and let silence happen. Keep the focus on them, not on how hard this has been for you. Then remember the people who stay: they need a follow up conversation too."
+   },
+   {
+    "kind": "check",
+    "question": "Right after you share that his role is being eliminated, Malik asks: \"What about my severance? And is this even legal?\" HR has asked you to route these questions to them. What is your best response?",
+    "options": [
+     "\"I’m sure the company will treat you fairly. Try not to worry about that part right now.\"",
+     "\"I think it was about two weeks per year last time, but please don’t quote me on that.\"",
+     "\"Those are fair questions, and you deserve accurate answers. Jenna from HR can meet today.\"",
+     "\"I understand. Honestly, I didn’t agree with this either, but my hands were tied.\""
+    ],
+    "answer": 2,
+    "explain": "Taking the questions seriously and connecting Malik to HR gives him reliable answers without you guessing about pay or legal matters. Reassurance sounds warm but dodges his question, a guess can be wrong, and distancing yourself from the decision erodes trust."
+   },
+   {
+    "kind": "action",
+    "title": "Make a three column note",
+    "body": "Think of one difficult message you may need to deliver soon. Write three short lists: what I can say, what I cannot say, and what I do not know yet. Review it with HR or your manager before the conversation."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Hard news, handled with care",
+    "bullets": [
+     "Lead with the message in plain words",
+     "Stay in your lane: HR leads on layoff details, and you never give legal advice",
+     "Make space for reactions, and follow up with those who stay"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-42",
+  "week": 42,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Reversing course without losing trust",
+  "subtitle": "How to undo a decision in the open and keep your credibility",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Reversing course without losing trust",
+    "body": "You announced a change, and now the evidence says it was the wrong call. Backing out feels like losing face, but holding on to a bad decision costs far more trust."
+   },
+   {
+    "kind": "idea",
+    "title": "Changing your mind is not the problem",
+    "body": "People rarely lose trust because a leader changes direction. They lose trust when the reversal is hidden, spun, or arrives with no explanation. An honest reversal can show that you listen and that your reasons were real all along.",
+    "bullets": [
+     "Name the decision plainly",
+     "Say what you learned",
+     "Say what happens next"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Explain the evidence, not just the outcome",
+    "body": "Share what changed between the first decision and now. Was it new data, feedback from the team, or a cost you underestimated? When people can follow your reasoning, they can trust your next decision too.",
+    "bullets": [
+     "What we expected",
+     "What we actually saw",
+     "Why that changes the call"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Own the cost people paid",
+    "body": "Some people already adapted. They learned a new tool, changed a routine, or defended the change to their own peers. Acknowledge that effort directly, and tell them what you will do to make switching back as smooth as possible."
+   },
+   {
+    "kind": "example",
+    "title": "Say it straight",
+    "instead": "\"After further review, we’re pausing the rollout for now.\"",
+    "tryThis": "\"I made a call in March that isn’t working. The pilot showed slower handoffs, not faster. We’re going back to the old process on Monday, and I know many of you already put real work into the switch.\"",
+    "why": "It names the decision, the evidence, and the cost. Vague language invites people to fill the gap with worse stories."
+   },
+   {
+    "kind": "check",
+    "question": "Your team spent two weeks moving to a new scheduling system that you chose. Now you need to reverse it. Which opening is best for the team meeting?",
+    "options": [
+     "Thank everyone warmly for their flexibility, then move straight to the new plan so the meeting stays positive.",
+     "Say plainly that your decision did not work, share the data you saw, and acknowledge the effort they put in.",
+     "Explain that leadership decided to change direction, so the team understands this was out of your hands.",
+     "Ask the team whether they think the old system was really better before you share your own view of it."
+    ],
+    "answer": 1,
+    "explain": "Owning the call, showing the evidence, and naming their effort builds trust. Warm thanks without the why feels like spin, and pointing upward when it was your call erodes credibility. Asking for views is useful later, but first people need clarity on the decision."
+   },
+   {
+    "kind": "action",
+    "title": "Draft your reversal in three lines",
+    "body": "Think of one decision you have doubts about, or one you changed recently. In under 10 minutes, write three sentences: what we decided, what we learned, and what happens next. Read it aloud. If any line sounds vague, rewrite it until a new team member would understand it."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Reverse in the open",
+    "bullets": [
+     "A clear reversal can build trust; a hidden one spends it.",
+     "Share the evidence so people can follow your reasoning.",
+     "Acknowledge the effort people already invested."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-43",
+  "week": 43,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Leading change at scale",
+  "subtitle": "Keep the message clear as it travels through many teams",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Leading change at scale",
+    "body": "A change that works with one team can stall across ten. The message you gave clearly in one room gets diluted, reshaped, or lost by the time it reaches the front line."
+   },
+   {
+    "kind": "idea",
+    "title": "Your managers are the message",
+    "body": "At scale, most people hear about a change from their direct manager, not from you. If those managers are confused or quietly skeptical, that is what spreads. Brief managers before everyone else, and give them room to ask the hard questions first.",
+    "bullets": [
+     "Brief managers a day or two early",
+     "Give them the why, not just the what",
+     "Invite their doubts in private first"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Give people a core message they can carry",
+    "body": "Write the change in three or four plain sentences that anyone could repeat accurately. Then let each team add what it means for them locally. The core stays the same; the examples change.",
+    "bullets": [
+     "One shared core message",
+     "Local translation by each leader",
+     "A single place for updates and questions"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Build listening loops, not just broadcasts",
+    "body": "A broadcast tells you what was sent, not what was heard. Set up simple ways to hear back: a short pulse question, a shared question log, or managers reporting the top three concerns each week. Then answer the questions you collect, visibly."
+   },
+   {
+    "kind": "example",
+    "title": "Equip, don’t just forward",
+    "instead": "\"Please cascade this deck to your teams by Friday.\"",
+    "tryThis": "\"Here’s the core message in four sentences. Take ten minutes to think about what it means for your team, then bring me the two questions you expect to hear.\"",
+    "why": "Managers who have made sense of a change themselves explain it far better than managers who forward slides."
+   },
+   {
+    "kind": "check",
+    "question": "You’re rolling out a new planning process across six departments. One week in, two departments are using it and four have barely started. What should you do first?",
+    "options": [
+     "Send a firm reminder to all six departments with the deadline and a link to the training materials.",
+     "Publicly thank the two departments that adopted it quickly, so the others feel inspired to follow.",
+     "Talk with the four lagging managers to learn what is getting in the way for their teams.",
+     "Schedule a company wide town hall to repeat the rationale and take questions from everyone."
+    ],
+    "answer": 2,
+    "explain": "Slow adoption usually signals a real obstacle: workload, unclear steps, or manager doubt. A reminder or a town hall repeats the message without finding the block. Public thanks feels encouraging but can read as shaming the others."
+   },
+   {
+    "kind": "action",
+    "title": "Write your four sentence core",
+    "body": "Pick a change you are leading or supporting. Write it in four sentences: what is changing, why, what stays the same, and where people can ask questions. Share it with one manager this week and ask, \"What would your team ask first?\""
+   },
+   {
+    "kind": "takeaway",
+    "title": "Scale through people",
+    "bullets": [
+     "Managers carry the change, so brief them first.",
+     "Keep one core message and let teams translate it locally.",
+     "Listen for what was heard, then answer it visibly."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-44",
+  "week": 44,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Shifting a culture one behavior at a time",
+  "subtitle": "Small, visible behaviors change culture more than big announcements",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Shifting a culture one behavior at a time",
+    "body": "Everyone agrees the culture should change, yet nothing moves. Values posters and big announcements rarely change how people actually work on a Tuesday afternoon."
+   },
+   {
+    "kind": "idea",
+    "title": "Make it a behavior you can see",
+    "body": "\"Be more collaborative\" is too vague to practice. Pick one observable behavior instead, like \"share drafts when they are half done, not finished.\" If two people could watch a meeting and agree whether it happened, it is specific enough."
+   },
+   {
+    "kind": "idea",
+    "title": "Model it first, and out loud",
+    "body": "People watch what leaders do far more closely than what they say. When you practice the new behavior, name it so others notice: \"I’m sharing this early on purpose, so you can shape it.\" Your example gives everyone else permission."
+   },
+   {
+    "kind": "idea",
+    "title": "Notice it, reward it, and stop tolerating the opposite",
+    "body": "Culture shifts when the new behavior gets noticed and the old one quietly stops working. Thank people specifically when they try it. When the old pattern shows up, address it calmly and privately, every time.",
+    "bullets": [
+     "Recognize the behavior, not just the result",
+     "Remove small barriers that make it hard",
+     "Stay consistent, especially under pressure"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "From slogan to practice",
+    "instead": "\"We need to be a more open, feedback friendly culture.\"",
+    "tryThis": "\"For the next month, let’s end every project review with one thing that worked and one thing to change. I’ll go first.\"",
+    "why": "A concrete, time bound behavior is easy to try and easy to notice. Going first shows that it is safe."
+   },
+   {
+    "kind": "check",
+    "question": "You want your team to raise problems earlier. In a meeting, a junior analyst flags a risk that could delay a launch you care about. Which response best shifts the culture?",
+    "options": [
+     "Thank them for flagging it early, then ask what they think the team should look at first.",
+     "Reassure them warmly that the launch is in good shape and the team has it covered.",
+     "Note the risk and say you will discuss it offline so the meeting can stay on track.",
+     "Ask why it was not raised sooner, so the team learns to flag risks even earlier."
+    ],
+    "answer": 0,
+    "explain": "The moment someone tries the new behavior is when the culture gets decided. Thanking them and engaging with the risk rewards it in public. Reassurance dismisses the concern, taking it offline can look like burying it, and asking why it was late punishes the very behavior you want."
+   },
+   {
+    "kind": "action",
+    "title": "Choose one behavior and go first",
+    "body": "Write down one behavior you want to see more of on your team, in words specific enough to observe. This week, do it yourself at least once in front of the team and name it out loud. Then watch for the first person who tries it and thank them specifically."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Culture moves one behavior at a time",
+    "bullets": [
+     "Choose a behavior people can see, not a value on a wall.",
+     "Model it out loud so others know it is safe.",
+     "Reward it every time, and stop tolerating the opposite."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-45",
+  "week": 45,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Telling a story that moves people",
+  "subtitle": "Turn facts into a short, true story that leads to action",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Telling a story that moves people",
+    "body": "You have the data, the slides, and a solid case, yet the room stays flat. Facts inform people, but a well told story is what helps them remember and act."
+   },
+   {
+    "kind": "idea",
+    "title": "Start with a person, not a strategy",
+    "body": "Abstract goals are hard to feel. A real moment with a real person, like a customer, a colleague, or your earlier self, gives people something to picture. Keep it true, and ask permission if the story belongs to someone else."
+   },
+   {
+    "kind": "idea",
+    "title": "Use a simple shape",
+    "body": "Most strong stories follow the same arc. Someone faced a challenge, something was at stake, a choice was made, and something changed. You can tell that in under a minute.",
+    "bullets": [
+     "The moment: where and who",
+     "The tension: what was at stake",
+     "The turn: what happened or was decided",
+     "The point: why it matters for us now"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Connect it to the ask",
+    "body": "A story without a point is just entertainment. End by linking it clearly to what you need from people now. One sentence is enough: \"That’s why I’m asking each of you to...\""
+   },
+   {
+    "kind": "example",
+    "title": "Make the number human",
+    "instead": "\"Customer satisfaction dropped four points last quarter, so we need to improve response times.\"",
+    "tryThis": "\"Last month a customer waited six days for an answer about a billing error. She told us she felt invisible. That’s why we’re setting a two day response goal.\"",
+    "why": "The number is still true, but the story makes it human. People act on what they can picture."
+   },
+   {
+    "kind": "check",
+    "question": "You’re introducing a new handoff checklist to a team that feels it just adds paperwork. Which opening is most likely to move them?",
+    "options": [
+     "Share three statistics on handoff errors across the industry to show how common the problem is.",
+     "Tell a dramatic story from another company, adding a few details to make it more memorable.",
+     "Open with a warm thank you for their hard work, then walk through each step of the checklist.",
+     "Briefly share a real handoff here that went wrong, names left out, then link it to the checklist."
+    ],
+    "answer": 3,
+    "explain": "A true, local story makes the problem real for this team and connects straight to the ask. Statistics inform but rarely move people. Embellishing a story risks trust if anyone checks, and a warm thank you does not answer why the change matters."
+   },
+   {
+    "kind": "action",
+    "title": "Find your one minute story",
+    "body": "Think of a message you need to deliver soon. Spend 10 minutes finding one true moment that shows why it matters. Write it in four lines: moment, tension, turn, point. Practice it once out loud and time it."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Stories move people",
+    "bullets": [
+     "Start with a real person and a real moment.",
+     "Follow a simple arc: moment, tension, turn, point.",
+     "Always tie the story to a clear ask."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-46",
+  "week": 46,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "The hard conversation, start to finish",
+  "subtitle": "Open clearly, stay curious, and close with real next steps",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "The hard conversation, start to finish",
+    "body": "You know you need to have the conversation, and you have been putting it off for weeks. Waiting rarely makes it easier; it usually makes the issue bigger and the talk harder."
+   },
+   {
+    "kind": "idea",
+    "title": "Prepare the opening, not a script",
+    "body": "Many hard conversations go wrong in the first 30 seconds. Write your first two sentences in advance: the topic and why it matters. Then stop talking and listen. Scripting the rest makes you rigid just when you need to be curious."
+   },
+   {
+    "kind": "idea",
+    "title": "Stay curious in the middle",
+    "body": "Once the issue is named, your job is to understand their view before solving anything. Ask open questions, reflect back what you hear, and let silence do some work. Emotions are normal; acknowledge them without rushing to fix them.",
+    "bullets": [
+     "\"Help me understand how you see it.\"",
+     "\"What am I missing?\"",
+     "\"It sounds like this has been frustrating.\""
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "End with clear next steps",
+    "body": "A conversation that ends with a vague \"let’s keep an eye on it\" often has to happen again. Agree on what each of you will do and when you will check in. Then follow up as promised.",
+    "bullets": [
+     "Summarize what you both agreed",
+     "Set a specific check in date",
+     "Involve HR first if the issue touches conduct, safety, or formal action"
+    ]
+   },
+   {
+    "kind": "example",
+    "title": "Name it kindly and directly",
+    "instead": "\"So, how are things going? Anything on your mind lately?\"",
+    "tryThis": "\"I want to talk about the last three client reports that went out late. It matters because the client has noticed. I’d like to hear your side first.\"",
+    "why": "Naming the topic directly is kinder than circling around it. It lowers anxiety and opens a real dialogue."
+   },
+   {
+    "kind": "check",
+    "question": "Ten minutes into a hard conversation about missed deadlines, your team member says, \"I’m drowning, and no one has noticed.\" What is your best next move?",
+    "options": [
+     "Tell them you understand completely, and that everyone on the team is feeling stretched right now.",
+     "Pause the deadline topic and ask them to tell you more about what drowning looks like for them.",
+     "Reassure them that you value their work, then return gently to the deadline plan you prepared.",
+     "Offer to take two projects off their plate right away so they feel supported by you straight away."
+    ],
+    "answer": 1,
+    "explain": "New information like this changes the conversation, so curiosity comes first. Saying everyone is stretched minimizes their experience. Returning to your plan signals you did not really hear them, and solving before understanding may fix the wrong problem."
+   },
+   {
+    "kind": "action",
+    "title": "Write your first two sentences",
+    "body": "Pick one conversation you have been avoiding. In under 10 minutes, write your first two sentences: the topic, named plainly, and why it matters. Then write the one open question you will ask next. Put a time on your calendar to have the conversation."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Start clear, stay curious, end concrete",
+    "bullets": [
+     "Name the topic in your first two sentences.",
+     "Understand their view before you solve anything.",
+     "Close with agreed next steps and a follow up date."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-47",
+  "week": 47,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Crisis communication: the first hour",
+  "subtitle": "Safety first, then steady, honest updates within your company’s plan",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Crisis communication: the first hour",
+    "body": "Something serious has happened, and people are looking at you. You feel pressure to say something right away, but the first hour is about safety, facts, and following your company’s plan."
+   },
+   {
+    "kind": "idea",
+    "title": "Safety comes before every message",
+    "body": "If anyone may be in danger, your first job is to make sure people are safe and that emergency services are called when needed. Follow your company’s emergency procedures exactly. Communication comes second, and it should support safety, never slow it down.",
+    "bullets": [
+     "Call emergency services if anyone is at risk",
+     "Follow your site’s emergency plan",
+     "Alert the contacts your policy names, such as security or HR"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Know your role in the plan",
+    "body": "Most organizations have an emergency and communications policy that says who speaks, to whom, and when. As a people leader, your role is usually to support your team and pass on approved information, not to talk to media or make official statements.",
+    "bullets": [
+     "Route media and outside questions to the designated team",
+     "Share only confirmed, approved information",
+     "Escalate early; don’t wait for certainty"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "What you know, what you don’t, and when you’ll update",
+    "body": "Silence fills with rumor. Even when details are limited, a short, honest update helps people feel steadier. Avoid guessing about causes, blame, or who was involved; privacy matters and speculation can cause real harm. Then keep your promise about the next update."
+   },
+   {
+    "kind": "example",
+    "title": "Steady, not silent",
+    "instead": "\"I don’t know anything yet, so I can’t really say much.\"",
+    "tryThis": "\"Everyone on our floor is safe. Here’s what we know so far, and what we don’t. Please follow the instructions from security. I’ll update you by 2 p.m., even if there’s no news.\"",
+    "why": "It leads with safety, separates facts from unknowns, and sets a time for the next update. That steadiness matters more than having every answer."
+   },
+   {
+    "kind": "check",
+    "question": "There has been an incident at another site. A reporter calls your cell asking for comment, and your team is asking what happened. What should you do?",
+    "options": [
+     "Give the reporter a brief, factual comment so the company does not appear to be hiding anything.",
+     "Tell your team everything you have heard so far, so they do not feel left out of the loop.",
+     "Refer the reporter to the designated team, then share only confirmed updates with your team.",
+     "Decline to talk with anyone at all until the full investigation is completely finished."
+    ],
+    "answer": 2,
+    "explain": "Company policy usually routes media to a designated spokesperson, and your team needs confirmed facts, not rumors. A quick comment to the reporter can spread errors and break policy. Passing on everything you heard spreads speculation, and going silent leaves your team anxious."
+   },
+   {
+    "kind": "action",
+    "title": "Find your crisis contacts now",
+    "body": "Take 10 minutes this week to locate your company’s emergency procedures and crisis communication policy. Save the key contacts in your phone: security, HR, and the communications team. Note where your team gathers in an emergency and who you report to."
+   },
+   {
+    "kind": "takeaway",
+    "title": "In a crisis, safety first",
+    "bullets": [
+     "Make sure people are safe and follow your emergency plan.",
+     "Follow company policy on who speaks and what is shared.",
+     "Share what you know, what you don’t, and when you’ll update."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-48",
+  "week": 48,
+  "focus": "change",
+  "minutes": 4,
+  "title": "After the change: review, celebrate, embed",
+  "subtitle": "Close the chapter well so the new way lasts",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "After the change: review, celebrate, embed",
+    "body": "The launch date passes and everyone wants to move on. But the weeks after a change decide whether it becomes how you work or quietly fades."
+   },
+   {
+    "kind": "idea",
+    "title": "Review without blame",
+    "body": "Hold a short review a few weeks after launch, once the dust has settled. Ask what worked, what was harder than expected, and what you would do differently. Keep the focus on the process, not on who got it wrong, so people speak freely.",
+    "bullets": [
+     "What did we expect to happen?",
+     "What actually happened?",
+     "What will we keep, change, or stop?"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Celebrate the effort, not just the result",
+    "body": "Change asks people to work in the dark for a while. Name the specific things people did to get through it: the extra training, the patience with a clunky tool, the honest feedback. Specific thanks tells people their effort was seen, even while the results are still settling."
+   },
+   {
+    "kind": "idea",
+    "title": "Embed it in the everyday",
+    "body": "A change sticks when it shows up in routines, not just in announcements. Look for places where the old way still lives: meeting agendas, onboarding guides, checklists, and the questions you ask in 1:1s. Update them so the new way becomes the easy way."
+   },
+   {
+    "kind": "example",
+    "title": "Closing the chapter well",
+    "instead": "\"Great, we’re live. On to the next project.\"",
+    "tryThis": "\"We’re live, and that took real work from you. Before we move on, I want 30 minutes to hear what worked and what we should fix.\"",
+    "why": "It thanks people, signals that the change is not finished, and invites honest input while memories are fresh."
+   },
+   {
+    "kind": "check",
+    "question": "Six weeks after a new scheduling system launched, your team uses it, but two people still keep a private spreadsheet \"just in case.\" What is your best next step?",
+    "options": [
+     "Thank the team warmly for adopting the system and trust that the old spreadsheets will fade on their own.",
+     "Remind everyone at the next team meeting that the spreadsheets are no longer allowed.",
+     "Ask the two people what the spreadsheet gives them that the system does not, then fix the gap.",
+     "Plan a team celebration now so the new system feels finished and official."
+    ],
+    "answer": 2,
+    "explain": "A workaround is useful information. It often points to a real gap in the new way. Asking with curiosity lets you fix the gap and helps the change stick, while ignoring or banning the workaround leaves the doubt in place."
+   },
+   {
+    "kind": "action",
+    "title": "Set up a short look back",
+    "body": "Pick one recent change your team lived through. Take five minutes to add three questions to your next team meeting agenda: what worked, what was hard, and what should we keep, change, or stop. Then write down one specific contribution you will thank someone for."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Finish what you started",
+    "bullets": [
+     "Review a few weeks in, focused on the process, not on blame.",
+     "Thank people for specific effort, not just the outcome.",
+     "Update routines and tools so the new way is the easy way."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-49",
+  "week": 49,
+  "focus": "change",
+  "minutes": 4,
+  "title": "Making change stick: from project to habit",
+  "subtitle": "Keep the new way alive after the project ends",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Making change stick: from project to habit",
+    "body": "Projects have end dates. Habits do not. When the project team moves on, who keeps the new way alive?"
+   },
+   {
+    "kind": "idea",
+    "title": "Hand over ownership on purpose",
+    "body": "Many changes fade when the project team moves on and no one owns the new way. Name an owner inside the day to day team, someone who will notice drift and speak up. Make the handover a real conversation, not an email."
+   },
+   {
+    "kind": "idea",
+    "title": "Watch for drift, not failure",
+    "body": "Old habits return slowly, usually under pressure when deadlines loom. Drift is normal, and it is not proof that people are resisting. Check in at 30, 60, and 90 days with a simple question: where are we slipping back, and why?",
+    "bullets": [
+     "Look for workarounds and shortcuts",
+     "Notice what happens on busy weeks",
+     "Ask what makes the old way tempting"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Make the new way visible in how you lead",
+    "body": "People watch what you ask about, measure, and praise. If you never mention the change after launch, they conclude it no longer matters. Weave it into your regular questions, reviews, and recognition so it reads as normal work."
+   },
+   {
+    "kind": "example",
+    "title": "When the team slips back",
+    "instead": "\"I thought we agreed to do it the new way. Why is this still happening?\"",
+    "tryThis": "\"I’ve noticed we drift back to the old process on busy weeks. What makes the old way easier in those moments?\"",
+    "why": "Naming the pattern without blame invites people to solve the real obstacle with you, instead of defending themselves."
+   },
+   {
+    "kind": "check",
+    "question": "Your team’s new handoff process worked well for three months. Now the project lead has moved to another team, and handoffs are getting messy again. What do you do first?",
+    "options": [
+     "Agree with the team on who owns the process now and how you will all check on it.",
+     "Ask the former project lead to keep an eye on things from their new team for a while.",
+     "Send the team a friendly reminder with the original process document attached.",
+     "Wait a few more weeks to see whether the problem settles on its own."
+    ],
+    "answer": 0,
+    "explain": "Change fades when ownership is unclear. A named owner inside the team, plus an agreed way to check in, turns the project into a habit. Leaning on someone who has moved on, or on a reminder, only delays the problem."
+   },
+   {
+    "kind": "action",
+    "title": "Schedule your 30 day check",
+    "body": "Choose one change your team made in the last few months. Put a 15 minute check in on the calendar, and write the question you will open with: \"Where are we slipping back, and what would make the new way easier?\""
+   },
+   {
+    "kind": "takeaway",
+    "title": "Turn the project into a habit",
+    "bullets": [
+     "Hand ownership to someone in the daily team, out loud.",
+     "Expect drift and check in at 30, 60, and 90 days.",
+     "Keep asking about the change so it stays part of normal work."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-50",
+  "week": 50,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Grow the next leaders through conversation",
+  "subtitle": "Ask, stretch, and debrief so others learn to lead",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Grow the next leaders through conversation",
+    "body": "You want your people to step up, but it is often faster to just give the answer. Every time you do, you miss a chance to build a leader."
+   },
+   {
+    "kind": "idea",
+    "title": "Ask before you tell",
+    "body": "When someone brings you a problem, resist solving it right away. Ask what they have considered and what they would do if you were not there. Their judgment grows when they practice it, not when they watch yours.",
+    "bullets": [
+     "What options do you see?",
+     "What would you recommend?",
+     "What would make you more confident?"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Stretch, then support",
+    "body": "People grow through work that sits a little beyond their comfort zone. Offer a stretch assignment, like running a meeting or leading a small project, and agree on how you will support them. Be clear about what they own and when you will check in."
+   },
+   {
+    "kind": "idea",
+    "title": "Debrief the experience",
+    "body": "Much of the growth happens in the reflection after the work. After a stretch moment, take ten minutes to talk it through. Ask what went well, what surprised them, and what they would try next time. Then share one thing you noticed."
+   },
+   {
+    "kind": "example",
+    "title": "When they ask for the answer",
+    "instead": "\"Here’s what I’d do. Just send it to the client by Friday.\"",
+    "tryThis": "\"Before I weigh in, what would you recommend? Walk me through your thinking.\"",
+    "why": "It builds their judgment and confidence. You can still add your view after they share theirs."
+   },
+   {
+    "kind": "check",
+    "question": "A capable team member asks how to handle a tense email from a peer. You have handled many like it. What is the most developmental response?",
+    "options": [
+     "Draft a reply for them so they can see how an experienced leader handles it.",
+     "Tell them not to worry and offer to deal with the peer yourself this time.",
+     "Reassure them that tense emails are normal and it is best to wait a day.",
+     "Ask how they read the situation and what reply they would send, then coach."
+    ],
+    "answer": 3,
+    "explain": "Asking for their read and their draft builds their judgment, and you can still coach before anything is sent. Writing the reply for them or taking it over feels kind, but it keeps you as the one who solves things."
+   },
+   {
+    "kind": "action",
+    "title": "Turn one answer into a question",
+    "body": "This week, when someone brings you a decision you could make in seconds, pause and ask, \"What would you recommend?\" Listen fully before adding your view. Afterward, jot down one thing you learned about how they think."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Grow leaders by asking",
+    "bullets": [
+     "Ask for their thinking before you offer yours.",
+     "Offer stretch work with clear support and regular check ins.",
+     "Debrief afterward so the experience turns into learning."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-51",
+  "week": 51,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Teams that lead themselves",
+  "subtitle": "Clear decision rights, shared context, and safe mistakes",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Teams that lead themselves",
+    "body": "You may be the bottleneck without knowing it. If every decision waits for you, your team can only move as fast as your calendar."
+   },
+   {
+    "kind": "idea",
+    "title": "Be clear about decision rights",
+    "body": "Teams take ownership when they know which decisions are theirs. Sort the common decisions into three groups and share the list. Clarity removes the guessing and the waiting.",
+    "bullets": [
+     "The team decides",
+     "The team decides, then tells you",
+     "You decide, with the team’s input"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Share context, not just tasks",
+    "body": "People make good decisions when they understand the goals, the limits, and the reasons behind them. Share the bigger picture often: what the organization needs, which tradeoffs matter, and what success looks like. Context lets people act without asking."
+   },
+   {
+    "kind": "idea",
+    "title": "Respond to mistakes with learning",
+    "body": "A team will only take initiative if it is safe to get things wrong sometimes. When a team decision misses, ask together what you learned and what you would adjust. If you take back control after one mistake, people will stop deciding."
+   },
+   {
+    "kind": "example",
+    "title": "When the team asks permission",
+    "instead": "\"Let me think about it and get back to you.\"",
+    "tryThis": "\"This one is your call. You know the customer better than I do. Tell me what you decide.\"",
+    "why": "It hands the decision back with trust and a reason, and it keeps you informed without making you the gatekeeper."
+   },
+   {
+    "kind": "check",
+    "question": "You told your team they can set their own sprint priorities. Their first plan ranks a project you care about lower than you would. What do you do?",
+    "options": [
+     "Quietly adjust the plan yourself, since it is a small change and saves a debate.",
+     "Share the context you have about that project, then let the team make the call.",
+     "Praise the plan warmly in public and raise your concerns with the lead in private.",
+     "Take priority setting back for now, until the team has more experience."
+    ],
+    "answer": 1,
+    "explain": "Adding context respects their ownership and helps them decide well. Overriding them, or praising the plan while undercutting it in private, teaches people that the decision was never really theirs."
+   },
+   {
+    "kind": "action",
+    "title": "Hand back one decision",
+    "body": "Look at your calendar or inbox for one recurring decision your team brings to you. This week, tell them it is now theirs, share the context they need, and agree on how they will keep you informed."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Lead so the team can lead",
+    "bullets": [
+     "Make decision rights clear and write them down.",
+     "Share context generously so people can act without asking.",
+     "Treat early mistakes as learning, not a reason to take control back."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-52",
+  "week": 52,
+  "focus": "communication",
+  "minutes": 4,
+  "title": "Your leadership story: look back, look ahead",
+  "subtitle": "Celebrate a year of growth and choose what comes next",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Your leadership story: look back, look ahead",
+    "body": "You have spent a year practicing the conversations that matter. It is easy to rush into the next one without noticing how far you have come."
+   },
+   {
+    "kind": "idea",
+    "title": "Look back with honesty and kindness",
+    "body": "Reflection works best when you see both your growth and your gaps without judging yourself harshly. Think of a conversation you would have avoided a year ago that you now handle with more confidence. That shift is real progress, and it is worth naming.",
+    "bullets": [
+     "What do I do more often now?",
+     "Which conversation did I handle better than before?",
+     "Where do I still hold back?"
+    ]
+   },
+   {
+    "kind": "idea",
+    "title": "Celebrate what you built together",
+    "body": "Leadership growth often shows up in other people: a team member who speaks up more, a meeting that runs better, a hard conversation that ended with trust intact. Notice those moments and thank the people who shared them with you. Celebration fuels the next year of effort."
+   },
+   {
+    "kind": "idea",
+    "title": "Look ahead with one clear intention",
+    "body": "A long list of goals tends to fade within weeks. Instead, choose one communication habit to deepen next year. Tell someone you trust and ask them to notice when you practice it. Your leadership story is still being written, one conversation at a time."
+   },
+   {
+    "kind": "example",
+    "title": "Sharing your reflection with your team",
+    "instead": "\"Thanks for a great year, everyone. Let’s keep it up.\"",
+    "tryThis": "\"This year I learned to ask more and tell less, and many of you helped me see that. Next year I want to get better at hard feedback. Will you tell me how I’m doing?\"",
+    "why": "It models reflection, gives specific credit, and invites the team into your growth, which builds trust for the year ahead."
+   },
+   {
+    "kind": "check",
+    "question": "You are setting your leadership intention for next year. Which approach is most likely to lead to real growth?",
+    "options": [
+     "Write a full list of every skill you want to improve, so nothing gets missed.",
+     "Promise yourself to be a better communicator in every single conversation.",
+     "Pick one habit to deepen and ask someone you trust for feedback on it.",
+     "Wait for your annual review so your manager can set the goals with you."
+    ],
+    "answer": 2,
+    "explain": "One focused habit, plus someone who notices your progress, keeps growth specific and visible. A long list or a broad promise feels ambitious, but both are hard to practice in a real week."
+   },
+   {
+    "kind": "action",
+    "title": "Write your two line story",
+    "body": "Take ten minutes to write two sentences. The first: one way you lead differently than you did a year ago. The second: the one habit you will practice next year. Share it with one person who will cheer you on."
+   },
+   {
+    "kind": "takeaway",
+    "title": "Keep writing your story",
+    "bullets": [
+     "Notice and name how far you have come.",
+     "Celebrate the growth you see in the people around you.",
+     "Choose one habit for the year ahead and invite feedback on it."
+    ]
+   }
+  ]
+ }
+]

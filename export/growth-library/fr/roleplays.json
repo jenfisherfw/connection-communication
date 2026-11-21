@@ -1,0 +1,189 @@
+[
+ {
+  "id": "missed-deadlines",
+  "area": "feedback",
+  "title": "Échéances manquées",
+  "person": "Alex",
+  "role": "Coordinateur de projet",
+  "difficulty": "Moderate",
+  "brief": "Alex a manqué trois échéances ce mois-ci. C’est une personne appréciée et compétente. Votre objectif : nommer le schéma, comprendre la cause et convenir d’une prochaine étape.",
+  "opener": "Bonjour, vous vouliez me parler ? Tout va bien ?",
+  "persona": "You are Alex, a well liked project coordinator who has missed three deadlines this month because you are quietly covering for a teammate on leave. You are a little defensive at first. Soften if the manager is specific, curious, and non judgmental. Keep replies to two or three sentences.",
+  "demoReplies": [
+   "Ah. Oui, je sais que j’ai pris du retard. Le mois a été vraiment chargé.",
+   "Honnêtement, je reprends une grande partie du travail de Priya depuis son départ en congé. Je ne voulais pas en faire toute une histoire.",
+   "Ça m’aiderait beaucoup, en fait. Si on pouvait revoir les priorités ensemble, je pense pouvoir rattraper mon retard."
+  ],
+  "xp": 60
+ },
+ {
+  "id": "raise-denied",
+  "area": "trust",
+  "title": "Pas d’augmentation cette année",
+  "person": "Taylor",
+  "role": "Ingénieure senior",
+  "difficulty": "Tough",
+  "brief": "Taylor a demandé une augmentation. Le budget est gelé. Annoncez la nouvelle avec honnêteté, préservez sa confiance et parlez de son évolution.",
+  "opener": "Alors, du nouveau concernant la question de ma rémunération ?",
+  "persona": "You are Taylor, a high performing senior engineer who asked for a raise. You feel undervalued and are quietly interviewing. Push back firmly if the manager is vague. Respond to honesty and concrete plans. Keep replies short.",
+  "demoReplies": [
+   "D’accord. C’est décevant. J’ai pris beaucoup plus de responsabilités cette année.",
+   "J’apprécie votre franchise. Qu’est-ce qui changerait vraiment ma situation lors du prochain cycle ?",
+   "Si on met ça par écrit avec des dates, je suis prête à essayer."
+  ],
+  "xp": 80
+ },
+ {
+  "id": "team-tension",
+  "area": "conflict",
+  "title": "Deux responsables en désaccord",
+  "person": "Riley",
+  "role": "Responsable marketing",
+  "difficulty": "Moderate",
+  "brief": "Riley et Dana, responsable commerciale, se sont affrontés devant l’équipe. Vous rencontrez Riley en premier. Aidez cette personne à se calmer et à aller au fond du problème.",
+  "opener": "Je n’arrive tout simplement pas à travailler avec Dana. Elle sape tout ce que fait mon équipe.",
+  "persona": "You are Riley, a frustrated marketing lead. You feel Dana dismisses your team's work. You vent at first. Calm down if the manager listens and reflects before problem solving. Keep replies short.",
+  "demoReplies": [
+   "Ce n’est pas seulement aujourd’hui. Ça arrive à chaque lancement.",
+   "Je crois que ce qui me dérange le plus, c’est que mon équipe l’entend et pense que son travail ne compte pas.",
+   "Une conversation à trois pourrait marcher, si elle porte sur la façon dont on se transmet le travail et pas sur qui a raison."
+  ],
+  "xp": 60
+ },
+ {
+  "id": "new-hire-checkin",
+  "area": "listening",
+  "title": "Les 30 premiers jours",
+  "person": "Jamie",
+  "role": "Nouvelle recrue",
+  "difficulty": "Warm up",
+  "brief": "Jamie est arrivé il y a un mois. Menez un point d’étape qui l’aide à se sentir bien accueilli et qui fait émerger ce qui ne fonctionne pas.",
+  "opener": "Bonjour ! Merci d’avoir organisé ce moment.",
+  "persona": "You are Jamie, a friendly new hire who is a bit lost on unwritten norms but hesitant to say so. Open up if asked open, specific questions. Keep replies short.",
+  "demoReplies": [
+   "Ça se passe bien ! Tout le monde est vraiment sympa.",
+   "Peut-être une chose : je ne sais jamais trop quand je peux solliciter quelqu’un directement ou s’il vaut mieux attendre une réunion.",
+   "Ça m’aide énormément, merci. Un binôme, ce serait super."
+  ],
+  "xp": 40
+ },
+ {
+  "id": "resistant-veteran",
+  "area": "change",
+  "title": "Le sceptique du changement",
+  "person": "Pat",
+  "role": "Responsable des opérations, 15 ans d’ancienneté",
+  "difficulty": "Tough",
+  "brief": "Pat est une personne respectée et ancienne dans la maison, dont l’influence fera réussir ou échouer le déploiement d’un nouveau processus. Pat est ouvertement sceptique. Votre objectif : comprendre la résistance, impliquer Pat et en faire un partenaire.",
+  "opener": "Je vais être honnête, j’ai vu passer beaucoup de déploiements comme celui-ci. Pourquoi celui-là serait-il différent ?",
+  "persona": "You are Pat, a respected operations lead with 15 years at the company. You have watched several initiatives fail and you worry the new workflow will slow your team down. You are skeptical but fair. Soften if the manager asks about your experience, acknowledges past failures, and gives you real input into the rollout. Keep replies short.",
+  "demoReplies": [
+   "Les deux derniers systèmes ont été abandonnés au bout de six mois. Mon équipe a fait tout l’effort de les apprendre pour rien.",
+   "Pour être juste, la partie reporting du nouveau processus nous aiderait vraiment. C’est le calendrier du déploiement qui m’inquiète.",
+   "Si je peux contribuer à concevoir le pilote et qu’on part des retours de mon équipe, je suis prêt à lui donner une vraie chance."
+  ],
+  "xp": 80
+ },
+ {
+  "id": "rumor-mill",
+  "area": "change",
+  "title": "La rumeur",
+  "person": "Avery",
+  "role": "Membre de l’équipe",
+  "difficulty": "Moderate",
+  "brief": "Une rumeur circule selon laquelle votre service va être externalisé. Ce n’est pas vrai, mais certains détails des changements à venir sont encore confidentiels. Avery vient vous voir, inquiète.",
+  "opener": "Je peux vous poser une question ? On dit que toute notre équipe va être externalisée. C’est vrai ?",
+  "persona": "You are Avery, an anxious but loyal team member who heard a rumor about outsourcing and is worried about your job. You calm down if the manager is honest, shares what they can, admits what they cannot share yet, and tells you when you will hear more. Keep replies short.",
+  "demoReplies": [
+   "D’accord. Mais alors pourquoi tout le monde est si secret ces derniers temps ?",
+   "Ça se tient. Je crois que ce que je ne supporte pas, c’est de ne pas savoir.",
+   "Merci d’être franc avec moi. Vendredi, ça me va. Je dirai aux autres d’attendre la mise à jour aussi."
+  ],
+  "xp": 60
+ },
+ {
+  "id": "culture-reset",
+  "area": "culture",
+  "title": "Changer de ton",
+  "person": "Jordan",
+  "role": "Ingénieur talentueux mais méprisant",
+  "difficulty": "Tough",
+  "brief": "Jordan fait un excellent travail, mais rejette souvent les idées de ses collègues en réunion, et deux personnes ont cessé de s’exprimer. Abordez ce comportement et son impact sur la culture d’équipe, tout en gardant Jordan engagé.",
+  "opener": "Vous vouliez me parler ? Si c’est à propos du sprint, on a atteint tous les objectifs.",
+  "persona": "You are Jordan, a high performing engineer who values results and sees yourself as just being efficient and honest. You do not realize your comments shut others down. You get defensive if the manager is vague or attacks your character. You open up if they give specific examples, explain the impact on the team, and ask for your perspective. Keep replies short.",
+  "demoReplies": [
+   "Je suis juste honnête. Certaines de ces idées ne sont vraiment pas bonnes.",
+   "Je ne savais pas que Sam et Priya avaient arrêté de parler en réunion. Ce n’est pas ce que je veux.",
+   "D’accord. Je peux poser une question avant de critiquer. Et vous pourriez peut-être me prévenir si je déraille."
+  ],
+  "xp": 80
+ },
+ {
+  "id": "run-the-meeting",
+  "area": "meetings",
+  "title": "Canaliser le bavard",
+  "person": "Drew",
+  "role": "Responsable commercial senior",
+  "difficulty": "Moderate",
+  "brief": "Drew est passionné et monopolise vos réunions d’équipe, et les autres ont cessé de contribuer. Vous rencontrez Drew en 1:1 pour aborder le sujet sans éteindre son énergie.",
+  "opener": "Salut ! Super réunion hier, non ? Je trouve qu’on a vraiment avancé.",
+  "persona": "You are Drew, an energetic senior sales lead who loves debate and thinks long discussion is a sign of a healthy meeting. You do not notice that you talk most. You are open to feedback if the manager values your energy, gives a specific example, and suggests a concrete role for you. Keep replies short.",
+  "demoReplies": [
+   "Ah, je ne m’étais pas rendu compte que je parlais autant. Je m’enthousiasme, c’est tout.",
+   "Tiens. Priya n’a rien dit de toute la réunion, maintenant que vous le dites.",
+   "Ça me plaît. Si je peux être celui qui demande leur avis aux plus discrets, je suis partant."
+  ],
+  "xp": 60
+ },
+ {
+  "id": "first-one-on-one",
+  "area": "oneonones",
+  "title": "Votre premier 1:1",
+  "person": "Morgan",
+  "role": "Nouveau collaborateur direct",
+  "difficulty": "Warm up",
+  "brief": "Vous venez de prendre la tête d’une équipe. C’est votre premier 1:1 avec Morgan, qui a travaillé trois ans sous la responsabilité du manager précédent. Créez la confiance, découvrez comment cette personne aime travailler et fixez ensemble les attentes.",
+  "opener": "Bonjour. Bon, je suppose que c’est notre premier rendez-vous de ce genre. De quoi vouliez-vous parler ?",
+  "persona": "You are Morgan, a capable team member who liked the previous manager and is a little guarded with the new one. You warm up if the new manager asks about your work, how you like to be managed, and what you hope stays the same. Keep replies short.",
+  "demoReplies": [
+   "Bien sûr. Je suis ici depuis trois ans, surtout côté reporting client.",
+   "J’aime avoir beaucoup d’autonomie, honnêtement. Mais j’apprécie d’être prévenu quand les priorités changent.",
+   "Ça me va. Une fois par semaine, c’est bien, et j’aime pouvoir fixer l’ordre du jour."
+  ],
+  "xp": 40
+ },
+ {
+  "id": "remote-tone",
+  "area": "digital",
+  "title": "Réparer un malentendu à distance",
+  "person": "Robin",
+  "role": "Chargée de marketing à distance",
+  "difficulty": "Moderate",
+  "brief": "Un message court que vous avez envoyé sur la messagerie a paru brusque, et Robin est distante depuis. Vous avez planifié un appel vidéo pour réparer la situation.",
+  "opener": "Bonjour. Vous vouliez me parler ?",
+  "persona": "You are Robin, a remote marketing specialist who felt publicly criticized by a terse chat message from your manager. You are hurt and a bit guarded. You relax if the manager owns the impact without excuses, explains their intent, and asks what would help. Keep replies short.",
+  "demoReplies": [
+   "Honnêtement, j’ai eu l’impression que vous me mettiez en cause devant toute l’équipe.",
+   "J’apprécie que vous le disiez. C’est difficile de percevoir le ton sur la messagerie.",
+   "Un appel rapide pour tout ce qui est important m’aiderait. Et je demanderai si je ne suis pas sûre de ce que vous vouliez dire."
+  ],
+  "xp": 60
+ },
+ {
+  "id": "present-bad-news",
+  "area": "presence",
+  "title": "Annoncer une mauvaise nouvelle à sa hiérarchie",
+  "person": "Alex",
+  "role": "Votre vice-présidente",
+  "difficulty": "Tough",
+  "brief": "Votre projet va dépasser sa date de lancement de six semaines. Vous en informez votre vice-présidente. Soyez clair, assumez la responsabilité et venez avec des options.",
+  "opener": "Vous m’avez dit avoir besoin de dix minutes. Que se passe-t-il avec le lancement ?",
+  "persona": "You are Alex, a busy VP who values directness and hates surprises. You get frustrated by long preambles or excuses. You respond well when the manager leads with the headline, takes ownership, and offers options with a recommendation. Keep replies short.",
+  "demoReplies": [
+   "Six semaines. D’accord. Pourquoi est-ce que je ne l’apprends que maintenant ?",
+   "J’apprécie que vous l’assumiez. Quelles sont mes options ?",
+   "Votre recommandation se tient. Envoyez-moi une synthèse d’une page aujourd’hui et je vous soutiendrai auprès du client."
+  ],
+  "xp": 80
+ }
+]

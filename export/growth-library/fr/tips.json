@@ -1,0 +1,1110 @@
+[
+ {
+  "id": "core-0",
+  "text": "Demandez « Quoi d’autre ? » une fois de plus que ce qui vous semble naturel. Le vrai sujet est souvent la troisième chose que l’on mentionne."
+ },
+ {
+  "id": "core-1",
+  "text": "Félicitez en public, corrigez en privé, et soyez précis dans les deux cas."
+ },
+ {
+  "id": "core-2",
+  "text": "Avant une conversation difficile, écrivez le résultat que vous souhaitez pour l’autre personne, pas seulement pour vous."
+ },
+ {
+  "id": "core-3",
+  "text": "Le silence est un outil. Comptez jusqu’à cinq après avoir posé une question."
+ },
+ {
+  "id": "core-4",
+  "text": "Remplacez « Pourquoi avez-vous... » par « Qu’est-ce qui vous a amené à... » pour réduire la défensive."
+ },
+ {
+  "id": "core-5",
+  "text": "Terminez chaque 1:1 par : « Qu’est-ce que je pourrais faire pour vous faciliter la semaine ? »"
+ },
+ {
+  "id": "core-6",
+  "text": "Quand les émotions montent, nommez-les : « Ce sujet semble important pour nous deux. »"
+ },
+ {
+  "id": "core-7",
+  "text": "Les gens ont besoin d’entendre un message de changement cinq à sept fois avant de l’intégrer. Répétez le pourquoi plus souvent que ce qui vous semble naturel."
+ },
+ {
+  "id": "core-8",
+  "text": "Dans tout changement, dites ce qui reste identique. La stabilité sert de point d’ancrage quand tout le reste bouge."
+ },
+ {
+  "id": "core-9",
+  "text": "La culture, c’est ce que vous récompensez et ce que vous tolérez. Les deux envoient un message chaque jour."
+ },
+ {
+  "id": "core-10",
+  "text": "Célébrez publiquement la première petite victoire de tout changement. L’élan est un outil de communication."
+ },
+ {
+  "id": "core-11",
+  "text": "Chaque réunion a besoin d’un objectif que vous pouvez énoncer en une phrase. Si vous n’y arrivez pas, c’est peut-être un e-mail."
+ },
+ {
+  "id": "core-12",
+  "text": "Terminez les réunions en disant qui fait quoi et pour quand, puis envoyez-le par écrit dans l’heure."
+ },
+ {
+  "id": "core-13",
+  "text": "N’annulez jamais un 1:1 deux fois de suite. Raccourcissez-le plutôt."
+ },
+ {
+  "id": "core-14",
+  "text": "Avant d’appuyer sur Envoyer, relisez votre message comme si vous passiez une mauvaise journée."
+ },
+ {
+  "id": "core-15",
+  "text": "Mettez la demande et l’échéance dans la première ligne d’un e-mail."
+ },
+ {
+  "id": "core-16",
+  "text": "Commencez par le titre. Si les gens ne retiennent qu’une chose, que ce soit celle qui compte."
+ },
+ {
+  "id": "w01-t1",
+  "text": "Nommez le moment, pas la personne : « Sur la promo d’aujourd’hui, la remise est passée à 10 %, pas à 20 %. » Des faits précis paraissent justes."
+ },
+ {
+  "id": "w01-t2",
+  "text": "Rendez vos compliments assez précis pour être reproduits : « Quand vous avez fait X, cela a permis Y. » Ajoutez ensuite pourquoi cela comptait."
+ },
+ {
+  "id": "w01-t3",
+  "text": "Quand on vous demande « Où en suis-je ? », donnez une force et un axe de progrès, chacun avec un exemple, puis demandez ce qu’en pense la personne."
+ },
+ {
+  "id": "w01-t4",
+  "text": "Quand quelqu’un résiste, essayez : « Dites-m’en plus sur votre point de vue. » Écoutez jusqu’au bout avant de rappeler l’exigence."
+ },
+ {
+  "id": "w01-t5",
+  "text": "Séparez le quoi du comment : « Vos résultats sont excellents. La façon de les obtenir compte aussi, et voici ce que j’observe. »"
+ },
+ {
+  "id": "w01-t6",
+  "text": "Avant de faire un feedback à votre responsable, demandez : « Puis-je partager une observation sur la façon dont l’équipe vit ceci ? » La permission fait baisser la tension."
+ },
+ {
+  "id": "w01-t7",
+  "text": "Quand la sécurité est en jeu, parlez tout de suite et simplement : « Stop. Vérification des harnais avant de monter. » Suivez ensuite le processus de signalement."
+ },
+ {
+  "id": "w02-t1",
+  "text": "Avant de proposer une solution, demandez : « Vous voulez de l’aide pour régler ça, ou surtout besoin d’en parler ? »"
+ },
+ {
+  "id": "w02-t2",
+  "text": "Quand une question simple semble tendue, essayez : « Avec plaisir. Qu’est-ce qui vous amène à poser la question ? » Puis écoutez la vraie inquiétude."
+ },
+ {
+  "id": "w02-t3",
+  "text": "Remarquez les changements d’énergie, pas seulement les résultats. Nommez un fait précis que vous avez observé, posez une question ouverte, puis attendez."
+ },
+ {
+  "id": "w02-t4",
+  "text": "Reformulez avant de répondre : « Si je comprends bien... c’est bien ça ? » Laissez la personne vous corriger."
+ },
+ {
+  "id": "w02-t5",
+  "text": "Commencez chaque 1:1 en fermant votre ordinateur ou en coupant les notifications, et dites-le à voix haute. Les gens le remarquent."
+ },
+ {
+  "id": "w02-t6",
+  "text": "Nommez ensemble l’émotion et l’inquiétude : « Vous semblez frustré, et j’ai l’impression que la charge de travail vous inquiète. C’est bien ça ? »"
+ },
+ {
+  "id": "w02-t7",
+  "text": "Quand quelqu’un vous confie quelque chose de grave, remerciez, écoutez pleinement et soyez honnête : « Je veux vous aider, et je dois impliquer les RH pour bien le faire. »"
+ },
+ {
+  "id": "w03-t1",
+  "text": "Dès le début, demandez à chacun : « Comment aimez-vous recevoir du feedback, et comment saurai-je que vous êtes frustré ? » Puis tenez compte de la réponse."
+ },
+ {
+  "id": "w03-t2",
+  "text": "Notez chaque « je vais regarder ça » avec une date. Bouclez la boucle même quand la réponse est non."
+ },
+ {
+  "id": "w03-t3",
+  "text": "Dites « je me suis trompé, et voici ce que je change ». Puis arrêtez-vous. N’ajoutez pas de « mais »."
+ },
+ {
+  "id": "w03-t4",
+  "text": "Quand vous ne pouvez pas partager quelque chose, dites-le : « Je ne peux pas encore en parler. Quand je pourrai, vous l’apprendrez d’abord par moi. »"
+ },
+ {
+  "id": "w03-t5",
+  "text": "Exprimez votre désaccord puis engagez-vous à voix haute : « J’ai défendu une autre option. Voici pourquoi celle-ci a été choisie, et voici comment je vais la faire réussir. »"
+ },
+ {
+  "id": "w03-t6",
+  "text": "Ne promettez jamais le secret absolu avant d’avoir entendu l’histoire. Dites : « Je protégerai votre vie privée autant que possible, et je vous préviendrai si je dois impliquer quelqu’un. »"
+ },
+ {
+  "id": "w03-t7",
+  "text": "Reconstruisez la confiance par de petites promesses tenues. Prenez un engagement que votre équipe peut vérifier en une semaine, puis rendez-en compte."
+ },
+ {
+  "id": "w04-t1",
+  "text": "Donnez une date de fin à chaque réunion récurrente. À l’échéance, ne la renouvelez que si quelqu’un la réclame."
+ },
+ {
+  "id": "w04-t2",
+  "text": "Mettez la décision dans le titre de l’invitation. « Décider : date de lancement T3 » dit aux gens pourquoi ils viennent et garde la salle concentrée."
+ },
+ {
+  "id": "w04-t3",
+  "text": "En réunion hybride, donnez d’abord la parole aux personnes à distance sur chaque sujet, et demandez à quelqu’un en salle de surveiller le chat."
+ },
+ {
+  "id": "w04-t4",
+  "text": "Avant que quiconque parte, relisez chaque action à voix haute : nom, tâche, date. Puis marquez une pause et demandez : « Qu’est-ce que j’ai mal noté ? »"
+ },
+ {
+  "id": "w04-t5",
+  "text": "Avant de clore une décision, demandez : « Qu’est-ce qui ferait échouer ce plan ? » La conversation de couloir trouve ainsi sa place en salle."
+ },
+ {
+  "id": "w04-t6",
+  "text": "Envoyez les mises à jour par écrit la veille. Réservez le temps de réunion aux questions, aux blocages et aux décisions."
+ },
+ {
+  "id": "w04-t7",
+  "text": "Une fois par mois, terminez une réunion récurrente par : « De 1 à 5, à quel point était-ce utile, et qu’est-ce qui en ferait un 5 ? »"
+ },
+ {
+  "id": "w05-t1",
+  "text": "Essayez la formule « Vous avez fait X, cela a permis Y, merci. » Le précis l’emporte toujours sur l’enthousiaste."
+ },
+ {
+  "id": "w05-t2",
+  "text": "Tenez une note par personne et ajoutez-y une réussite par semaine, pour que la reconnaissance ne dépende jamais de votre mémoire."
+ },
+ {
+  "id": "w05-t3",
+  "text": "Demandez à chaque membre de l’équipe : « Quand vous faites du très bon travail, comment aimez-vous que ce soit reconnu ? En public, en privé ou par écrit ? »"
+ },
+ {
+  "id": "w05-t4",
+  "text": "Ouvrez les réunions d’équipe en saluant quelqu’un qui n’était pas dans la pièce cette semaine, pour que la distance ne décide jamais qui est vu."
+ },
+ {
+  "id": "w05-t5",
+  "text": "Demandez à votre équipe : « Qu’avez-vous fait ce mois-ci que personne n’a vu ? » Leurs réponses font les meilleures nominations."
+ },
+ {
+  "id": "w05-t6",
+  "text": "Faites remonter le bon travail en une phrase : « Je tiens à ce que vous sachiez ce que cette personne a fait, et pourquoi c’était important. »"
+ },
+ {
+  "id": "w05-t7",
+  "text": "Avant toute discussion de promotion ou d’évaluation, notez deux résultats concrets par personne, avec des chiffres ou des noms. Les histoires précises l’emportent sur les éloges généraux."
+ },
+ {
+  "id": "w06-t1",
+  "text": "Ouvrez chaque 1:1 par « Qu’est-ce qui vous occupe l’esprit ? » et laissez sa réponse fixer l’ordre du jour avant tout point d’avancement."
+ },
+ {
+  "id": "w06-t2",
+  "text": "Tous les quelques mois, demandez : « Ce 1:1 vous est-il toujours utile ? Que devrions-nous y changer ? »"
+ },
+ {
+  "id": "w06-t3",
+  "text": "Faites du 1:1 la dernière réunion que vous déplacez. Si vous devez le déplacer, proposez un nouveau créneau dans le même message, jamais une simple annulation."
+ },
+ {
+  "id": "w06-t4",
+  "text": "Consacrez un 1:1 par trimestre uniquement au développement. Demandez : « De quoi voulez-vous plus, et moins, dans votre travail ? »"
+ },
+ {
+  "id": "w06-t5",
+  "text": "Quand quelqu’un partage quelque chose de difficile, dites « Merci de me le dire. Qu’est-ce qui vous aiderait le plus en ce moment ? » avant de proposer des solutions."
+ },
+ {
+  "id": "w06-t6",
+  "text": "Quand vous recevez un retour sur vous, dites seulement « Merci. Pouvez-vous me donner un exemple ? » Gardez votre explication pour plus tard, si nécessaire."
+ },
+ {
+  "id": "w06-t7",
+  "text": "Ne promettez jamais « ça reste entre nous » avant d’avoir entendu. Essayez : « Je garderai cela aussi confidentiel que possible, et je vous dirai si je dois impliquer quelqu’un. »"
+ },
+ {
+  "id": "w07-t1",
+  "text": "Quand quelqu’un répond sèchement, répondez à la pression, pas au ton : « C’est le rush. Passons ce cap, et on en reparle après. »"
+ },
+ {
+  "id": "w07-t2",
+  "text": "Rencontrez d’abord chaque partie d’un différend séparément et demandez : « À quoi ressemblerait une issue juste pour vous ? » Puis réunissez-les."
+ },
+ {
+  "id": "w07-t3",
+  "text": "Nommez l’impact, pas l’intention : « Quand mon équipe n’a pas été citée, ça m’a touché. Pouvons-nous convenir de la façon de reconnaître le travail ? »"
+ },
+ {
+  "id": "w07-t4",
+  "text": "Quand on vous conteste en réunion, dites « Parlez-moi du risque que vous voyez » avant de défendre votre plan."
+ },
+ {
+  "id": "w07-t5",
+  "text": "Avant d’escalader un conflit avec un pair, posez une question sur sa réalité : « Qu’est-ce qui mobilise le temps de votre équipe en ce moment ? »"
+ },
+ {
+  "id": "w07-t6",
+  "text": "Quand le ton monte, baissez le vôtre et ralentissez. Le calme est contagieux, le volume aussi."
+ },
+ {
+  "id": "w07-t7",
+  "text": "Quand quelqu’un signale un mauvais traitement, dites « Merci de m’en parler. Je prends cela au sérieux », puis suivez la politique RH, pas votre instinct."
+ },
+ {
+  "id": "w08-t1",
+  "text": "Ajoutez une ligne de contexte à vos réponses rapides : « Lu, j’adore la direction. Retours jeudi. » Court, c’est bien ; ambigu, non."
+ },
+ {
+  "id": "w08-t2",
+  "text": "Donnez trois éléments à chaque demande : ce dont vous avez besoin, pourquoi c’est important et pour quand. Ajoutez « un premier jet suffit » quand c’est le cas."
+ },
+ {
+  "id": "w08-t3",
+  "text": "Avant de publier une critique dans un canal collectif, demandez-vous : le dirais-je à voix haute devant tout le monde ? Sinon, écrivez en privé ou appelez."
+ },
+ {
+  "id": "w08-t4",
+  "text": "Ouvrez vos visioconférences par une question à laquelle chacun répond dans la messagerie. Certaines personnes écrivent bien plus facilement qu’elles ne prennent la parole."
+ },
+ {
+  "id": "w08-t5",
+  "text": "Utilisez l’envoi programmé en dehors des heures de travail, et dites-le clairement : « J’écris parfois tard. Je n’attends jamais de réponse avant le matin. »"
+ },
+ {
+  "id": "w08-t6",
+  "text": "Trois e-mails d’échanges sans avancer ? Arrêtez d’écrire et proposez : « Prenons dix minutes au téléphone pour régler ça. »"
+ },
+ {
+  "id": "w08-t7",
+  "text": "Avant de répondre à un message chargé, attendez d’avoir retrouvé votre calme. Répondez aux faits en deux phrases, puis proposez une conversation de vive voix."
+ },
+ {
+  "id": "w09-t1",
+  "text": "Ouvrez tout changement par une phrase avant les détails : « Nous le faisons parce que ___, et voici ce que cela change pour vous. »"
+ },
+ {
+  "id": "w09-t2",
+  "text": "Demandez à la personne la plus touchée par un changement : « Quelle partie de votre travail voulez-vous être sûr que nous ne perdions pas ? »"
+ },
+ {
+  "id": "w09-t3",
+  "text": "Après avoir annoncé un changement, restez dans la salle et dites : « J’ai vingt minutes pour vos questions, et aucune question n’est trop petite. »"
+ },
+ {
+  "id": "w09-t4",
+  "text": "Nommez la fin avant le début : « C’est une vraie perte, et c’est normal de regretter notre ancienne façon de faire. »"
+ },
+ {
+  "id": "w09-t5",
+  "text": "Pour chaque nouveau processus ajouté, nommez une tâche, une réunion ou un rapport que votre équipe peut arrêter."
+ },
+ {
+  "id": "w09-t6",
+  "text": "Si vous étiez en désaccord avec une décision, essayez : « J’ai défendu une autre option. Voici pourquoi nous en sommes arrivés là, et je m’y engage pleinement. »"
+ },
+ {
+  "id": "w09-t7",
+  "text": "Avant d’annoncer une nouvelle difficile, testez votre message : « Si cela se passe plus mal que ce que je dis, me feront-ils confiance la prochaine fois ? »"
+ },
+ {
+  "id": "w10-t1",
+  "text": "Choisissez une norme implicite et énoncez-la à votre prochaine réunion d’équipe : « Voici ce que nous attendons vraiment en dehors des heures de travail. »"
+ },
+ {
+  "id": "w10-t2",
+  "text": "Une fois par semaine, remerciez publiquement quelqu’un pour un problème qui n’est jamais arrivé : « La ligne a tourné sans panne tout le mois grâce à vos contrôles. »"
+ },
+ {
+  "id": "w10-t3",
+  "text": "Demandez un avis avec une question précise, pas ouverte : « Quelle est une chose qui vous a ralenti cette semaine ? »"
+ },
+ {
+  "id": "w10-t4",
+  "text": "Quand quelqu’un signale sa propre erreur, que vos premiers mots soient « Merci de me le dire tôt. » Corrigez ensuite, puis examinez le processus."
+ },
+ {
+  "id": "w10-t5",
+  "text": "En retour d’expérience, fixez une règle pour les dix premières minutes : aucun nom. Demandez « Que s’est-il passé, et où le processus a-t-il cédé ? »"
+ },
+ {
+  "id": "w10-t6",
+  "text": "Avant qu’une décision soit définitive, demandez : « Qui n’est pas dans cette conversation et devrait y être ? »"
+ },
+ {
+  "id": "w10-t7",
+  "text": "Partagez ouvertement les retours sur vous : « Voici ce que j’ai entendu sur moi, voici ce que je change, et dites-moi si je retombe dans mes travers. »"
+ },
+ {
+  "id": "w11-t1",
+  "text": "Commencez par l’essentiel : « Si vous ne retenez qu’une chose aujourd’hui, que ce soit celle-ci. » Ajoutez ensuite deux points d’appui au maximum."
+ },
+ {
+  "id": "w11-t2",
+  "text": "En visio, placez vos notes juste sous la caméra et regardez l’objectif pour les points clés. Toutes les quelques minutes, posez une question à quelqu’un en le nommant."
+ },
+ {
+  "id": "w11-t3",
+  "text": "Avant une prise de parole stressante, mémorisez seulement vos deux premières phrases. Expirez lentement, puis dites-les deux fois moins vite que d’habitude."
+ },
+ {
+  "id": "w11-t4",
+  "text": "Répétez ou reformulez une question difficile avant d’y répondre. Cela vous donne un temps de respiration et montre à toute la salle que vous l’avez entendue."
+ },
+ {
+  "id": "w11-t5",
+  "text": "Avec les dirigeants, tenez-vous-en à trois lignes : où nous en sommes, ce que cela implique, ce dont j’ai besoin de vous. Détaillez seulement s’ils le demandent."
+ },
+ {
+  "id": "w11-t6",
+  "text": "Annoncez la mauvaise nouvelle dans les 30 premières secondes. Dites ensuite ce que vous savez, ce que vous ignorez et quand ils auront de vos nouvelles."
+ },
+ {
+  "id": "w11-t7",
+  "text": "Si l’on vous interpelle en pleine présentation, marquez une pause, répondez en une ou deux phrases, puis vérifiez : « Cela répond-il à votre préoccupation ? » Reprenez ensuite votre plan."
+ },
+ {
+  "id": "w12-t1",
+  "text": "Quand un manager évite un feedback, répétez-le avec lui : « Dites-moi votre première phrase comme si j’étais le collaborateur. » Puis inversez les rôles."
+ },
+ {
+  "id": "w12-t2",
+  "text": "La troisième fois, changez la conversation, pas le volume : « Nous nous sommes mis d’accord deux fois. Qu’est-ce qui bloque vraiment ? »"
+ },
+ {
+  "id": "w12-t3",
+  "text": "Corrigez un pair en privé avant tout le monde : « Pouvons-nous revoir ces chiffres ensemble avant la prochaine réunion de direction ? »"
+ },
+ {
+  "id": "w12-t4",
+  "text": "Partagez votre propre feedback avec votre équipe : « Voici ce que j’ai entendu, et voici la chose que je change. Dites-le-moi quand je dérape. »"
+ },
+ {
+  "id": "w12-t5",
+  "text": "Quand un feedback vient d’autres personnes, protégez vos sources et partez de ce que vous pouvez vérifier vous-même : registres, plannings, ce que vous avez vu."
+ },
+ {
+  "id": "w12-t6",
+  "text": "Un feedback à donner à un dirigeant ? Proposez un moment précis, son impact sur les gens et un petit ajustement possible dès cette semaine."
+ },
+ {
+  "id": "w12-t7",
+  "text": "En situation de crise, contenez d’abord et suivez la procédure. Gardez le feedback pour le retour d’expérience, et dites : « Nous verrons comment c’est arrivé, pas qui blâmer. »"
+ },
+ {
+  "id": "w13-t1",
+  "text": "Quand vous entendez une critique sur vous, dites : « Merci de me le dire. Pouvez-vous me donner un exemple récent ? » Gardez votre explication pour au moins un jour."
+ },
+ {
+  "id": "w13-t2",
+  "text": "Lors d’échanges avec des personnes plus bas dans la hiérarchie, demandez : « Qu’est-ce qui vous freine et que je ne sais probablement pas ? » Prenez des notes et dites quand vous reviendrez vers eux."
+ },
+ {
+  "id": "w13-t3",
+  "text": "Quand une mauvaise nouvelle arrive, commencez par « Merci de le signaler tôt. » Puis demandez : « Qu’est-ce que vous savez, qu’est-ce que vous ignorez, et de quoi avez-vous besoin ? »"
+ },
+ {
+  "id": "w13-t4",
+  "text": "Quand un pair critique votre équipe en réunion, demandez « Pouvez-vous me montrer un cas précis ? » avant de défendre quoi que ce soit."
+ },
+ {
+  "id": "w13-t5",
+  "text": "Quand quelqu’un vous apporte un problème, demandez « Vous voulez mon avis, mon aide, ou juste me prévenir ? » avant de confier quoi que ce soit."
+ },
+ {
+  "id": "w13-t6",
+  "text": "Quand quelqu’un est à vif, ne corrigez pas les faits sur le moment. Dites : « Je vous écoute. Continuez. » Revenez aux détails un autre jour."
+ },
+ {
+  "id": "w13-t7",
+  "text": "Si l’on vous critique en public, dites : « Il fallait du courage. Je veux mieux comprendre. » Puis faites un suivi dans la semaine et rendez compte au groupe."
+ },
+ {
+  "id": "w14-t1",
+  "text": "De vraies excuses nomment l’impact et le changement : « J’ai modifié votre planning sans vous demander, et vous avez dû tout réorganiser. Désormais, je vous consulte d’abord. »"
+ },
+ {
+  "id": "w14-t2",
+  "text": "Quand vous héritez d’une promesse non tenue, nommez-la : « Je sais qu’on vous avait dit ça, et que ça ne s’est pas fait. Voici ce que je peux faire, et pour quand. »"
+ },
+ {
+  "id": "w14-t3",
+  "text": "Pour réparer avec un pair, allez-y en privé et tenez-vous aux faits : « Mardi en réunion, le retard a été présenté comme le nôtre. On peut convenir de la façon de soulever les problèmes la prochaine fois ? »"
+ },
+ {
+  "id": "w14-t4",
+  "text": "Avant de répéter quoi que ce soit sur une personne, demandez-vous : « Le dirais-je si elle était là ? » Sinon, gardez-le pour vous."
+ },
+ {
+  "id": "w14-t5",
+  "text": "Si vous avez désavoué un manager en public, réparez en public : « J’ai annulé la décision de votre responsable, et je n’aurais pas dû. Ces décisions passent par elle. »"
+ },
+ {
+  "id": "w14-t6",
+  "text": "Quand la confiance dans une procédure est brisée, ne la défendez pas. Dites ce qui change, à qui s’adresser et quand ils auront une réponse. Puis tenez cette date."
+ },
+ {
+  "id": "w14-t7",
+  "text": "N’annoncez que ce qui est écrit. Quand vous vous trompez, dites-le en premier et vite : « Je vous ai dit ça, c’était faux, et c’est ma responsabilité. »"
+ },
+ {
+  "id": "w15-t1",
+  "text": "Ouvrez chaque réunion de décision en annonçant la règle : « Je décide après vous avoir entendus », « nous votons » ou « il nous faut un accord total ». Dites-le avant que la discussion commence."
+ },
+ {
+  "id": "w15-t2",
+  "text": "Remplacez « Tout le monde est d’accord ? » par un vote rapide de un à cinq doigts. Demandez à toute personne en dessous de trois : « Qu’est-ce qui vous ferait dire oui ? »"
+ },
+ {
+  "id": "w15-t3",
+  "text": "Consignez chaque décision avec la date, le responsable et la raison. Ne la rouvrez que pour une information nouvelle, pas pour de nouvelles personnes dans la salle."
+ },
+ {
+  "id": "w15-t4",
+  "text": "Quand des dirigeants se joignent à vous, demandez-leur dès le début : « Accepteriez-vous de donner votre avis après que l’équipe se sera exprimée ? »"
+ },
+ {
+  "id": "w15-t5",
+  "text": "Après avoir perdu un débat, essayez : « J’ai défendu une autre option. Voici pourquoi nous avons choisi celle-ci, et voici comment je vais aider à ce qu’elle marche. »"
+ },
+ {
+  "id": "w15-t6",
+  "text": "Dans une réunion urgente, dites trois choses dès la première minute : qui décide, quel avis passe en premier et quand la décision sera prise."
+ },
+ {
+  "id": "w15-t7",
+  "text": "Avant une réunion de décision, dites honnêtement : « Je penche pour X. Voici ce qui me ferait changer d’avis. » Puis écoutez vraiment."
+ },
+ {
+  "id": "w16-t1",
+  "text": "Demandez à chacun : « Quand le travail se passe bien, qu’est-ce qui vous fait le plus plaisir : un merci, un nouveau défi, de la souplesse ou de la visibilité ? » Notez la réponse."
+ },
+ {
+  "id": "w16-t2",
+  "text": "Gardez les grands mots pour les grands moments. Remplacez « génial » par un détail : ce que la personne a fait et ce que cela a changé."
+ },
+ {
+  "id": "w16-t3",
+  "text": "Avant de remercier une équipe qui dépend de l’un de vos managers, demandez-lui : « Comment aimeriez-vous que j’intervienne ? »"
+ },
+ {
+  "id": "w16-t4",
+  "text": "Quand quelqu’un d’une autre équipe vous aide, envoyez deux lignes à son responsable : ce qu’il a fait, et ce que cela a rendu possible."
+ },
+ {
+  "id": "w16-t5",
+  "text": "Dans les périodes difficiles, associez le merci à un répit. Demandez : « Quelle est la chose que je pourrais vous enlever cette semaine ? »"
+ },
+ {
+  "id": "w16-t6",
+  "text": "Une fois par mois, listez chaque membre de l’équipe avec la dernière fois que vous l’avez reconnu précisément. Commencez par le plus long silence."
+ },
+ {
+  "id": "w16-t7",
+  "text": "Quand vous présentez une réussite à la direction, nommez les personnes qui l’ont portée et une chose que chacune a faite. Dix secondes, un effet durable."
+ },
+ {
+  "id": "w17-t1",
+  "text": "Notez un objectif de progression par personne en haut de vos notes de 1:1, et revenez-y chaque mois : « Qu’avez-vous avancé, et qu’est-ce qui a bloqué ? »"
+ },
+ {
+  "id": "w17-t2",
+  "text": "Quand quelqu’un vous demande de régler le problème à sa place, dites : « Je vous donnerai mon avis. D’abord, qu’avez-vous essayé, et quelle est votre meilleure hypothèse ? »"
+ },
+ {
+  "id": "w17-t3",
+  "text": "Quand vous proposez un défi, citez des faits : « Je vous ai déjà vu le faire. Quel soutien rendrait cela faisable ? »"
+ },
+ {
+  "id": "w17-t4",
+  "text": "Une fois par trimestre, demandez : « Quelle partie de mon travail aimeriez-vous essayer ? » Puis confiez-en un morceau, avec vous en appui."
+ },
+ {
+  "id": "w17-t5",
+  "text": "Ayez une conversation de fidélisation avant qu’un recruteur ne le fasse : « Qu’est-ce qui vous retient ici, et qu’est-ce qui pourrait vous attirer ailleurs ? »"
+ },
+ {
+  "id": "w17-t6",
+  "text": "Après un refus, donnez une vraie raison et une prochaine étape concrète dans la même conversation. Ne terminez jamais sur « c’était serré »."
+ },
+ {
+  "id": "w17-t7",
+  "text": "Quand vous accompagnez un manager sur ses 1:1, demandez « Qu’est-ce qui vous en empêche ? » avant « Pourquoi ne les faites-vous pas ? »"
+ },
+ {
+  "id": "w18-t1",
+  "text": "Quand un débat s’échauffe, canalisez-le au lieu de l’arrêter : « Bon désaccord. Restons sur la conception. Qu’est-ce qui vous ferait changer d’avis ? »"
+ },
+ {
+  "id": "w18-t2",
+  "text": "Nommez le changement précis que vous remarquez : « Vous vous parliez tous les jours, et maintenant tout passe par e-mail. Que s’est-il passé ? »"
+ },
+ {
+  "id": "w18-t3",
+  "text": "Transformez un dossier en problème commun : avant que quiconque n’escalade, invitez l’autre équipe à reprendre la chronologie avec vous."
+ },
+ {
+  "id": "w18-t4",
+  "text": "Quand vos managers vous demandent de prendre parti, fixez une échéance : « Apportez-moi d’ici vendredi un plan qui vous convient à tous les deux, sinon je trancherai. »"
+ },
+ {
+  "id": "w18-t5",
+  "text": "Quand quelqu’un vous dit que vous faites partie du problème, répondez par une seule question : « Pouvez-vous me donner un exemple récent ? »"
+ },
+ {
+  "id": "w18-t6",
+  "text": "Convenez de la façon d’escalader avant d’en avoir besoin : « Si on bloque, on va voir la direction ensemble, avec les deux options sur une seule page. »"
+ },
+ {
+  "id": "w18-t7",
+  "text": "Dites clairement à vos responsables : « Si un conflit implique des menaces ou si quelqu’un ne se sent pas en sécurité, appelez-moi et appelez les RH immédiatement. Ne gérez jamais ça en silence. »"
+ },
+ {
+  "id": "w19-t1",
+  "text": "Faites tourner les réunions récurrentes entre les fuseaux horaires et prenez d’abord vous-même le pire créneau. Partagez un document préparatoire pour que chacun puisse contribuer sans être présent."
+ },
+ {
+  "id": "w19-t2",
+  "text": "Donnez aux actions à mener un seul lieu et un seul format : « Ce qui change, qui est concerné, pour quand. » Demandez à chacun de répondre « fait » une fois l’action réalisée."
+ },
+ {
+  "id": "w19-t3",
+  "text": "Avant de clore une décision dans la messagerie, publiez : « Proposition : ___. Responsable : ___. Commentaires ouverts jusqu’à ___. » Laissez au moins une journée de travail complète dans chaque fuseau."
+ },
+ {
+  "id": "w19-t4",
+  "text": "Avant d’exiger les caméras, demandez-vous : « Qu’ai-je vraiment besoin de voir ? » Puis demandez-le directement : un court point, une démonstration ou un message dans la messagerie."
+ },
+ {
+  "id": "w19-t5",
+  "text": "Quand l’IA rédige un message important, ajoutez une phrase que vous seul pouviez écrire : un moment, un nom ou un détail précis que vous avez remarqué vous-même."
+ },
+ {
+  "id": "w19-t6",
+  "text": "Dites une fois clairement votre rythme à votre supérieur : « Le week-end, je suis surtout hors ligne. Si quelque chose ne peut pas attendre, appelez-moi et je répondrai. »"
+ },
+ {
+  "id": "w19-t7",
+  "text": "Tenez une liste simple de qui reçoit les missions les plus visibles chaque trimestre. Avant de confier la prochaine, vérifiez si les personnes à distance y figurent."
+ },
+ {
+  "id": "w20-t1",
+  "text": "Un mois après chaque lancement, demandez : « Qu’est-ce qui rend l’ancienne méthode tentante à nouveau ? » Corrigez le principal blocage et dites aux gens que c’est fait."
+ },
+ {
+  "id": "w20-t2",
+  "text": "Demandez aux managers pris entre deux feux : « De quoi avez-vous besoin de ma part pour dire cela honnêtement à votre équipe ? » Puis remontez vous-même leurs inquiétudes."
+ },
+ {
+  "id": "w20-t3",
+  "text": "Quand vous revenez en arrière, dites-le simplement en trois temps : « Voici ce que nous avons essayé, ce que nous avons appris et ce que nous gardons. »"
+ },
+ {
+  "id": "w20-t4",
+  "text": "Après des suppressions de postes, nommez ce qui s’arrête : « Nous avons perdu quatre personnes. Voici les trois projets que nous mettons en pause pour que personne n’assure quatre postes. »"
+ },
+ {
+  "id": "w20-t5",
+  "text": "Distinguez le désaccord du refus d’appliquer : « Appliquez-le tel quel pendant trente jours, notez chaque point de blocage, et je porterai cette liste plus haut. »"
+ },
+ {
+  "id": "w20-t6",
+  "text": "Quand le sponsor d’un changement part, devancez la rumeur : « Voici ce qui continue, ce qui est en cours d’examen et quand vous en saurez plus. »"
+ },
+ {
+  "id": "w20-t7",
+  "text": "Remplacez les promesses que vous ne maîtrisez pas par des engagements que vous pouvez tenir : « Je vous dirai ce que je sais, ce que je ne sais pas et quand j’en saurai plus. »"
+ },
+ {
+  "id": "w21-t1",
+  "text": "Pendant la première semaine d’une recrue, demandez à trois collègues de partager chacun une histoire : comment on exprime un désaccord, comment on demande de l’aide, et ce qu’on fait quand quelque chose casse."
+ },
+ {
+  "id": "w21-t2",
+  "text": "Demandez à votre équipe : « Laquelle de nos valeurs est la plus difficile à vivre ici, et qu’est-ce qui bloque ? » Levez un obstacle avant de passer au suivant."
+ },
+ {
+  "id": "w21-t3",
+  "text": "Une fois par mois, rendez-vous auprès de l’équipe ou du site que vous voyez le moins, et demandez : « Qu’aimeriez-vous que l’autre équipe sache de votre travail ? »"
+ },
+ {
+  "id": "w21-t4",
+  "text": "Avant de garder ou de supprimer un rituel, posez deux questions à l’équipe : « À quoi sert-il ? » et « Le fait-il encore ? »"
+ },
+ {
+  "id": "w21-t5",
+  "text": "Quand quelqu’un dit « pas en phase avec la culture », demandez : « Quelle valeur, et qu’avez-vous observé ? » Si personne ne sait répondre, ce n’est pas une question de culture."
+ },
+ {
+  "id": "w21-t6",
+  "text": "Face à une star qui fragilise l’équipe, dites clairement les deux choses : « Vos résultats sont excellents. La façon dont vous les obtenez compte tout autant ici. »"
+ },
+ {
+  "id": "w21-t7",
+  "text": "Après un échec public, prenez la parole en premier : « C’est la responsabilité de notre processus et la mienne. Nous sommes là pour comprendre ce qui s’est passé, pas pour désigner un coupable. »"
+ },
+ {
+  "id": "w22-t1",
+  "text": "Lors de votre première réunion avec une nouvelle équipe, restez sous les cinq minutes : qui vous êtes, ce que vous ferez d’abord, et une question pour eux."
+ },
+ {
+  "id": "w22-t2",
+  "text": "Quand vous êtes sous tension, donnez à l’équipe un bulletin météo en une ligne : « Journée chargée sur un dossier client. Rien ne change pour vous. Point à 16 h. »"
+ },
+ {
+  "id": "w22-t3",
+  "text": "Quand un dirigeant vous interrompt, répondez en une phrase, puis demandez : « Vous voulez le détail, ou je continue ? »"
+ },
+ {
+  "id": "w22-t4",
+  "text": "Si vos chiffres étaient faux, corrigez-les dès la première minute : « Les chiffres envoyés étaient faux. Voici les bons, et le contrôle que nous avons ajouté. »"
+ },
+ {
+  "id": "w22-t5",
+  "text": "Face à un client en colère, ralentissez et reformulez son problème avant tout : « Trois livraisons en retard et des rayons vides. C’est de notre fait. »"
+ },
+ {
+  "id": "w22-t6",
+  "text": "En crise, faites un point en trois parties : ce que nous savons, ce que nous ne savons pas encore, et l’heure exacte du prochain point. Puis tenez cette heure."
+ },
+ {
+  "id": "w22-t7",
+  "text": "Quand on vous interpelle en public, remerciez la personne, reconnaissez une chose vraie dans ce qu’elle a dit, et proposez une vraie conversation ensuite."
+ },
+ {
+  "id": "w23-t1",
+  "text": "Écrivez les règles de feedback de l’équipe comme des comportements, pas des valeurs : « Nous donnons un feedback sous une semaine » plutôt que « Nous valorisons l’ouverture ». Trois maximum, et commencez par vous."
+ },
+ {
+  "id": "w23-t2",
+  "text": "Proposez à un manager qui ne fait que critiquer une expérience d’une semaine : deux remarques précises par jour du type « ça a marché parce que ». Puis faites le bilan ensemble."
+ },
+ {
+  "id": "w23-t3",
+  "text": "Lancez le feedback entre pairs avec un format sans risque : « Une chose qui a marché, une question que je me pose. » Ajoutez la critique quand la confiance est là."
+ },
+ {
+  "id": "w23-t4",
+  "text": "Accompagnez vos managers avec une règle simple : rien dans une évaluation écrite ne doit être la première fois que la personne l’entend."
+ },
+ {
+  "id": "w23-t5",
+  "text": "Remplacez « Vous avez un feedback pour moi ? » par « Quelle est une chose que je pourrais faire autrement en réunion ? ». Agissez sur la première réponse, puis dites-le."
+ },
+ {
+  "id": "w23-t6",
+  "text": "Quand vous recevez un feedback difficile en public, dites « Merci, je veux comprendre » puis annoncez la date de votre retour. Tenez cette date."
+ },
+ {
+  "id": "w23-t7",
+  "text": "Définissez la franchise pour vos responsables : précise, centrée sur le travail, en privé quand c’est personnel, et toujours accompagnée de ce à quoi ressemble la bonne pratique."
+ },
+ {
+  "id": "w24-t1",
+  "text": "Concevez vos séances d’écoute pour écouter avant tout : cinq minutes pour dire pourquoi vous êtes là, trois questions précises et une date de retour."
+ },
+ {
+  "id": "w24-t2",
+  "text": "Clôturez chaque enquête par un point « vous avez dit, nous avons fait, nous n’avons pas fait, voici pourquoi », et fixez sa date avant le lancement."
+ },
+ {
+  "id": "w24-t3",
+  "text": "Avant de rencontrer l’équipe d’un manager, dites-lui exactement ce que vous partagerez ensuite : des thèmes, jamais de noms. Puis faites-lui un retour sous un jour."
+ },
+ {
+  "id": "w24-t4",
+  "text": "Organisez au moins une séance d’écoute par trimestre sur les horaires de chaque équipe, dans ses locaux. Apportez de quoi manger et restez toute la pause."
+ },
+ {
+  "id": "w24-t5",
+  "text": "Pour écouter au-delà des langues, proposez des séances dans la langue de chacun avec des interprètes professionnels, puis restituez ce que vous avez appris dans chaque langue."
+ },
+ {
+  "id": "w24-t6",
+  "text": "Quand la réponse est non, bouclez la boucle d’abord et clairement : « Vous avez demandé X. Pour l’instant, c’est non. Voici pourquoi, et voici ce que nous allons faire. »"
+ },
+ {
+  "id": "w24-t7",
+  "text": "Quand un feedback anonyme évoque du harcèlement ou un danger, transmettez-le aux RH le jour même, protégez l’anonymat et rappelez à tous comment signaler directement."
+ },
+ {
+  "id": "w25-t1",
+  "text": "Avant de recueillir des avis, dites exactement où ils vont : « Je partagerai des thèmes, pas des noms, et vous aurez de mes nouvelles avant le 15. » Puis tenez cette date."
+ },
+ {
+  "id": "w25-t2",
+  "text": "Quand un autre service se sent accusé, corrigez d’abord le langage de votre équipe. Puis proposez : « Reprenons ensemble les dix derniers retards et voyons où ils ont bloqué. »"
+ },
+ {
+  "id": "w25-t3",
+  "text": "Si on vous interroge sur une confidence, dites : « Je ne parle des projets de personne, comme je ne parlerais pas des vôtres. » Puis aidez la personne sur son vrai besoin."
+ },
+ {
+  "id": "w25-t4",
+  "text": "Accompagnez un manager à qui son équipe fait peu confiance avec une seule expérience : un comportement qu’il choisit, testé un mois, avec un point fixé avant de quitter la pièce."
+ },
+ {
+  "id": "w25-t5",
+  "text": "Pendant un rachat ou un changement de direction, utilisez toujours les trois mêmes phrases : « Voici ce que je sais. Voici ce que je ne sais pas. Voici quand vous en saurez plus. »"
+ },
+ {
+  "id": "w25-t6",
+  "text": "Face à un groupe sceptique, dites ce qui est ouvert et ce qui ne l’est pas avant de demander des avis. Puis tenez une petite promesse avant la première réunion."
+ },
+ {
+  "id": "w25-t7",
+  "text": "En crise, fixez un horaire de point régulier, par exemple le vendredi à 10 h, et tenez-le même quand le point se résume à « rien de nouveau pour l’instant »."
+ },
+ {
+  "id": "w26-t1",
+  "text": "Donnez à votre comité de direction un seul critère d’entrée : « Ce sujet a-t-il besoin de la plupart d’entre nous pour être tranché ? » Tout le reste va à son responsable avec un point écrit."
+ },
+ {
+  "id": "w26-t2",
+  "text": "Demandez à chaque intervenant d’une revue trimestrielle d’apporter un problème sur lequel il veut de l’aide. Ouvrez la revue en partageant l’un de vos propres ratés."
+ },
+ {
+  "id": "w26-t3",
+  "text": "Dans les réunions multisites, faites tourner le créneau inconfortable et ouvrez chaque appel avec le sujet prioritaire d’un site différent."
+ },
+ {
+  "id": "w26-t4",
+  "text": "Publiez vos propres réunions récurrentes, et celles que vous supprimez, avant de demander la même chose à vos managers. Refaites le compte des heures dans six semaines."
+ },
+ {
+  "id": "w26-t5",
+  "text": "Pour accompagner un manager sur ses réunions, assistez à l’une d’elles et débriefez dans la journée : « Avec quoi vouliez-vous que les gens repartent ? Avec quoi sont-ils repartis ? »"
+ },
+ {
+  "id": "w26-t6",
+  "text": "Pour préparer une réunion générale après une période difficile, nommez le sujet difficile dans les cinq premières minutes et réservez aux questions au moins un tiers du temps."
+ },
+ {
+  "id": "w26-t7",
+  "text": "En tant que président de séance, énoncez la règle de la revue : « D’abord les questions pour comprendre, ensuite les questions pour challenger. » Intervenez dès le premier écart."
+ },
+ {
+  "id": "w27-t1",
+  "text": "Rattachez les remerciements entre collègues à une réunion qui existe déjà. Ouvrez par « Qui vous a aidé cette semaine ? » et parlez en dernier."
+ },
+ {
+  "id": "w27-t2",
+  "text": "Quand les collaborateurs d’un manager sont promus ailleurs, dites-le nommément à sa direction : « Trois de nos nouvelles coordinatrices viennent du service de Piers. »"
+ },
+ {
+  "id": "w27-t3",
+  "text": "Exigez une phrase avec chaque distinction ou point : ce que la personne a fait et qui cela a aidé. Cela filtre les faveurs et rend l’éloge utile."
+ },
+ {
+  "id": "w27-t4",
+  "text": "Pendant un gel budgétaire, dites : « Je ne peux pas changer votre rémunération cette année, mais je peux changer qui voit votre travail. Qu’est-ce qui compterait le plus ? »"
+ },
+ {
+  "id": "w27-t5",
+  "text": "Pour coacher un manager réticent, demandez une expérience de deux semaines, pas un changement de personnalité : un commentaire précis par service, puis faites le point."
+ },
+ {
+  "id": "w27-t6",
+  "text": "Chaque trimestre, comparez la reconnaissance par équipe, site et poste avec les effectifs. Là où la part est la plus faible, allez voir le travail sur place."
+ },
+ {
+  "id": "w27-t7",
+  "text": "Si la reconnaissance est contestée en public, répondez en public dans la journée : « Merci de l’avoir soulevé. Voici ce que je vais vérifier et quand je reviendrai vers vous. »"
+ },
+ {
+  "id": "w28-t1",
+  "text": "Avec les managers de votre équipe, partagez le 1:1 : d’abord leur équipe, puis demandez « Et vous, comment ça se passe en tant que leader ? »"
+ },
+ {
+  "id": "w28-t2",
+  "text": "N’arrivez jamais les mains vides au 1:1 avec votre responsable. Apportez une décision dont vous avez besoin et une question sur votre façon de faire."
+ },
+ {
+  "id": "w28-t3",
+  "text": "Coachez un manager centré sur le suivi avec une question : « Qu’avez-vous appris sur vos collaborateurs, pas sur leurs projets, lors de vos derniers 1:1 ? »"
+ },
+ {
+  "id": "w28-t4",
+  "text": "Ouvrez les conversations de succession par « Il s’agit aussi de votre évolution », puis demandez qui la personne fait grandir et où elle veut aller."
+ },
+ {
+  "id": "w28-t5",
+  "text": "En entretien N+2, dites dès le début : « Je suis là pour écouter et aider votre responsable à réussir. Je vous dirai si quelque chose doit aller plus loin. »"
+ },
+ {
+  "id": "w28-t6",
+  "text": "Quand un leader avoue qu’il ne va pas bien, dites « Merci de me le dire », puis demandez « Quelle chose puis-je vous enlever cette semaine ? »"
+ },
+ {
+  "id": "w28-t7",
+  "text": "Présentez les mauvaises nouvelles vers le haut sous forme de risque et d’options : « Voici ce que je vois, ce que cela pourrait coûter, et trois façons d’y répondre. »"
+ },
+ {
+  "id": "w29-t1",
+  "text": "Quand un manager vous confie son conflit, rendez-le-lui avec votre soutien : « Qu’avez-vous essayé ? Préparons-le ensemble, et c’est vous qui menez. »"
+ },
+ {
+  "id": "w29-t2",
+  "text": "Quand deux de vos responsables ont réglé un différend, demandez-leur de le montrer : un message ou une réunion commune où leurs équipes les voient alignés."
+ },
+ {
+  "id": "w29-t3",
+  "text": "Avant de disputer des ressources à un autre département, rédigez ensemble une page : ce que chaque équipe livrerait, et ce que coûte le fait de ne pas financer."
+ },
+ {
+  "id": "w29-t4",
+  "text": "Quand un conflit revient, mettez les trois dernières explosions côte à côte. Cherchez le déclencheur commun : un passage de relais, une règle ou un responsable flou."
+ },
+ {
+  "id": "w29-t5",
+  "text": "Exprimez votre désaccord à votre supérieur en privé et promettez votre soutien : « Je vois les choses autrement, voici pourquoi. Quelle que soit la décision, je la soutiendrai pleinement. »"
+ },
+ {
+  "id": "w29-t6",
+  "text": "Dites clairement à vos managers : « Le harcèlement, les menaces ou la discrimination vont aux RH immédiatement, même si vous pensez pouvoir régler ça vous-même. »"
+ },
+ {
+  "id": "w29-t7",
+  "text": "Avant de trancher un différend, demandez-vous : « Ai-je entendu la personne qui a le moins de pouvoir, avec ses propres mots ? »"
+ },
+ {
+  "id": "w30-t1",
+  "text": "Construisez votre charte à partir de ratés réels : demandez « Quels ont été nos trois derniers passages de relais ratés ? » Écrivez une règle pour chacun et fixez une date de révision."
+ },
+ {
+  "id": "w30-t2",
+  "text": "Publiez les délais de réponse par canal : « Appel pour l’urgent. Messagerie dans les quelques heures. E-mail sous un jour ouvré. » Affichez-les là où tout le monde travaille."
+ },
+ {
+  "id": "w30-t3",
+  "text": "Convenez à voix haute d’une règle sur l’IA : « L’IA peut rédiger. Vous relisez et vous assumez. Un retour sur une personne, c’est vous qui l’écrivez. »"
+ },
+ {
+  "id": "w30-t4",
+  "text": "Faites de l’envoi programmé votre réglage par défaut après 18 h, et demandez à vos managers de l’essayer pendant un mois."
+ },
+ {
+  "id": "w30-t5",
+  "text": "Tenez un seul registre écrit des décisions : ce qui a été décidé, pourquoi, qui en est responsable et comment donner son avis. Partagez le lien au lieu d’annoncer sur la messagerie."
+ },
+ {
+  "id": "w30-t6",
+  "text": "Si l’un de vos messages blesse, assumez les mots avant de vous soucier de la fuite : parlez aux RH, puis aux personnes concernées, en personne."
+ },
+ {
+  "id": "w30-t7",
+  "text": "Partagez les règles de votre équipe avec votre supérieur et vos pairs : « Voici comment nous travaillons. Si c’est urgent, appelez-moi et je transmets. »"
+ },
+ {
+  "id": "w31-t1",
+  "text": "Informez les managers avant leurs équipes : partagez le changement deux jours plus tôt avec une FAQ, puis demandez : « Quelle question redoutez-vous ? »"
+ },
+ {
+  "id": "w31-t2",
+  "text": "Demandez à un manager réticent : « Qu’est-ce que vous pensez vraiment de la raison de ce changement ? » Construisez son message à partir de cette réponse, pas du texte officiel."
+ },
+ {
+  "id": "w31-t3",
+  "text": "Lors d’une fusion, comparez les processus côte à côte : « Voici comment chaque équipe faisait. Que gardons-nous de chacune ? »"
+ },
+ {
+  "id": "w31-t4",
+  "text": "Avant tout déploiement, faites parcourir le nouveau processus à deux personnes du terrain avec les concepteurs et demandez : « Où est-ce que ça casserait un jour de rush ? »"
+ },
+ {
+  "id": "w31-t5",
+  "text": "Tenez une page qui liste tous les changements qui touchent votre terrain. Avant d’en ajouter un, nommez celui qui passe en pause."
+ },
+ {
+  "id": "w31-t6",
+  "text": "Ouvrez une relance par l’historique : « La dernière fois, ça n’a pas marché. Voici ce qui a échoué, ce qui est corrigé et qui l’a testé. »"
+ },
+ {
+  "id": "w31-t7",
+  "text": "En tant que sponsor, demandez chaque mois au responsable du changement : « Où ma présence compterait-elle le plus dans les quatre prochaines semaines ? » Puis bloquez ces dates."
+ },
+ {
+  "id": "w32-t1",
+  "text": "Accompagnez les managers sur les moments, pas sur les messages : « Racontez-moi la dernière fois qu’on vous a apporté une mauvaise nouvelle. Qu’avez-vous dit en premier ? »"
+ },
+ {
+  "id": "w32-t2",
+  "text": "Quand les données de culture se contredisent, présentez les deux et ajoutez une ligne : « Voici ce que cela ne nous dit pas, et comment nous allons le découvrir. »"
+ },
+ {
+  "id": "w32-t3",
+  "text": "Pour changer une vieille norme, ralliez d’abord la personne la plus respectée qui l’a vécue : « Vous avez commencé comme ça. Que garderiez-vous, et que changeriez-vous ? »"
+ },
+ {
+  "id": "w32-t4",
+  "text": "Après une fusion, organisez une séance où chaque équipe complète : « Chez nous, la règle tacite sur les réunions, c’est ___. » Puis convenez de règles communes."
+ },
+ {
+  "id": "w32-t5",
+  "text": "Faites un retour aux dirigeants en trois temps : le moment, l’impact, la réparation. « Quand vous lui avez coupé la parole, les gens l’ont remarqué. La remercier en dirait plus. »"
+ },
+ {
+  "id": "w32-t6",
+  "text": "Quand quelqu’un soulève une inquiétude au sujet d’un dirigeant, dites : « Merci. Cela relève des RH. Puis-je vous aider à les contacter aujourd’hui ? »"
+ },
+ {
+  "id": "w32-t7",
+  "text": "Quand vous enfreignez une valeur que vous défendez, assumez-le là où les gens l’ont vu : « J’avais dit que nous déciderions ensemble, et je ne l’ai pas fait. Voici ce que je vous rends. »"
+ },
+ {
+  "id": "w33-t1",
+  "text": "Vous accompagnez un nouveau manager sur sa présence ? Donnez-lui une seule chose à essayer, observez-le, et débriefez dans l’heure : « Qu’avez-vous remarqué ? Voici ce que j’ai vu. »"
+ },
+ {
+  "id": "w33-t2",
+  "text": "Quand des dirigeants vous demandent votre avis, répondez en trois parties : votre message principal, un exemple concret, et ce que vous pouvez apporter ensuite."
+ },
+ {
+  "id": "w33-t3",
+  "text": "Quand un pair plus ancien pousse pour avancer, donnez un délai plutôt qu’un oui ou un non : « On décide dans dix minutes. D’abord, les voix qu’on n’a pas entendues. »"
+ },
+ {
+  "id": "w33-t4",
+  "text": "Face à un public qui doute, remplacez « faites-moi confiance » par quelque chose de vérifiable : « Voici ce que nous arrêtons, et voici quand vous le revoyez avec moi. »"
+ },
+ {
+  "id": "w33-t5",
+  "text": "Quand vous parlez au nom de votre organisation, utilisez ce cadre : « Voici ce sur quoi je peux m’engager aujourd’hui, ce qui ne dépend pas de moi, et quand je reviens. »"
+ },
+ {
+  "id": "w33-t6",
+  "text": "Dans une négociation tendue, énoncez votre limite une fois, calmement, sans vous excuser : « Cela dépasse ce que je peux approuver. Voici ce que je peux faire aujourd’hui. »"
+ },
+ {
+  "id": "w33-t7",
+  "text": "Si une salle s’apprête à s’engager sur quelque chose que vous savez faux, dites « Avant qu’on s’engage, un point d’alerte », puis donnez le fait en une seule phrase."
+ },
+ {
+  "id": "w34-t1",
+  "text": "Avant une conversation difficile, écrivez trois lignes : deux exemples précis, leur impact et le résultat que vous voulez pour l’autre. Ajoutez ensuite une question ouverte."
+ },
+ {
+  "id": "w34-t2",
+  "text": "Nommez l’objectif dès vos deux premières phrases : « Je veux parler de X, parce que j’ai remarqué Y. D’abord, comment le voyez-vous de votre côté ? »"
+ },
+ {
+  "id": "w34-t3",
+  "text": "Quand l’émotion monte, faites une pause et proposez un choix : « Prenez une minute si besoin. On peut continuer maintenant ou se voir demain à 8 h. »"
+ },
+ {
+  "id": "w34-t4",
+  "text": "Quand quelqu’un détourne le sujet, reconnaissez puis revenez : « C’est peut-être vrai, et je vais regarder. Pour l’instant, restons là-dessus. »"
+ },
+ {
+  "id": "w34-t5",
+  "text": "Terminez avec ses mots, pas les vôtres : « Que ferez-vous autrement, et de quoi avez-vous besoin de ma part ? On fait le point vendredi. »"
+ },
+ {
+  "id": "w34-t6",
+  "text": "Fixez le suivi dans votre agenda avant la fin de la conversation, puis ouvrez-le avec curiosité : « Comment ça se passe depuis notre échange ? »"
+ },
+ {
+  "id": "w34-t7",
+  "text": "Quand vous vous trompez, excusez-vous pour vos mots précis, sans « mais » ni « si » : « Ce que j’ai dit était injuste. Je suis désolé. » Puis revenez au sujet."
+ },
+ {
+  "id": "w35-t1",
+  "text": "Dans la première heure d’une crise, utilisez trois phrases : « Voici ce que nous savons, voici ce que nous ignorons encore, et le prochain point est à ___. »"
+ },
+ {
+  "id": "w35-t2",
+  "text": "Gardez la procédure d’urgence à portée de main sur votre téléphone, et passez-la en revue avec votre équipe chaque trimestre, avant d’en avoir besoin."
+ },
+ {
+  "id": "w35-t3",
+  "text": "Après toute blessure, dites-le d’abord : « Cette zone reste fermée jusqu’au feu vert de la sécurité. L’échéance, c’est mon problème, pas le vôtre. »"
+ },
+ {
+  "id": "w35-t4",
+  "text": "En crise, donnez deux choses à votre équipe : à qui transférer (médias, juridique, autorités) et des mots validés pour tous les autres, avec la permission de commencer par l’empathie."
+ },
+ {
+  "id": "w35-t5",
+  "text": "Quand vous ne pouvez pas donner de détails, donnez une heure : « Je ne peux pas en dire plus pour l’instant. Vous aurez de mes nouvelles à 15 h, quoi qu’il arrive. »"
+ },
+ {
+  "id": "w35-t6",
+  "text": "Après un décès, réunissez les gens en personne, dites-le simplement, puis nommez le soutien : « Voici comment joindre le programme d’aide. Aujourd’hui, prenez le temps qu’il vous faut. »"
+ },
+ {
+  "id": "w35-t7",
+  "text": "Ouvrez chaque retour d’expérience par votre propre erreur : « Voici une chose que je ferais autrement. » Puis demandez : « Qu’est-ce qui a rendu cela difficile à bien faire ? »"
+ },
+ {
+  "id": "w36-t1",
+  "text": "Avant de proposer quelqu’un, demandez à votre équipe : « Vers qui vous tournez-vous quand vous êtes bloqué ? » Repérez les noms qui reviennent dans toutes les équipes."
+ },
+ {
+  "id": "w36-t2",
+  "text": "Avec un nouveau manager, demandez chaque semaine pendant trois mois : « Qu’avez-vous fait vous-même cette semaine que quelqu’un d’autre pourrait apprendre à faire ? »"
+ },
+ {
+  "id": "w36-t3",
+  "text": "Quand vous déléguez, convenez ensemble de trois listes : « Vous décidez. Vous me consultez d’abord. Je décide. » Puis respectez-les, même quand ça vous dérange."
+ },
+ {
+  "id": "w36-t4",
+  "text": "En revue des talents, apportez deux faits pour chaque personne que vous parrainez : « Voici ce qu’elle a piloté, et voici l’opportunité que je veux pour elle ensuite. »"
+ },
+ {
+  "id": "w36-t5",
+  "text": "Quand on vous apporte une décision confiée à votre successeur, dites : « C’est sa décision. Allons la voir ensemble. » À chaque fois."
+ },
+ {
+  "id": "w37-t1",
+  "text": "Quand vous confiez une décision, nommez le cadre et la promesse : « Il faut respecter le budget. Dans ce cadre, c’est vous qui décidez, et je n’y toucherai pas. »"
+ },
+ {
+  "id": "w37-t2",
+  "text": "Laissez l’équipe s’approprier ses normes : qu’elle rédige ses accords de fonctionnement sans vous, puis qu’une personne différente anime une révision chaque trimestre."
+ },
+ {
+  "id": "w37-t3",
+  "text": "Avant de commenter un travail délégué, demandez-vous : « Est-ce un vrai risque, ou juste ma préférence ? » Signalez les risques une fois. Gardez les préférences pour vous."
+ },
+ {
+  "id": "w37-t4",
+  "text": "Quand on vous demande de trancher un désaccord, demandez d’abord : « Lui avez-vous dit ce que vous venez de me dire ? Qu’est-ce qui vous aiderait à le faire ? »"
+ },
+ {
+  "id": "w37-t5",
+  "text": "Avant une absence, listez les décisions qui vous reviennent d’habitude et attribuez chacune à une personne. Puis entraînez-vous deux semaines pendant que vous êtes encore là."
+ },
+ {
+  "id": "w38-t1",
+  "text": "Faites de la question un rituel. Deux fois par an, demandez à votre équipe : « Qu’est-ce que je fais qui vous aide, et qu’est-ce qui vous freine ? »"
+ },
+ {
+  "id": "w38-t2",
+  "text": "Pour une habitude qui n’a pas changé, remplacez la promesse par une règle : « Si je déplace notre tête-à-tête, je le reprogramme la même semaine. » Puis demandez à quelqu’un de vous le rappeler."
+ },
+ {
+  "id": "w38-t3",
+  "text": "À la prochaine fête d’équipe, demandez à chacun de compléter : « Cette année, j’ai appris ___. » Commencez par vous, avec quelque chose de difficile."
+ },
+ {
+  "id": "w38-t4",
+  "text": "Affichez vos une ou deux intentions de leadership là où votre équipe peut les voir, et programmez un rappel trimestriel pour lui demander : « Est-ce que je le fais toujours ? »"
+ },
+ {
+  "id": "w38-t5",
+  "text": "Proposez un café mensuel à un responsable plus récent. Commencez par partager une chose que vous avez ratée cette année et ce qu’elle vous a appris."
+ }
+]

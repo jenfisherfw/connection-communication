@@ -1,0 +1,128 @@
+[
+ {
+  "id": "first-step",
+  "title": "First Step",
+  "description": "Complete your first activity",
+  "icon": "flag",
+  "color": "#052864"
+ },
+ {
+  "id": "streak-3",
+  "title": "On a Roll",
+  "description": "Reach a 3 day streak",
+  "icon": "zap",
+  "color": "#F5A524"
+ },
+ {
+  "id": "streak-7",
+  "title": "Week Strong",
+  "description": "Reach a 7 day streak",
+  "icon": "sun",
+  "color": "#F2685A"
+ },
+ {
+  "id": "quiz-ace",
+  "title": "Quiz Ace",
+  "description": "Get a perfect score on a quiz",
+  "icon": "check-circle",
+  "color": "#058F9D"
+ },
+ {
+  "id": "roleplay-1",
+  "title": "In the Arena",
+  "description": "Finish an AI role play",
+  "icon": "mic",
+  "color": "#8B5CF6"
+ },
+ {
+  "id": "reflector",
+  "title": "Deep Thinker",
+  "description": "Write 3 reflections",
+  "icon": "feather",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "change-champion",
+  "title": "Change Champion",
+  "description": "Earn 100 XP in Leading Change",
+  "icon": "trending-up",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "culture-builder",
+  "title": "Culture Builder",
+  "description": "Earn 100 XP in Culture Shifts",
+  "icon": "sun",
+  "color": "#E2487D"
+ },
+ {
+  "id": "meeting-master",
+  "title": "Meeting Master",
+  "description": "Earn 100 XP in Effective Meetings",
+  "icon": "calendar",
+  "color": "#2E9E5B"
+ },
+ {
+  "id": "connector",
+  "title": "Connector",
+  "description": "Earn 100 XP in 1:1s That Matter",
+  "icon": "users",
+  "color": "#9C3F96"
+ },
+ {
+  "id": "well-rounded",
+  "title": "Well Rounded",
+  "description": "Earn XP in every skill area",
+  "icon": "compass",
+  "color": "#052864"
+ },
+ {
+  "id": "level-5",
+  "title": "Trusted Leader",
+  "description": "Reach level 5",
+  "icon": "star",
+  "color": "#F5A524"
+ },
+ {
+  "id": "lesson-1",
+  "title": "Curious Mind",
+  "description": "Finish your first micro lesson",
+  "icon": "book-open",
+  "color": "#058F9D"
+ },
+ {
+  "id": "lessons-4",
+  "title": "Steady Learner",
+  "description": "Finish 4 micro lessons",
+  "icon": "layers",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "lessons-13",
+  "title": "Quarter Strong",
+  "description": "Finish 13 micro lessons",
+  "icon": "bookmark",
+  "color": "#8B5CF6"
+ },
+ {
+  "id": "lessons-26",
+  "title": "Halfway Hero",
+  "description": "Finish 26 micro lessons",
+  "icon": "trending-up",
+  "color": "#F2685A"
+ },
+ {
+  "id": "change-ready",
+  "title": "Change Ready",
+  "description": "Finish every Leading Change micro lesson",
+  "icon": "refresh-cw",
+  "color": "#F5A524"
+ },
+ {
+  "id": "lessons-52",
+  "title": "Master Communicator",
+  "description": "Finish all 52 micro lessons",
+  "icon": "award",
+  "color": "#052864"
+ }
+]

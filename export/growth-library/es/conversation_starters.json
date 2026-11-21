@@ -1,0 +1,34 @@
+[
+ {
+  "tag": "Conexión",
+  "text": "¿Qué parte de tu trabajo te ha dado más energía últimamente?"
+ },
+ {
+  "tag": "Crecimiento",
+  "text": "¿Qué habilidad quieres desarrollar este año y cómo puedo ayudarte?"
+ },
+ {
+  "tag": "Claridad",
+  "text": "¿Hay algo en tu lista que se sienta confuso o desalineado?"
+ },
+ {
+  "tag": "Confianza",
+  "text": "¿Qué hago yo que te dificulta el trabajo?"
+ },
+ {
+  "tag": "Cambio",
+  "text": "¿Qué es lo que más te preocupa de los cambios que vienen y qué te ayudaría?"
+ },
+ {
+  "tag": "Cultura",
+  "text": "¿Qué es algo de cómo trabaja nuestro equipo que nunca querrías perder?"
+ },
+ {
+  "tag": "1:1",
+  "text": "¿De qué deberíamos hablar hoy que no teníamos planeado?"
+ },
+ {
+  "tag": "Remoto",
+  "text": "¿Cómo te va con el trabajo remoto? ¿Qué te facilitaría mantenerte conectado?"
+ }
+]

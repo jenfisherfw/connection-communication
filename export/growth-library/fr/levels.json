@@ -1,0 +1,37 @@
+[
+ {
+  "level": 1,
+  "title": "Manager émergent",
+  "xp": 0
+ },
+ {
+  "level": 2,
+  "title": "Écoute active",
+  "xp": 150
+ },
+ {
+  "level": 3,
+  "title": "Communicant clair",
+  "xp": 400
+ },
+ {
+  "level": 4,
+  "title": "Bâtisseur de ponts",
+  "xp": 800
+ },
+ {
+  "level": 5,
+  "title": "Manager de confiance",
+  "xp": 1400
+ },
+ {
+  "level": 6,
+  "title": "Façonneur de culture",
+  "xp": 2200
+ },
+ {
+  "level": 7,
+  "title": "Connecteur en chef",
+  "xp": 3200
+ }
+]

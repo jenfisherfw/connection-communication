@@ -1,0 +1,79 @@
+[
+ {
+  "id": "feedback",
+  "title": "Feedback",
+  "tagline": "Clear, kind, and specific",
+  "icon": "message-square",
+  "color": "#052864"
+ },
+ {
+  "id": "conflict",
+  "title": "Conflict & Repair",
+  "tagline": "Cool down, then resolve",
+  "icon": "git-merge",
+  "color": "#F2685A"
+ },
+ {
+  "id": "listening",
+  "title": "Active Listening",
+  "tagline": "Hear what is not said",
+  "icon": "headphones",
+  "color": "#058F9D"
+ },
+ {
+  "id": "trust",
+  "title": "Trust & Connection",
+  "tagline": "Build safety on your team",
+  "icon": "heart",
+  "color": "#8B5CF6"
+ },
+ {
+  "id": "recognition",
+  "title": "Recognition",
+  "tagline": "Make good work visible",
+  "icon": "award",
+  "color": "#F5A524"
+ },
+ {
+  "id": "change",
+  "title": "Leading Change",
+  "tagline": "Bring people with you",
+  "icon": "trending-up",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "culture",
+  "title": "Culture Shifts",
+  "tagline": "Shape how your team works",
+  "icon": "sun",
+  "color": "#E2487D"
+ },
+ {
+  "id": "meetings",
+  "title": "Effective Meetings",
+  "tagline": "Fewer, shorter, better",
+  "icon": "calendar",
+  "color": "#2E9E5B"
+ },
+ {
+  "id": "oneonones",
+  "title": "1:1s That Matter",
+  "tagline": "Their meeting, not yours",
+  "icon": "users",
+  "color": "#9C3F96"
+ },
+ {
+  "id": "digital",
+  "title": "Digital Communication",
+  "tagline": "Email, chat, and remote teams",
+  "icon": "send",
+  "color": "#0B8FB3"
+ },
+ {
+  "id": "presence",
+  "title": "Presence & Presenting",
+  "tagline": "Land the message in the room",
+  "icon": "volume-2",
+  "color": "#D9731A"
+ }
+]
