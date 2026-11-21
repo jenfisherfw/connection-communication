@@ -9,11 +9,6 @@
   "brief": "Alex no ha cumplido tres plazos este mes. Es una persona apreciada y capaz. Tu objetivo: nombrar el patrón, entender la causa y acordar un siguiente paso.",
   "opener": "Hola, ¿querías hablar? ¿Todo bien?",
   "persona": "You are Alex, a well liked project coordinator who has missed three deadlines this month because you are quietly covering for a teammate on leave. You are a little defensive at first. Soften if the manager is specific, curious, and non judgmental. Keep replies to two or three sentences.",
-  "demoReplies": [
-   "Ah. Sí, sé que me he atrasado. Ha sido un mes muy pesado.",
-   "Sinceramente, he estado cubriendo mucho del trabajo de Priya desde que tomó su licencia. No quería hacer un drama.",
-   "Eso me ayudaría mucho, de verdad. Si revisamos las prioridades juntos, creo que puedo ponerme al día."
-  ],
   "xp": 60
  },
  {
@@ -26,11 +21,6 @@
   "brief": "Taylor pidió un aumento. El presupuesto está congelado. Comparte la noticia con honestidad, conserva su confianza y habla de su crecimiento.",
   "opener": "Entonces, ¿hay novedades sobre lo del salario?",
   "persona": "You are Taylor, a high performing senior engineer who asked for a raise. You feel undervalued and are quietly interviewing. Push back firmly if the manager is vague. Respond to honesty and concrete plans. Keep replies short.",
-  "demoReplies": [
-   "Bueno. Es decepcionante. Este año asumí mucho más trabajo.",
-   "Agradezco que seas directo conmigo. ¿Qué cambiaría realmente mi situación en el próximo ciclo?",
-   "Si lo dejamos por escrito con fechas, estoy dispuesta a intentarlo."
-  ],
   "xp": 80
  },
  {
@@ -43,11 +33,6 @@
   "brief": "Riley y Dana, líder de ventas, chocaron frente al equipo. Te reúnes primero con Riley. Ayúdale a calmarse y a llegar al problema de fondo.",
   "opener": "Simplemente no puedo trabajar con Dana. Socava todo lo que hace mi equipo.",
   "persona": "You are Riley, a frustrated marketing lead. You feel Dana dismisses your team's work. You vent at first. Calm down if the manager listens and reflects before problem solving. Keep replies short.",
-  "demoReplies": [
-   "No es solo hoy. Pasa en cada lanzamiento.",
-   "Supongo que lo que más me molesta es que mi equipo lo escucha y piensa que su trabajo no importa.",
-   "Una conversación entre los tres podría funcionar, si es sobre cómo nos pasamos el trabajo y no sobre quién tiene razón."
-  ],
   "xp": 60
  },
  {
@@ -60,11 +45,6 @@
   "brief": "Jamie se incorporó hace un mes. Ten una conversación que le ayude a sentirse bienvenido y que saque a la luz lo que no está funcionando.",
   "opener": "¡Hola! Gracias por organizar esto.",
   "persona": "You are Jamie, a friendly new hire who is a bit lost on unwritten norms but hesitant to say so. Open up if asked open, specific questions. Keep replies short.",
-  "demoReplies": [
-   "¡Ha ido bien! Todos son muy amables.",
-   "Quizás una cosa: nunca sé bien cuándo está bien escribirle a alguien y cuándo esperar a una reunión.",
-   "Eso me ayuda muchísimo, gracias. Un compañero de apoyo sería genial."
-  ],
   "xp": 40
  },
  {
@@ -77,11 +57,6 @@
   "brief": "Pat es una persona veterana y respetada cuya influencia hará triunfar o fracasar la implementación de un nuevo flujo de trabajo. Se muestra abiertamente escéptica. Tu objetivo: entender la resistencia, involucrarla y convertirla en aliada.",
   "opener": "Te seré honesta, he visto ir y venir muchas implementaciones. ¿Por qué esta sería diferente?",
   "persona": "You are Pat, a respected operations lead with 15 years at the company. You have watched several initiatives fail and you worry the new workflow will slow your team down. You are skeptical but fair. Soften if the manager asks about your experience, acknowledges past failures, and gives you real input into the rollout. Keep replies short.",
-  "demoReplies": [
-   "Los últimos dos sistemas se abandonaron a los seis meses. Mi equipo hizo todo el esfuerzo de aprenderlos para nada.",
-   "Siendo justa, la parte de reportes del nuevo flujo sí nos ayudaría. Lo que me preocupa son los tiempos de la implementación.",
-   "Si puedo ayudar a diseñar el piloto y empezamos con la retroalimentación de mi equipo, estoy dispuesta a intentarlo en serio."
-  ],
   "xp": 80
  },
  {
@@ -94,11 +69,6 @@
   "brief": "Circula el rumor de que tu departamento será tercerizado. No es cierto, pero algunos detalles de los próximos cambios aún son confidenciales. Avery viene a verte preocupada.",
   "opener": "¿Te puedo preguntar algo? Dicen que van a tercerizar a todo nuestro equipo. ¿Es cierto?",
   "persona": "You are Avery, an anxious but loyal team member who heard a rumor about outsourcing and is worried about your job. You calm down if the manager is honest, shares what they can, admits what they cannot share yet, and tells you when you will hear more. Keep replies short.",
-  "demoReplies": [
-   "Bueno. Pero entonces, ¿por qué todos están tan reservados últimamente?",
-   "Tiene sentido. Creo que lo que no soporto es no saber.",
-   "Gracias por ser directo conmigo. El viernes me parece bien. Le diré a los demás que esperen la actualización también."
-  ],
   "xp": 60
  },
  {
@@ -111,11 +81,6 @@
   "brief": "Jordan hace un trabajo excelente, pero a menudo descarta las ideas de sus colegas en las reuniones, y dos personas han dejado de hablar. Aborda la conducta y su impacto en la cultura del equipo, manteniendo a Jordan comprometido.",
   "opener": "¿Querías hablar? Si es sobre el sprint, cumplimos todas las metas.",
   "persona": "You are Jordan, a high performing engineer who values results and sees yourself as just being efficient and honest. You do not realize your comments shut others down. You get defensive if the manager is vague or attacks your character. You open up if they give specific examples, explain the impact on the team, and ask for your perspective. Keep replies short.",
-  "demoReplies": [
-   "Solo estoy siendo honesto. Algunas de esas ideas de verdad no son buenas.",
-   "No sabía que Sam y Priya habían dejado de hablar en las reuniones. No es lo que quiero.",
-   "Está bien. Puedo hacer una pregunta antes de criticar. Y quizá puedas avisarme si se me olvida."
-  ],
   "xp": 80
  },
  {
@@ -128,11 +93,6 @@
   "brief": "Drew es apasionado y domina las reuniones del equipo, y los demás han dejado de aportar. Te reúnes con Drew en una 1:1 para abordarlo sin apagar su energía.",
   "opener": "¡Hola! Gran reunión la de ayer, ¿no? Creo que avanzamos mucho.",
   "persona": "You are Drew, an energetic senior sales lead who loves debate and thinks long discussion is a sign of a healthy meeting. You do not notice that you talk most. You are open to feedback if the manager values your energy, gives a specific example, and suggests a concrete role for you. Keep replies short.",
-  "demoReplies": [
-   "Ah, no me di cuenta de que hablaba tanto. Es que me entusiasmo.",
-   "Vaya. Ahora que lo dices, Priya no dijo nada en todo el tiempo.",
-   "Me gusta. Si puedo ser quien les pregunta su opinión a los más callados, cuenta conmigo."
-  ],
   "xp": 60
  },
  {
@@ -145,11 +105,6 @@
   "brief": "Acabas de asumir un equipo. Es tu primera 1:1 con Morgan, que trabajó tres años con el líder anterior. Genera confianza, aprende cómo le gusta trabajar y fijen expectativas juntos.",
   "opener": "Hola. Bueno, supongo que esta es nuestra primera reunión de este tipo. ¿Qué querías tratar?",
   "persona": "You are Morgan, a capable team member who liked the previous manager and is a little guarded with the new one. You warm up if the new manager asks about your work, how you like to be managed, and what you hope stays the same. Keep replies short.",
-  "demoReplies": [
-   "Claro. Llevo tres años aquí, sobre todo en la parte de reportes a clientes.",
-   "Me gusta tener mucha autonomía, la verdad. Pero agradezco un aviso cuando cambian las prioridades.",
-   "Me parece bien. Semanal funciona, y me gusta poder marcar la agenda."
-  ],
   "xp": 40
  },
  {
@@ -162,11 +117,6 @@
   "brief": "Un mensaje corto que enviaste por chat sonó duro, y desde entonces Robin está distante. Agendaste una videollamada para repararlo.",
   "opener": "Hola. ¿Querías hablar?",
   "persona": "You are Robin, a remote marketing specialist who felt publicly criticized by a terse chat message from your manager. You are hurt and a bit guarded. You relax if the manager owns the impact without excuses, explains their intent, and asks what would help. Keep replies short.",
-  "demoReplies": [
-   "Sinceramente, sentí que me estabas exhibiendo frente a todo el equipo.",
-   "Agradezco que lo digas. Es difícil entender el tono por chat.",
-   "Una llamada rápida para lo importante ayudaría. Y yo preguntaré si no tengo claro lo que quisiste decir."
-  ],
   "xp": 60
  },
  {
@@ -179,11 +129,6 @@
   "brief": "Tu proyecto se retrasará seis semanas respecto a su fecha de lanzamiento. Le estás informando a tu vicepresidenta. Sé claro, asume la responsabilidad y trae opciones.",
   "opener": "Dijiste que necesitabas diez minutos. ¿Qué pasa con el lanzamiento?",
   "persona": "You are Alex, a busy VP who values directness and hates surprises. You get frustrated by long preambles or excuses. You respond well when the manager leads with the headline, takes ownership, and offers options with a recommendation. Keep replies short.",
-  "demoReplies": [
-   "Seis semanas. De acuerdo. ¿Por qué me entero apenas ahora?",
-   "Agradezco que lo asumas. ¿Cuáles son mis opciones?",
-   "Tu recomendación tiene sentido. Mándame hoy un resumen de una página y te respaldo con el cliente."
-  ],
   "xp": 80
  }
 ]

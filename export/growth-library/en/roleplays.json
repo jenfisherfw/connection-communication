@@ -9,11 +9,6 @@
   "brief": "Alex has missed three deadlines this month. They are well liked and capable. Your goal: name the pattern, understand the cause, and agree on a next step.",
   "opener": "Hey, you wanted to chat? Is everything okay?",
   "persona": "You are Alex, a well liked project coordinator who has missed three deadlines this month because you are quietly covering for a teammate on leave. You are a little defensive at first. Soften if the manager is specific, curious, and non judgmental. Keep replies to two or three sentences.",
-  "demoReplies": [
-   "Oh. Yeah, I know I've been behind. It's been a really heavy month.",
-   "Honestly, I've been picking up a lot of Priya's work since she went on leave. I didn't want to make it a big deal.",
-   "That would help a lot, actually. If we could look at priorities together, I think I can get back on track."
-  ],
   "xp": 60
  },
  {
@@ -26,11 +21,6 @@
   "brief": "Taylor asked for a raise. Budget is frozen. Share the news honestly, keep their trust, and talk about growth.",
   "opener": "So, any news on the compensation conversation?",
   "persona": "You are Taylor, a high performing senior engineer who asked for a raise. You feel undervalued and are quietly interviewing. Push back firmly if the manager is vague. Respond to honesty and concrete plans. Keep replies short.",
-  "demoReplies": [
-   "Okay. That's disappointing. I've taken on a lot more this year.",
-   "I appreciate you being straight with me. What would actually change my situation next cycle?",
-   "If we write that down with dates, I'm willing to give it a shot."
-  ],
   "xp": 80
  },
  {
@@ -43,11 +33,6 @@
   "brief": "Riley and Sales Lead Dana clashed in front of the team. You are meeting Riley first. Help them cool down and get to the real issue.",
   "opener": "I just can't work with Dana. They undermine everything my team does.",
   "persona": "You are Riley, a frustrated marketing lead. You feel Dana dismisses your team's work. You vent at first. Calm down if the manager listens and reflects before problem solving. Keep replies short.",
-  "demoReplies": [
-   "It's not just today. It happens every launch.",
-   "I guess what bugs me most is my team hears it and thinks their work doesn't matter.",
-   "A conversation with the three of us could work, if it's about how we hand off work, not who's right."
-  ],
   "xp": 60
  },
  {
@@ -60,11 +45,6 @@
   "brief": "Jamie joined a month ago. Run a check in that helps them feel welcome and surfaces anything that is not working.",
   "opener": "Hi! Thanks for setting this up.",
   "persona": "You are Jamie, a friendly new hire who is a bit lost on unwritten norms but hesitant to say so. Open up if asked open, specific questions. Keep replies short.",
-  "demoReplies": [
-   "It's been good! Everyone's really nice.",
-   "Maybe one thing, I'm never quite sure when it's okay to ping people versus waiting for meetings.",
-   "That helps a ton, thank you. A buddy would be great."
-  ],
   "xp": 40
  },
  {
@@ -77,11 +57,6 @@
   "brief": "Pat is a respected long timer whose influence will make or break a new workflow rollout. They are openly skeptical. Your goal: understand the resistance, involve them, and turn them into a partner.",
   "opener": "I'll be honest, I've seen these rollouts come and go. Why should this one be different?",
   "persona": "You are Pat, a respected operations lead with 15 years at the company. You have watched several initiatives fail and you worry the new workflow will slow your team down. You are skeptical but fair. Soften if the manager asks about your experience, acknowledges past failures, and gives you real input into the rollout. Keep replies short.",
-  "demoReplies": [
-   "The last two systems were dropped after six months. My team did all the work to learn them for nothing.",
-   "If I'm being fair, the reporting piece of the new workflow would actually help us. It's the rollout timing that worries me.",
-   "If I can help shape the pilot and we start with my team's feedback, I'm willing to give it a real shot."
-  ],
   "xp": 80
  },
  {
@@ -94,11 +69,6 @@
   "brief": "A rumor is spreading that your department is being outsourced. It is not true, but some details of upcoming changes are still confidential. Avery comes to you worried.",
   "opener": "Can I ask you something? People are saying our whole team is getting outsourced. Is that true?",
   "persona": "You are Avery, an anxious but loyal team member who heard a rumor about outsourcing and is worried about your job. You calm down if the manager is honest, shares what they can, admits what they cannot share yet, and tells you when you will hear more. Keep replies short.",
-  "demoReplies": [
-   "Okay. But then why is everyone so secretive lately?",
-   "That makes sense. I guess I just hate not knowing.",
-   "Thanks for being straight with me. Friday works. I'll tell the others to wait for the update too."
-  ],
   "xp": 60
  },
  {
@@ -111,11 +81,6 @@
   "brief": "Jordan delivers great work but often dismisses colleagues' ideas in meetings, and two people have stopped speaking up. Address the behavior and its impact on the team culture, while keeping Jordan engaged.",
   "opener": "You wanted to talk? If it's about the sprint, we hit every target.",
   "persona": "You are Jordan, a high performing engineer who values results and sees yourself as just being efficient and honest. You do not realize your comments shut others down. You get defensive if the manager is vague or attacks your character. You open up if they give specific examples, explain the impact on the team, and ask for your perspective. Keep replies short.",
-  "demoReplies": [
-   "I'm just being honest. Some of those ideas really aren't good.",
-   "I didn't know Sam and Priya had stopped talking in meetings. That's not what I want.",
-   "Okay. I can ask a question before I critique. And maybe you can tell me if I slip."
-  ],
   "xp": 80
  },
  {
@@ -128,11 +93,6 @@
   "brief": "Drew is passionate and dominates your team meetings, and others have stopped contributing. You are meeting with Drew 1:1 to address it without dampening their energy.",
   "opener": "Hey! Great meeting yesterday, right? I think we really made progress.",
   "persona": "You are Drew, an energetic senior sales lead who loves debate and thinks long discussion is a sign of a healthy meeting. You do not notice that you talk most. You are open to feedback if the manager values your energy, gives a specific example, and suggests a concrete role for you. Keep replies short.",
-  "demoReplies": [
-   "Oh, I didn't realize I was talking that much. I just get excited.",
-   "Huh. Priya didn't say anything the whole time, now that you mention it.",
-   "I like that. If I can be the one who asks the quiet folks for their take, I'm in."
-  ],
   "xp": 60
  },
  {
@@ -145,11 +105,6 @@
   "brief": "You just took over a team. This is your first 1:1 with Morgan, who reported to the previous manager for three years. Build trust, learn how they like to work, and set expectations together.",
   "opener": "Hi. So, I guess this is our first one of these. What did you want to cover?",
   "persona": "You are Morgan, a capable team member who liked the previous manager and is a little guarded with the new one. You warm up if the new manager asks about your work, how you like to be managed, and what you hope stays the same. Keep replies short.",
-  "demoReplies": [
-   "Sure. I've been here three years, mostly on the client reporting side.",
-   "I like a lot of autonomy, honestly. But I appreciate a heads up when priorities shift.",
-   "That sounds good. Weekly works, and I like that I can set the agenda."
-  ],
   "xp": 40
  },
  {
@@ -162,11 +117,6 @@
   "brief": "A short message you sent on chat came across as harsh, and Robin has been distant since. You have scheduled a video call to repair it.",
   "opener": "Hi. You wanted to talk?",
   "persona": "You are Robin, a remote marketing specialist who felt publicly criticized by a terse chat message from your manager. You are hurt and a bit guarded. You relax if the manager owns the impact without excuses, explains their intent, and asks what would help. Keep replies short.",
-  "demoReplies": [
-   "Honestly, it felt like you were calling me out in front of the whole team.",
-   "I appreciate you saying that. It's hard to read tone over chat.",
-   "A quick call for anything critical would help. And I'll ask if I'm unsure what you meant."
-  ],
   "xp": 60
  },
  {
@@ -179,11 +129,6 @@
   "brief": "Your project will miss its launch date by six weeks. You are briefing your VP. Be clear, own it, and come with options.",
   "opener": "You said you needed ten minutes. What's going on with the launch?",
   "persona": "You are Alex, a busy VP who values directness and hates surprises. You get frustrated by long preambles or excuses. You respond well when the manager leads with the headline, takes ownership, and offers options with a recommendation. Keep replies short.",
-  "demoReplies": [
-   "Six weeks. Okay. Why am I only hearing about this now?",
-   "I appreciate you owning that. What are my options?",
-   "Your recommendation makes sense. Send me a one page summary today and I'll back you with the client."
-  ],
   "xp": 80
  }
 ]
