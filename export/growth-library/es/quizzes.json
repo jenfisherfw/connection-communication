@@ -1,0 +1,465 @@
+[
+ {
+  "id": "feedback-basics",
+  "area": "feedback",
+  "title": "Fundamentos de la retroalimentación",
+  "subtitle": "¿Sabes qué hace que la retroalimentación funcione?",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Una persona de tu equipo no cumplió un plazo por segunda vez. ¿Cuál es la mejor forma de empezar?",
+    "options": [
+     "“Siempre llegas tarde con tus entregas.”",
+     "“El informe era para el martes y llegó el jueves. ¿Podemos hablar de qué lo dificultó?”",
+     "“Sé que estás ocupado, pero esto empieza a frustrarme.”",
+     "“Solo asegurémonos de que no vuelva a pasar.”"
+    ],
+    "answer": 1,
+    "why": "Nombra un hecho específico y observable, evita etiquetas como “siempre” e invita a escuchar su punto de vista antes de sacar conclusiones."
+   },
+   {
+    "q": "El modelo SBI significa:",
+    "options": [
+     "Situación, Comportamiento, Impacto",
+     "Fortaleza, Barrera, Mejora",
+     "Resumen, Contexto, Idea",
+     "Específico, Breve, Inmediato"
+    ],
+    "answer": 0,
+    "why": "Situación, Comportamiento, Impacto mantiene la retroalimentación centrada en lo que pasó y por qué importa, no en juicios sobre la persona."
+   },
+   {
+    "q": "¿Cuándo es más eficaz la retroalimentación?",
+    "options": [
+     "En la evaluación anual",
+     "Cerca del momento, en privado",
+     "En la reunión de equipo para que todos aprendan",
+     "Solo cuando es positiva"
+    ],
+    "answer": 1,
+    "why": "La retroalimentación oportuna y privada es más fácil de relacionar con lo ocurrido y protege la dignidad. El elogio puede ser público; la corrección casi nunca debería serlo."
+   }
+  ]
+ },
+ {
+  "id": "conflict-styles",
+  "area": "conflict",
+  "title": "Tu estilo ante el conflicto",
+  "subtitle": "Detecta la jugada que baja la tensión",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Dos líderes de equipo discuten en una reunión. La tensión sube. ¿Qué haces primero?",
+    "options": [
+     "Eliges el argumento más fuerte y decides en el momento",
+     "Pausas la discusión y agendas una conversación enfocada con ambos",
+     "Dejas que lo resuelvan; son adultos",
+     "Cambias de tema al siguiente punto de la agenda"
+    ],
+    "answer": 1,
+    "why": "Hacer una pausa baja la temperatura y evita que ambos queden mal en público, sin dejar de comprometerte a resolverlo."
+   },
+   {
+    "q": "¿Qué pregunta revela mejor el interés detrás de una postura?",
+    "options": [
+     "“¿Por qué eres tan difícil?”",
+     "“¿Qué tendría que ser cierto para que esto te funcione?”",
+     "“¿Puedes simplemente ceder?”",
+     "“¿Quién más está de acuerdo contigo?”"
+    ],
+    "answer": 1,
+    "why": "Las preguntas basadas en intereses sacan a las personas de posturas fijas y las acercan a lo que realmente necesitan."
+   },
+   {
+    "q": "Después de una discusión acalorada, un intento de reparación suena así:",
+    "options": [
+     "“Bueno, tú empezaste.”",
+     "“Olvidemos que pasó.”",
+     "“Antes reaccioné con demasiada intensidad. Quiero entender mejor tu punto de vista.”",
+     "“Yo tenía razón, pero lo dejo pasar.”"
+    ],
+    "answer": 2,
+    "why": "Reconocer tu parte sin condiciones transmite seguridad y facilita que la otra persona vuelva a involucrarse."
+   }
+  ]
+ },
+ {
+  "id": "listening-levels",
+  "area": "listening",
+  "title": "Niveles de escucha",
+  "subtitle": "¿Escuchas para responder o para entender?",
+  "minutes": 2,
+  "xp": 30,
+  "questions": [
+   {
+    "q": "Una persona dice “Estoy bien, solo cansada”. Su tono es apagado. La mejor respuesta es:",
+    "options": [
+     "“Genial, empecemos.”",
+     "“¡Duerme bien esta noche!”",
+     "“Te noto un poco apagada hoy. ¿Hay algo que quieras compartir?”",
+     "“Todos estamos cansados.”"
+    ],
+    "answer": 2,
+    "why": "Reflejar lo que notas, con suavidad y sin presionar, demuestra que escuchas más que las palabras."
+   },
+   {
+    "q": "¿Cuál es una frase de reflejo?",
+    "options": [
+     "“Esto es lo que yo haría.”",
+     "“Entonces, los cambios de prioridades te están dificultando planear tu semana.”",
+     "“A mí también me pasó.”",
+     "“¿Has probado una lista de pendientes?”"
+    ],
+    "answer": 1,
+    "why": "Devolver la esencia de lo que escuchaste confirma que entendiste antes de pasar a las soluciones."
+   }
+  ]
+ },
+ {
+  "id": "trust-builders",
+  "area": "trust",
+  "title": "Seguridad psicológica",
+  "subtitle": "Qué construye o rompe la confianza en un equipo",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Alguien del equipo admite un error en la reunión diaria. Tu mejor respuesta:",
+    "options": [
+     "“¿Cómo pasó eso?”",
+     "“Gracias por avisar a tiempo. ¿Qué necesitas para corregirlo?”",
+     "“Hablamos después.”",
+     "No decir nada y seguir"
+    ],
+    "answer": 1,
+    "why": "Agradecer a quien saca a la luz los problemas premia la franqueza, que es la base de la seguridad psicológica."
+   },
+   {
+    "q": "¿Qué conducta de un líder predice más la confianza del equipo?",
+    "options": [
+     "Tener siempre la respuesta",
+     "Cumplir los compromisos pequeños",
+     "Ser quien más trabaja",
+     "Mantener los problemas en privado"
+    ],
+    "answer": 1,
+    "why": "La confianza se construye en momentos pequeños. Hacer lo que dijiste que harías, de forma constante, se acumula con el tiempo."
+   }
+  ]
+ },
+ {
+  "id": "change-communication",
+  "area": "change",
+  "title": "Comunicar el cambio",
+  "subtitle": "Lo que la gente necesita escuchar cuando todo se mueve",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Vas a anunciar un nuevo proceso de evaluación del desempeño. ¿Qué debe ir primero?",
+    "options": [
+     "El nuevo calendario y los formularios",
+     "Por qué ocurre el cambio y qué problema resuelve",
+     "La seguridad de que en realidad nada cambiará",
+     "Quién tomó la decisión"
+    ],
+    "answer": 1,
+    "why": "La gente se resiste a lo que no entiende. Empezar por el porqué le da una razón para interesarse en el qué y el cómo."
+   },
+   {
+    "q": "Tu equipo pregunta algo sobre la reorganización que todavía no puedes responder. La mejor respuesta es:",
+    "options": [
+     "Dar tu mejor suposición para que se sientan informados",
+     "“No puedo hablar de eso.”",
+     "“Todavía no lo sé. El viernes les cuento lo que sepa, aunque sea que aún no hay respuesta.”",
+     "Cambiar de tema"
+    ],
+    "answer": 2,
+    "why": "Ser honesto sobre la incertidumbre, con una fecha concreta de seguimiento, genera más confianza que una suposición segura que luego resulta falsa."
+   },
+   {
+    "q": "En el modelo de cambio ADKAR, ¿qué viene justo después de la Conciencia de la necesidad de cambiar?",
+    "options": [
+     "Habilidad",
+     "Deseo de apoyarlo",
+     "Conocimiento de cómo hacerlo",
+     "Refuerzo"
+    ],
+    "answer": 1,
+    "why": "ADKAR sigue el orden Conciencia, Deseo, Conocimiento, Habilidad, Refuerzo. Capacitar a la gente (Conocimiento) antes de que quiera el cambio (Deseo) rara vez funciona."
+   },
+   {
+    "q": "Tres semanas después de un gran cambio, la gente está más callada y la productividad bajó. Lo más probable es que:",
+    "options": [
+     "El cambio fracasó",
+     "Las personas están en la caída normal de la transición y necesitan apoyo",
+     "Debas revertir la decisión",
+     "El equipo no está comprometido"
+    ],
+    "answer": 1,
+    "why": "Una caída temporal es parte normal de la transición. Es el momento de conversar, nombrar lo que la gente está dejando atrás y celebrar los primeros logros."
+   }
+  ]
+ },
+ {
+  "id": "positive-culture",
+  "area": "culture",
+  "title": "Construir una cultura positiva",
+  "subtitle": "La cultura es lo que los líderes toleran y repiten",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "¿Qué moldea más la cultura de un equipo?",
+    "options": [
+     "Los valores colgados en la pared",
+     "Lo que los líderes hacen, premian y toleran cada día",
+     "La encuesta anual de compromiso",
+     "Los retiros de equipo"
+    ],
+    "answer": 1,
+    "why": "La cultura se construye en los momentos diarios. La gente observa lo que haces, lo que elogias y lo que dejas pasar mucho más que lo que dices."
+   },
+   {
+    "q": "Un proyecto fracasó. ¿Qué primera pregunta construye una cultura de aprendizaje?",
+    "options": [
+     "“¿De quién fue la culpa?”",
+     "“¿Qué aprendimos y qué haremos diferente?”",
+     "“¿Por qué nadie lo advirtió?”",
+     "“¿Cómo se lo explicamos a la dirección?”"
+    ],
+    "answer": 1,
+    "why": "La culpa enseña a esconder los problemas. Las preguntas de aprendizaje enseñan a sacarlos a la luz pronto, que es de donde viene el verdadero desempeño."
+   },
+   {
+    "q": "Quieres más franqueza en tu equipo. ¿Cuál es el primer paso más poderoso?",
+    "options": [
+     "Anunciar que todos deben hablar",
+     "Pedir retroalimentación sobre ti y actuar visiblemente en consecuencia",
+     "Poner un buzón anónimo de sugerencias",
+     "Exigir que todos compartan una idea por reunión"
+    ],
+    "answer": 1,
+    "why": "Cuando un líder pide críticas y luego cambia algo gracias a ellas, el equipo aprende que la franqueza es segura y que importa."
+   },
+   {
+    "q": "Una persona de alto desempeño menosprecia constantemente a sus colegas. Dejarlo pasar transmite:",
+    "options": [
+     "Que los resultados importan más que cómo nos tratamos",
+     "Nada, mientras se cumplan las metas",
+     "Confianza en su criterio",
+     "Que eres un líder que no interviene"
+    ],
+    "answer": 0,
+    "why": "La conducta que un líder tolera se convierte en el estándar. Abordarla, en privado y con claridad, protege la cultura que todos los demás están construyendo."
+   }
+  ]
+ },
+ {
+  "id": "meeting-essentials",
+  "area": "meetings",
+  "title": "Lo esencial de las reuniones",
+  "subtitle": "¿Esta reunión vale el tiempo de todos?",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Antes de enviar una invitación a una reunión, la primera pregunta es:",
+    "options": [
+     "¿Quién debe asistir?",
+     "¿Se puede resolver sin una reunión?",
+     "¿Cuánto debe durar?",
+     "¿Qué sala está libre?"
+    ],
+    "answer": 1,
+    "why": "Muchas actualizaciones y anuncios funcionan mejor por escrito. Reserva el tiempo en vivo para decidir, resolver problemas y conectar."
+   },
+   {
+    "q": "¿Qué punto de agenda es el más sólido?",
+    "options": [
+     "“Presupuesto”",
+     "“Hablar del presupuesto del tercer trimestre”",
+     "“Decidir qué dos proyectos del tercer trimestre financiar (se necesita decisión)”",
+     "“Novedades del presupuesto y otros temas”"
+    ],
+    "answer": 2,
+    "why": "Plantear los puntos de agenda como preguntas o decisiones indica qué preparar y deja claro cuándo terminó la reunión."
+   },
+   {
+    "q": "Dos personas han hablado casi todo el tiempo. La mejor jugada como facilitador es:",
+    "options": [
+     "Dejarlo correr; claramente les importa",
+     "“Escuchemos a alguien que aún no ha hablado. Sam, ¿qué opinas?”",
+     "Terminar la reunión antes",
+     "Interrumpir a quien habla más fuerte"
+    ],
+    "answer": 1,
+    "why": "Invitar con calidez a una voz más callada equilibra la sala sin avergonzar a nadie. Las rondas y la escritura en silencio también funcionan."
+   },
+   {
+    "q": "¿Con qué debe terminar toda reunión?",
+    "options": [
+     "Un agradecimiento",
+     "Decisiones, responsables y plazos, confirmados en voz alta",
+     "La fecha de la próxima reunión",
+     "Un resumen de todo lo que se habló"
+    ],
+    "answer": 1,
+    "why": "La mayor parte del valor de una reunión se pierde después. Decir quién hace qué y para cuándo, y enviarlo por escrito, convierte la conversación en acción."
+   }
+  ]
+ },
+ {
+  "id": "one-on-one-basics",
+  "area": "oneonones",
+  "title": "Fundamentos de las 1:1",
+  "subtitle": "La reunión más importante de tu calendario",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "¿De quién es una reunión 1:1?",
+    "options": [
+     "Del líder, para recibir actualizaciones",
+     "De la persona del equipo, para hablar de lo que le importa",
+     "De Recursos Humanos, para documentar",
+     "Del equipo"
+    ],
+    "answer": 1,
+    "why": "Deja que la persona marque casi toda la agenda. El estado del trabajo puede ir en un documento compartido; la 1:1 es para sus prioridades, obstáculos y crecimiento."
+   },
+   {
+    "q": "Estás saturado esta semana. ¿Qué haces con tus 1:1?",
+    "options": [
+     "Cancelarlas; tu equipo lo entenderá",
+     "Mantenerlas, aunque sean más cortas",
+     "Moverlas todas al viernes por la tarde",
+     "Reemplazarlas con una reunión de equipo"
+    ],
+    "answer": 1,
+    "why": "Cancelar 1:1 una y otra vez le dice a la gente que no es prioridad. Una conversación corta de 15 minutos protege la relación."
+   },
+   {
+    "q": "¿Qué pregunta abre la conversación más útil?",
+    "options": [
+     "“¿Todo bien?”",
+     "“¿Alguna novedad?”",
+     "“¿Qué ha sido lo más difícil de tu semana?”",
+     "“¿Vas en tiempo?”"
+    ],
+    "answer": 2,
+    "why": "Las preguntas específicas y abiertas superan el “todo bien” automático y sacan a la luz con qué necesita ayuda la persona."
+   },
+   {
+    "q": "¿Con qué frecuencia debe hablarse del desarrollo profesional en las 1:1?",
+    "options": [
+     "Solo en las evaluaciones anuales",
+     "Con regularidad, por ejemplo una vez al mes o al trimestre",
+     "Solo cuando lo pidan",
+     "Nunca; eso es tarea de Recursos Humanos"
+    ],
+    "answer": 1,
+    "why": "Quienes sienten que su líder invierte en su crecimiento se quedan más tiempo y trabajan mejor. Hazlo un tema recurrente."
+   }
+  ]
+ },
+ {
+  "id": "digital-clarity",
+  "area": "digital",
+  "title": "Comunicación digital",
+  "subtitle": "Claro y amable cuando nadie ve tu cara",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Necesitas dar retroalimentación constructiva a alguien de tu equipo remoto. El mejor canal es:",
+    "options": [
+     "Un mensaje rápido por chat",
+     "Un correo con los detalles",
+     "Una videollamada, seguida de un breve resumen por escrito",
+     "Un comentario en el documento compartido"
+    ],
+    "answer": 2,
+    "why": "El texto elimina el tono, así que la retroalimentación suena más dura de lo que quieres. Habla en vivo y luego confirma por escrito los siguientes pasos acordados."
+   },
+   {
+    "q": "Un líder envía “¿Podemos hablar mañana?” tarde por la noche y sin contexto. El efecto probable:",
+    "options": [
+     "Ninguno, es eficiente",
+     "La persona se preocupa toda la noche",
+     "Muestra urgencia de forma útil",
+     "Ahorra tiempo"
+    ],
+    "answer": 1,
+    "why": "Los mensajes vagos de un líder generan ansiedad. Agrega contexto: “¿Podemos hablar mañana sobre el lanzamiento del cliente? Nada urgente.”"
+   },
+   {
+    "q": "¿Cuál es la mejor primera línea para un correo largo?",
+    "options": [
+     "“¡Espero que estés bien!”",
+     "“Como comentamos en la reunión de la semana pasada...”",
+     "“Necesito una decisión para el viernes: ¿qué proveedor elegimos?”",
+     "“Solo para dar seguimiento”"
+    ],
+    "answer": 2,
+    "why": "Pon primero la petición y el plazo. Los lectores ocupados deciden desde la primera línea si actúan ahora o después."
+   },
+   {
+    "q": "Tu equipo trabaja en distintas zonas horarias. ¿Qué hábito genera más confianza?",
+    "options": [
+     "Esperar respuesta en menos de una hora",
+     "Programar los mensajes para el horario laboral de quien los recibe",
+     "Hacer todas las reuniones en tu zona horaria",
+     "Usar solo el correo"
+    ],
+    "answer": 1,
+    "why": "Respetar el tiempo libre de las personas demuestra que valoras su bienestar y crea una norma que todo el equipo puede seguir."
+   }
+  ]
+ },
+ {
+  "id": "leader-presence",
+  "area": "presence",
+  "title": "Presencia y presentaciones",
+  "subtitle": "Cómo los líderes hacen que su mensaje llegue",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Tienes cinco minutos en una reunión general. ¿Cómo empiezas?",
+    "options": [
+     "Con tu agenda",
+     "Con el punto más importante",
+     "Con una historia larga",
+     "Disculpándote por tener poco tiempo"
+    ],
+    "answer": 1,
+    "why": "Empieza por el titular. Si la gente recuerda una sola cosa, asegúrate de que sea la que importa."
+   },
+   {
+    "q": "Alguien hace una pregunta difícil que no puedes responder del todo frente al grupo. La mejor respuesta:",
+    "options": [
+     "Responder con seguridad de todos modos",
+     "“Buena pregunta. Esto es lo que sé, esto es lo que no sé, y les respondo el jueves.”",
+     "“Lo vemos aparte” y seguir",
+     "Pedir a otra persona que responda"
+    ],
+    "answer": 1,
+    "why": "La honestidad más un seguimiento concreto genera credibilidad. “Lo vemos aparte” sin un compromiso suena a evasión."
+   },
+   {
+    "q": "¿Qué influye más en que la gente confíe en el mensaje de un líder?",
+    "options": [
+     "Diapositivas pulidas",
+     "La coherencia entre lo que dice y lo que hace",
+     "Un tono seguro",
+     "Usar datos"
+    ],
+    "answer": 1,
+    "why": "La gente observa las acciones más que las palabras. Un mensaje llega cuando coincide con lo que te han visto hacer."
+   }
+  ]
+ }
+]

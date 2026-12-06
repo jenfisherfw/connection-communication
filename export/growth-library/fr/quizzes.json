@@ -1,0 +1,465 @@
+[
+ {
+  "id": "feedback-basics",
+  "area": "feedback",
+  "title": "Les bases du feedback",
+  "subtitle": "Savez-vous ce qui rend un feedback efficace ?",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Un collaborateur a manqué une échéance pour la deuxième fois. Quelle est la meilleure phrase d’ouverture ?",
+    "options": [
+     "« Vous êtes toujours en retard sur vos livrables. »",
+     "« Le rapport était attendu mardi et il est arrivé jeudi. Pouvons-nous parler de ce qui vous a freiné ? »",
+     "« Je sais que vous êtes occupé, mais cela devient frustrant. »",
+     "« Faisons simplement en sorte que cela ne se reproduise pas. »"
+    ],
+    "answer": 1,
+    "why": "Elle nomme un fait précis et observable, évite les étiquettes comme « toujours » et invite l’autre à donner son point de vue avant de tirer des conclusions."
+   },
+   {
+    "q": "Le modèle SBI signifie :",
+    "options": [
+     "Situation, Comportement, Impact",
+     "Force, Obstacle, Amélioration",
+     "Synthèse, Contexte, Idée",
+     "Spécifique, Bref, Immédiat"
+    ],
+    "answer": 0,
+    "why": "Situation, Comportement, Impact ancre le feedback dans ce qui s’est passé et dans ses conséquences, et non dans des jugements sur la personne."
+   },
+   {
+    "q": "Quand le feedback est-il le plus efficace ?",
+    "options": [
+     "Lors de l’entretien annuel",
+     "Peu après les faits, en privé",
+     "En réunion d’équipe, pour que tout le monde apprenne",
+     "Seulement quand il est positif"
+    ],
+    "answer": 1,
+    "why": "Un feedback donné rapidement et en privé se relie plus facilement à l’événement et préserve la dignité. Les félicitations peuvent être publiques ; les corrections devraient rarement l’être."
+   }
+  ]
+ },
+ {
+  "id": "conflict-styles",
+  "area": "conflict",
+  "title": "Votre style face au conflit",
+  "subtitle": "Repérez la réaction qui fait baisser la tension",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Deux responsables d’équipe se disputent en réunion. La tension monte. Que faites-vous en premier ?",
+    "options": [
+     "Choisir l’argument le plus solide et trancher sur-le-champ",
+     "Suspendre la discussion et prévoir un échange ciblé avec les deux",
+     "Les laisser régler cela entre eux, ce sont des adultes",
+     "Passer au point suivant de l’ordre du jour"
+    ],
+    "answer": 1,
+    "why": "Faire une pause fait baisser la température et évite à chacun de perdre la face en public, tout en vous engageant à résoudre le problème."
+   },
+   {
+    "q": "Quelle question révèle le mieux l’intérêt qui se cache derrière une position ?",
+    "options": [
+     "« Pourquoi êtes-vous si difficile ? »",
+     "« Que faudrait-il pour que cela fonctionne pour vous ? »",
+     "« Pouvez-vous simplement faire un compromis ? »",
+     "« Qui d’autre est d’accord avec vous ? »"
+    ],
+    "answer": 1,
+    "why": "Les questions centrées sur les intérêts aident les gens à quitter leurs positions figées pour aller vers ce dont ils ont réellement besoin."
+   },
+   {
+    "q": "Après un échange tendu, une tentative de réparation ressemble à :",
+    "options": [
+     "« Bon, c’est vous qui avez commencé. »",
+     "« Oublions ce qui s’est passé. »",
+     "« J’ai réagi trop vivement tout à l’heure. Je veux mieux comprendre votre point de vue. »",
+     "« J’avais raison, mais je laisse tomber. »"
+    ],
+    "answer": 2,
+    "why": "Reconnaître votre part sans condition envoie un signal de sécurité et aide l’autre personne à renouer le dialogue."
+   }
+  ]
+ },
+ {
+  "id": "listening-levels",
+  "area": "listening",
+  "title": "Les niveaux d’écoute",
+  "subtitle": "Écoutez-vous pour répondre ou pour comprendre ?",
+  "minutes": 2,
+  "xp": 30,
+  "questions": [
+   {
+    "q": "Un collaborateur dit « Ça va, je suis juste fatigué. » Son ton est terne. La meilleure réponse est :",
+    "options": [
+     "« Parfait, commençons. »",
+     "« Dormez bien ce soir ! »",
+     "« Vous semblez un peu éteint aujourd’hui. Voulez-vous m’en parler ? »",
+     "« Tout le monde est fatigué. »"
+    ],
+    "answer": 2,
+    "why": "Refléter ce que vous remarquez, avec douceur et sans pression, montre que vous écoutez au-delà des mots."
+   },
+   {
+    "q": "Laquelle de ces phrases est une reformulation ?",
+    "options": [
+     "« Voilà ce que je ferais. »",
+     "« Si je comprends bien, les changements de priorités vous empêchent de planifier votre semaine. »",
+     "« Ça m’est arrivé aussi. »",
+     "« Avez-vous essayé une liste de tâches ? »"
+    ],
+    "answer": 1,
+    "why": "Reformuler l’essentiel de ce que vous avez entendu confirme votre compréhension avant de passer aux solutions."
+   }
+  ]
+ },
+ {
+  "id": "trust-builders",
+  "area": "trust",
+  "title": "Sécurité psychologique",
+  "subtitle": "Ce qui construit ou détruit la confiance dans une équipe",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Un membre de l’équipe reconnaît une erreur lors du point quotidien. Votre meilleure réponse :",
+    "options": [
+     "« Comment est-ce arrivé ? »",
+     "« Merci de l’avoir signalé tôt. De quoi avez-vous besoin pour corriger ? »",
+     "« On en parle après. »",
+     "Ne rien dire et passer à la suite"
+    ],
+    "answer": 1,
+    "why": "Remercier ceux qui font remonter les problèmes récompense la franchise, qui est le fondement de la sécurité psychologique."
+   },
+   {
+    "q": "Quel comportement d’un manager prédit le mieux la confiance de l’équipe ?",
+    "options": [
+     "Toujours avoir la réponse",
+     "Tenir ses petits engagements",
+     "Être celui qui travaille le plus",
+     "Garder les problèmes pour soi"
+    ],
+    "answer": 1,
+    "why": "La confiance se construit dans les petits moments. Faire ce que vous avez dit que vous feriez, de façon constante, produit des effets cumulés dans le temps."
+   }
+  ]
+ },
+ {
+  "id": "change-communication",
+  "area": "change",
+  "title": "Communiquer le changement",
+  "subtitle": "Ce que les gens ont besoin d’entendre quand tout bouge",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Vous annoncez un nouveau processus d’évaluation de la performance. Par quoi commencer ?",
+    "options": [
+     "Le nouveau calendrier et les formulaires",
+     "Pourquoi ce changement a lieu et quel problème il résout",
+     "L’assurance que rien ne changera vraiment",
+     "Qui a pris la décision"
+    ],
+    "answer": 1,
+    "why": "Les gens résistent à ce qu’ils ne comprennent pas. Commencer par le pourquoi leur donne une raison de s’intéresser au quoi et au comment."
+   },
+   {
+    "q": "Votre équipe pose une question sur la réorganisation à laquelle vous ne pouvez pas encore répondre. La meilleure réponse est :",
+    "options": [
+     "Donner votre meilleure estimation pour qu’ils se sentent informés",
+     "« Je ne peux pas en parler. »",
+     "« Je ne sais pas encore. Je vous dirai d’ici vendredi ce que j’aurai appris, même si c’est que nous ne savons toujours pas. »",
+     "Changer de sujet"
+    ],
+    "answer": 2,
+    "why": "Être honnête sur l’incertitude, avec une date de suivi précise, crée plus de confiance qu’une supposition assurée qui se révèle fausse ensuite."
+   },
+   {
+    "q": "Dans le modèle de changement ADKAR, qu’est-ce qui vient juste après la Conscience du besoin de changer ?",
+    "options": [
+     "Aptitude",
+     "Désir de le soutenir",
+     "Connaissance de la manière de faire",
+     "Renforcement"
+    ],
+    "answer": 1,
+    "why": "ADKAR suit l’ordre Conscience, Désir, Connaissance, Aptitude, Renforcement. Former les gens (Connaissance) avant qu’ils ne veuillent le changement (Désir) donne rarement des résultats durables."
+   },
+   {
+    "q": "Trois semaines après un changement important, les gens sont plus silencieux que d’habitude et la productivité a baissé. Cela signifie très probablement que :",
+    "options": [
+     "Le changement a échoué",
+     "Les gens traversent le creux normal de la transition et ont besoin de soutien",
+     "Vous devriez revenir sur la décision",
+     "L’équipe n’est pas engagée"
+    ],
+    "answer": 1,
+    "why": "Une baisse temporaire fait partie normale de toute transition. C’est le moment de prendre des nouvelles, de nommer ce que les gens laissent derrière eux et de célébrer les premières réussites."
+   }
+  ]
+ },
+ {
+  "id": "positive-culture",
+  "area": "culture",
+  "title": "Bâtir une culture positive",
+  "subtitle": "La culture, c’est ce que les managers tolèrent et répètent",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Qu’est-ce qui façonne le plus la culture d’une équipe ?",
+    "options": [
+     "Les valeurs affichées au mur",
+     "Ce que les managers font, récompensent et tolèrent chaque jour",
+     "L’enquête annuelle d’engagement",
+     "Les séminaires d’équipe"
+    ],
+    "answer": 1,
+    "why": "La culture se construit dans les moments du quotidien. Les gens observent ce que vous faites, ce que vous saluez et ce que vous laissez passer bien plus que ce que vous dites."
+   },
+   {
+    "q": "Un projet a échoué. Quelle première question construit une culture d’apprentissage ?",
+    "options": [
+     "« À qui la faute ? »",
+     "« Qu’avons-nous appris, et que ferons-nous différemment ? »",
+     "« Pourquoi personne ne l’a signalé ? »",
+     "« Comment l’expliquer à la direction ? »"
+    ],
+    "answer": 1,
+    "why": "La recherche de coupables apprend aux gens à cacher les problèmes. Les questions d’apprentissage leur apprennent à les faire remonter tôt, et c’est de là que vient la vraie performance."
+   },
+   {
+    "q": "Vous voulez plus de franchise dans votre équipe. Quelle est la première action la plus puissante ?",
+    "options": [
+     "Annoncer que chacun doit s’exprimer",
+     "Demander du feedback sur vous-même, puis agir visiblement en conséquence",
+     "Installer une boîte à idées anonyme",
+     "Exiger que chacun partage une idée par réunion"
+    ],
+    "answer": 1,
+    "why": "Quand un manager sollicite des critiques puis change quelque chose grâce à elles, l’équipe apprend que la franchise est sans risque et qu’elle compte."
+   },
+   {
+    "q": "Une personne très performante se montre régulièrement méprisante envers ses collègues. Ne rien faire envoie le message :",
+    "options": [
+     "Que les résultats comptent plus que la façon dont nous nous traitons",
+     "Rien du tout, tant que les objectifs sont atteints",
+     "Que vous faites confiance à son jugement",
+     "Que vous êtes un manager qui n’intervient pas"
+    ],
+    "answer": 0,
+    "why": "Le comportement qu’un manager tolère devient la norme. Le traiter, en privé et clairement, protège la culture que tous les autres construisent."
+   }
+  ]
+ },
+ {
+  "id": "meeting-essentials",
+  "area": "meetings",
+  "title": "L’essentiel des réunions",
+  "subtitle": "Cette réunion vaut-elle le temps de chacun ?",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Avant d’envoyer une invitation à une réunion, la première question à se poser est :",
+    "options": [
+     "Qui doit y assister ?",
+     "Peut-on régler cela sans réunion ?",
+     "Combien de temps doit-elle durer ?",
+     "Quelle salle est libre ?"
+    ],
+    "answer": 1,
+    "why": "Beaucoup de points d’avancement et d’annonces fonctionnent mieux par écrit. Réservez le temps en direct aux décisions, à la résolution de problèmes et au lien."
+   },
+   {
+    "q": "Quel point de l’ordre du jour est le plus solide ?",
+    "options": [
+     "« Budget »",
+     "« Discuter du budget du T3 »",
+     "« Décider quels deux projets du T3 financer (décision attendue) »",
+     "« Point budget et divers »"
+    ],
+    "answer": 2,
+    "why": "Formuler les points de l’ordre du jour sous forme de questions ou de décisions indique aux participants quoi préparer et montre clairement quand la réunion est terminée."
+   },
+   {
+    "q": "Deux personnes ont monopolisé la parole. La meilleure intervention d’animation est :",
+    "options": [
+     "Laisser faire, ils se sentent manifestement concernés",
+     "« Écoutons quelqu’un qui ne s’est pas encore exprimé. Sam, qu’en pensez-vous ? »",
+     "Écourter la réunion",
+     "Couper la parole à la personne la plus bruyante"
+    ],
+    "answer": 1,
+    "why": "Inviter chaleureusement une voix plus discrète, nommément, rééquilibre la salle sans mettre personne mal à l’aise. Les tours de table et l’écriture silencieuse fonctionnent bien aussi."
+   },
+   {
+    "q": "Comment chaque réunion devrait-elle se terminer ?",
+    "options": [
+     "Par un remerciement",
+     "Par les décisions prises, les responsables et les échéances, confirmés à voix haute",
+     "Par la date de la prochaine réunion",
+     "Par un résumé de tout ce qui a été dit"
+    ],
+    "answer": 1,
+    "why": "L’essentiel de la valeur d’une réunion se perd après coup. Dire qui fait quoi et pour quand, puis l’envoyer par écrit, transforme la discussion en action."
+   }
+  ]
+ },
+ {
+  "id": "one-on-one-basics",
+  "area": "oneonones",
+  "title": "Les bases du 1:1",
+  "subtitle": "La réunion la plus importante de votre agenda",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "À qui appartient un 1:1 ?",
+    "options": [
+     "Au manager, pour obtenir des points d’avancement",
+     "Au collaborateur, pour aborder ce qui compte pour lui",
+     "Aux RH, pour la documentation",
+     "À l’équipe"
+    ],
+    "answer": 1,
+    "why": "Laissez votre collaborateur fixer l’essentiel de l’ordre du jour. L’avancement peut figurer dans un document partagé ; le 1:1 sert à ses priorités, ses blocages et son développement."
+   },
+   {
+    "q": "Vous êtes débordé cette semaine. Que faire de vos 1:1 ?",
+    "options": [
+     "Les annuler, votre équipe comprendra",
+     "Les maintenir, même en plus court",
+     "Les déplacer tous au vendredi soir",
+     "Les remplacer par une réunion d’équipe"
+    ],
+    "answer": 1,
+    "why": "Des 1:1 annulés à répétition disent aux gens qu’ils ne sont pas une priorité. Un court point de 15 minutes préserve la relation."
+   },
+   {
+    "q": "Quelle question ouvre la conversation la plus utile ?",
+    "options": [
+     "« Tout va bien ? »",
+     "« Des nouvelles ? »",
+     "« Qu’est-ce qui a été le plus difficile dans votre semaine ? »",
+     "« Vous êtes dans les temps ? »"
+    ],
+    "answer": 2,
+    "why": "Les questions précises et ouvertes dépassent le « tout va bien » réflexe et font émerger ce pour quoi les gens ont réellement besoin d’aide."
+   },
+   {
+    "q": "À quelle fréquence le développement de carrière devrait-il être abordé en 1:1 ?",
+    "options": [
+     "Seulement lors des entretiens annuels",
+     "Régulièrement, par exemple une fois par mois ou par trimestre",
+     "Seulement quand le collaborateur le demande",
+     "Jamais, c’est le rôle des RH"
+    ],
+    "answer": 1,
+    "why": "Les personnes qui sentent que leur manager investit dans leur développement restent plus longtemps et travaillent mieux. Faites-en un sujet récurrent."
+   }
+  ]
+ },
+ {
+  "id": "digital-clarity",
+  "area": "digital",
+  "title": "Communication numérique",
+  "subtitle": "Clair et bienveillant quand personne ne voit votre visage",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Vous devez donner un feedback constructif à un membre de votre équipe à distance. Le meilleur canal est :",
+    "options": [
+     "Un message rapide sur la messagerie",
+     "Un e-mail détaillé",
+     "Un appel vidéo, suivi d’un bref récapitulatif écrit",
+     "Un commentaire dans le document partagé"
+    ],
+    "answer": 2,
+    "why": "L’écrit efface le ton, si bien que le feedback paraît plus dur que prévu. Parlez de vive voix, puis confirmez par écrit les prochaines étapes convenues."
+   },
+   {
+    "q": "Un manager envoie « On peut se parler demain ? » tard le soir, sans contexte. L’effet probable :",
+    "options": [
+     "Aucun, c’est efficace",
+     "La personne s’inquiète toute la nuit",
+     "Cela montre l’urgence de manière utile",
+     "Cela fait gagner du temps"
+    ],
+    "answer": 1,
+    "why": "Les messages vagues d’un manager génèrent de l’anxiété. Ajoutez du contexte : « On peut se parler demain du lancement client ? Rien d’urgent. »"
+   },
+   {
+    "q": "Quelle est la meilleure première ligne pour un long e-mail ?",
+    "options": [
+     "« J’espère que vous allez bien ! »",
+     "« Comme évoqué lors de la réunion de la semaine dernière... »",
+     "« Décision attendue d’ici vendredi : quel fournisseur choisir ? »",
+     "« Je me permets de revenir vers vous »"
+    ],
+    "answer": 2,
+    "why": "Mettez la demande et l’échéance en premier. Les lecteurs occupés décident dès la première ligne s’ils agissent maintenant ou plus tard."
+   },
+   {
+    "q": "Votre équipe est répartie sur plusieurs fuseaux horaires. Quelle habitude crée le plus de confiance ?",
+    "options": [
+     "Attendre une réponse dans l’heure",
+     "Programmer les messages pendant les heures de travail du destinataire",
+     "Organiser toutes les réunions dans votre fuseau horaire",
+     "N’utiliser que l’e-mail"
+    ],
+    "answer": 1,
+    "why": "Respecter le temps de repos des gens montre que vous tenez à leur bien-être, et cela établit une norme que toute l’équipe peut suivre."
+   }
+  ]
+ },
+ {
+  "id": "leader-presence",
+  "area": "presence",
+  "title": "Présence et prise de parole",
+  "subtitle": "Comment les managers font passer un message",
+  "minutes": 3,
+  "xp": 40,
+  "questions": [
+   {
+    "q": "Vous avez cinq minutes lors d’une réunion plénière. Par quoi commencer ?",
+    "options": [
+     "Par votre ordre du jour",
+     "Par le point le plus important",
+     "Par une longue histoire",
+     "Par des excuses pour le peu de temps"
+    ],
+    "answer": 1,
+    "why": "Commencez par le titre. Si les gens ne retiennent qu’une seule chose, assurez-vous que ce soit celle qui compte."
+   },
+   {
+    "q": "Quelqu’un pose une question difficile à laquelle vous ne pouvez pas entièrement répondre devant le groupe. La meilleure réponse :",
+    "options": [
+     "Répondre avec assurance quand même",
+     "« Excellente question. Voici ce que je sais, voici ce que je ne sais pas, et je reviens vers vous d’ici jeudi. »",
+     "« Voyons cela en aparté » et passer à la suite",
+     "Demander à quelqu’un d’autre de répondre"
+    ],
+    "answer": 1,
+    "why": "L’honnêteté associée à un suivi précis renforce la crédibilité. « Voyons cela en aparté » sans engagement ressemble à une esquive."
+   },
+   {
+    "q": "Qu’est-ce qui influence le plus la confiance des gens dans le message d’un manager ?",
+    "options": [
+     "Des diapositives soignées",
+     "La cohérence entre ce qu’il dit et ce qu’il fait",
+     "Un ton assuré",
+     "L’utilisation de données"
+    ],
+    "answer": 1,
+    "why": "Les gens observent les actes plus que les paroles. Un message porte quand il correspond à ce qu’ils vous ont vu faire."
+   }
+  ]
+ }
+]

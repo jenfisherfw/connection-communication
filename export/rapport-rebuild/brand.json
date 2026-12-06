@@ -1,0 +1,89 @@
+{
+ "name": "Rapport",
+ "tagline": "Lead with connection.",
+ "made_by": "Evolution to Revolution Consulting",
+ "fonts": {
+  "display": "Fraunces (600 semibold, 700 bold) for big titles, quotes, and headings",
+  "body": "Inter (400, 500, 600, 700) for everything else",
+  "source": "Google Fonts"
+ },
+ "colors": {
+  "bg": "#F3F5F8",
+  "card": "#FFFFFF",
+  "ink": "#0B1B36",
+  "body": "#3A4252",
+  "muted": "#5D5D5D",
+  "faint": "#9AA1AD",
+  "line": "#E6E9EF",
+  "primary": "#052864",
+  "primarySoft": "#E6EDF6",
+  "primaryDeep": "#031B45",
+  "coral": "#F2685A",
+  "coralSoft": "#FDEDEB",
+  "amber": "#F5A524",
+  "amberSoft": "#FEF5E3",
+  "teal": "#058F9D",
+  "tealSoft": "#E0F3F4",
+  "green": "#2E9E5B",
+  "greenSoft": "#E4F5EA",
+  "plum": "#9C3F96",
+  "plumSoft": "#F6E8F5",
+  "sky": "#0B8FB3",
+  "skySoft": "#E1F4F9",
+  "orange": "#D9731A",
+  "orangeSoft": "#FCEEDF",
+  "cyan": "#00C2CB",
+  "cyanSoft": "#E0F8F9",
+  "violet": "#8B5CF6",
+  "violetSoft": "#F1ECFE",
+  "blue": "#2F7DEB",
+  "blueSoft": "#E6F0FD",
+  "rose": "#E2487D",
+  "roseSoft": "#FCE9F0",
+  "success": "#16A34A",
+  "successSoft": "#E5F6EB"
+ },
+ "color_roles": {
+  "primary": "brand navy: buttons, active tab, links",
+  "teal": "secondary brand: progress, lessons",
+  "coral": "warnings, tips, wrong answers",
+  "amber": "streaks, XP highlights",
+  "success": "correct answers, completed",
+  "bg": "app background",
+  "card": "cards",
+  "ink": "headings",
+  "body": "body text",
+  "muted": "secondary text",
+  "line": "borders and dividers"
+ },
+ "gradients": {
+  "hero": [
+   "#052864",
+   "#064A7A",
+   "#058F9D"
+  ],
+  "brand": [
+   "#052864",
+   "#058F9D"
+  ],
+  "deep": [
+   "#031B45",
+   "#052864"
+  ],
+  "welcome": [
+   "#031B45",
+   "#052864",
+   "#058F9D"
+  ]
+ },
+ "gradient_use": "hero: Scenario of the Day card and lesson covers (diagonal top left to bottom right); brand: reward and level cards; welcome: welcome screen background",
+ "radius_px": {
+  "sm": 10,
+  "md": 16,
+  "lg": 22,
+  "xl": 28,
+  "pill": 999
+ },
+ "icons": "Feather icon set (lucide-react has the same names and look)",
+ "style": "Clean, warm, calm. White cards on a light gray background, rounded corners, generous spacing, one clear action per card. Mobile first."
+}

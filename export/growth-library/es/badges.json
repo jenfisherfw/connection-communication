@@ -1,0 +1,128 @@
+[
+ {
+  "id": "first-step",
+  "title": "Primer paso",
+  "description": "Completa tu primera actividad",
+  "icon": "flag",
+  "color": "#052864"
+ },
+ {
+  "id": "streak-3",
+  "title": "En racha",
+  "description": "Alcanza una racha de 3 días",
+  "icon": "zap",
+  "color": "#F5A524"
+ },
+ {
+  "id": "streak-7",
+  "title": "Semana firme",
+  "description": "Alcanza una racha de 7 días",
+  "icon": "sun",
+  "color": "#F2685A"
+ },
+ {
+  "id": "quiz-ace",
+  "title": "As de los cuestionarios",
+  "description": "Obtén puntuación perfecta en un cuestionario",
+  "icon": "check-circle",
+  "color": "#058F9D"
+ },
+ {
+  "id": "roleplay-1",
+  "title": "En la arena",
+  "description": "Termina un juego de roles con IA",
+  "icon": "mic",
+  "color": "#8B5CF6"
+ },
+ {
+  "id": "reflector",
+  "title": "Mente profunda",
+  "description": "Escribe 3 reflexiones",
+  "icon": "feather",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "change-champion",
+  "title": "Impulsor del cambio",
+  "description": "Gana 100 XP en Liderar el cambio",
+  "icon": "trending-up",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "culture-builder",
+  "title": "Constructor de cultura",
+  "description": "Gana 100 XP en Cambios de cultura",
+  "icon": "sun",
+  "color": "#E2487D"
+ },
+ {
+  "id": "meeting-master",
+  "title": "Maestro de reuniones",
+  "description": "Gana 100 XP en Reuniones eficaces",
+  "icon": "calendar",
+  "color": "#2E9E5B"
+ },
+ {
+  "id": "connector",
+  "title": "Conector",
+  "description": "Gana 100 XP en Reuniones 1:1 que importan",
+  "icon": "users",
+  "color": "#9C3F96"
+ },
+ {
+  "id": "well-rounded",
+  "title": "Completo",
+  "description": "Gana XP en todas las áreas",
+  "icon": "compass",
+  "color": "#052864"
+ },
+ {
+  "id": "level-5",
+  "title": "Líder de confianza",
+  "description": "Alcanza el nivel 5",
+  "icon": "star",
+  "color": "#F5A524"
+ },
+ {
+  "id": "lesson-1",
+  "title": "Mente curiosa",
+  "description": "Termina tu primera microlección",
+  "icon": "book-open",
+  "color": "#058F9D"
+ },
+ {
+  "id": "lessons-4",
+  "title": "Aprendizaje constante",
+  "description": "Termina 4 microlecciones",
+  "icon": "layers",
+  "color": "#2F7DEB"
+ },
+ {
+  "id": "lessons-13",
+  "title": "Un trimestre firme",
+  "description": "Termina 13 microlecciones",
+  "icon": "bookmark",
+  "color": "#8B5CF6"
+ },
+ {
+  "id": "lessons-26",
+  "title": "A mitad del camino",
+  "description": "Termina 26 microlecciones",
+  "icon": "trending-up",
+  "color": "#F2685A"
+ },
+ {
+  "id": "change-ready",
+  "title": "Listo para el cambio",
+  "description": "Termina todas las microlecciones de Liderar el cambio",
+  "icon": "refresh-cw",
+  "color": "#F5A524"
+ },
+ {
+  "id": "lessons-52",
+  "title": "Maestría en comunicación",
+  "description": "Termina las 52 microlecciones",
+  "icon": "award",
+  "color": "#052864"
+ }
+]

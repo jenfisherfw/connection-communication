@@ -1,0 +1,637 @@
+[
+ {
+  "id": "weekly-priorities",
+  "category": "time",
+  "icon": "target",
+  "minutes": 15,
+  "title": "Weekly Priorities Planner",
+  "summary": "Pick the few outcomes that matter most this week, decide what you will say no to, and block the time to get them done.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use it at the start of each week, ideally Friday afternoon or Monday morning before you open your inbox. It takes about 15 minutes and turns a long to do list into three clear outcomes, a short “not this week” list, and protected time on your calendar."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Write outcomes, not tasks: “Budget proposal sent to finance,” not “Work on budget.”",
+     "Stop at three. If everything is a priority, nothing is.",
+     "For each outcome, ask: what happens if this slips a week? Keep the ones with real consequences.",
+     "Name at least two things you will decline, delay, or hand off to make room.",
+     "Book time blocks now, while your calendar still has space, and treat them like meetings.",
+     "Share your top three with your manager or team so they know where your focus is."
+    ]
+   },
+   {
+    "heading": "Weekly planner",
+    "template": "WEEKLY PRIORITIES\nWeek of: [date]\n\nMY TOP 3 OUTCOMES\n1. [Outcome]\n   Done looks like: [specific result]\n   Why it matters: [impact]\n2. [Outcome]\n   Done looks like: [specific result]\n   Why it matters: [impact]\n3. [Outcome]\n   Done looks like: [specific result]\n   Why it matters: [impact]\n\nTIME FOR MY PEOPLE\n• 1:1s this week: [names]\n• Someone to recognize: [name, what they did]\n\nNOT THIS WEEK (say no, delay, or hand off)\n• [Item] → [decline / move to (date) / give to (name)]\n• [Item] → [decline / move to (date) / give to (name)]\n\nPROTECTED TIME BLOCKS\n• [Day, time]: [Outcome 1]\n• [Day, time]: [Outcome 2]\n• [Day, time]: [Outcome 3]\n\nFRIDAY CHECK\n☐ Outcome 1 done\n☐ Outcome 2 done\n☐ Outcome 3 done\nWhat got in the way: [notes]\nWhat I’ll change next week: [notes]"
+   },
+   {
+    "heading": "Saying no with care",
+    "template": "“Thanks for thinking of me. This week I’m focused on [priority], so I can’t take this on well right now. I could [help on (date) / suggest (name) / give you 15 minutes of input]. Would that work?”"
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Listing ten priorities and calling them three.",
+     "Blocking time but giving it away to the first request that arrives.",
+     "Leaving out time for your people, like 1:1s and coaching.",
+     "Skipping the Friday check, so you never learn what keeps pulling you off track."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "time-audit",
+  "category": "time",
+  "icon": "calendar",
+  "minutes": 30,
+  "title": "Calendar and Time Audit",
+  "summary": "Review a week of your calendar to decide what to keep, shorten, delegate, or drop, and protect time for focus and for your people.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use it when your days feel full but your important work is not moving, when you are doing most of your real work after hours, or once a quarter as a reset. Pull up last week’s calendar, or the coming week’s, and give yourself 30 uninterrupted minutes."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "List every recurring meeting and any block over 30 minutes.",
+     "For each, ask: does this need me, does it need this long, and does it need to happen this often?",
+     "Mark each one Keep, Shorten, Delegate, or Drop. Be honest; most calendars have at least three to change.",
+     "Count your hours in meetings, in focus work, and with your people. Compare that to what your role needs.",
+     "Change one or two things this week, tell the people affected, and recheck in a month."
+    ]
+   },
+   {
+    "heading": "Audit worksheet",
+    "template": "CALENDAR AUDIT\nWeek reviewed: [dates]\n\nHOW MY HOURS WENT\n• Meetings: [hours]\n• Focus work: [hours]\n• 1:1s and coaching: [hours]\n• Email and chat: [hours]\n• What I wish it looked like: [notes]\n\nMEETING REVIEW\n1. [Meeting name], [length], [how often]\n   Needs me? [yes / no]\n   Decision: [Keep / Shorten / Delegate / Drop]\n   Next step: [what I’ll do, by when]\n2. [Meeting name], [length], [how often]\n   Needs me? [yes / no]\n   Decision: [Keep / Shorten / Delegate / Drop]\n   Next step: [what I’ll do, by when]\n3. [Meeting name], [length], [how often]\n   Needs me? [yes / no]\n   Decision: [Keep / Shorten / Delegate / Drop]\n   Next step: [what I’ll do, by when]\n\nPROTECT GOING FORWARD\n☐ Focus block: [days, times]\n☐ Regular 1:1s with each direct report\n☐ Open time for my team: [day, time]\n☐ A buffer between back to back meetings\n☐ No meeting window: [day or time]\n\nCHECK AGAIN ON: [date]"
+   },
+   {
+    "heading": "Message to step back from a meeting",
+    "template": "“Hi [name], I’m reviewing my calendar so I can focus on [priority]. For [meeting], I think [name] could represent our team, or I could catch up from the notes. Would that work for you? Happy to rejoin when [topic] is on the agenda.”"
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Auditing only other people’s meetings and not the ones you run.",
+     "Dropping 1:1s first. Time with your people is usually the best use of a leader’s hour.",
+     "Leaving meetings without telling anyone, which can read as disengagement.",
+     "Freeing up time and letting it fill again without a plan for it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "delegation-planner",
+  "category": "time",
+  "icon": "share-2",
+  "minutes": 20,
+  "title": "Delegation Planner",
+  "summary": "Plan what to hand off, to whom, with how much authority, and how you will check in, so the work gets done and your people grow.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use it when you notice you are the bottleneck, when someone on your team is ready to stretch, or before time off. Good delegation hands over a result and the authority to reach it, not just a list of steps."
+   },
+   {
+    "heading": "Choose the level of authority",
+    "bullets": [
+     "Level 1, Look into it: gather facts and bring them to me. I decide.",
+     "Level 2, Recommend: bring options and your recommendation. I decide.",
+     "Level 3, Decide after a check: tell me what you plan to do, then go ahead unless I object.",
+     "Level 4, Do it and tell me after: act, then keep me informed.",
+     "Level 5, Fully yours: no need to report back unless something changes."
+    ]
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Pick work someone else can do at 80 percent of your quality, or work that would help them grow.",
+     "Match the person to the task based on skill, interest, and current workload. Ask before assigning.",
+     "Say the authority level out loud so nobody guesses.",
+     "Agree on what success looks like and when you will check in, then step back between check ins.",
+     "Start lower on authority with new tasks, and raise it as trust builds."
+    ]
+   },
+   {
+    "heading": "Delegation plan",
+    "template": "DELEGATION PLAN\n\nTASK OR OUTCOME: [what needs to happen]\nHANDED TO: [name]\nWHY THEM: [growth goal, strength, interest]\n\nAUTHORITY LEVEL (pick one)\n☐ 1. Look into it, I decide\n☐ 2. Recommend, I decide\n☐ 3. Tell me your plan, then go ahead\n☐ 4. Do it and tell me after\n☐ 5. Fully yours\n\nSUCCESS LOOKS LIKE\n• [result]\n• [quality bar or standard]\n• Due: [date]\n\nWHAT THEY NEED\n• Resources and access: [list]\n• People to involve: [names]\n• Limits: [budget, scope, what not to change]\n\nCHECK IN POINTS\n• [date]: [what we’ll review]\n• [date]: [what we’ll review]\n\nHOW I’LL SUPPORT\n• Available for questions: [how and when]\n• I’ll share credit by: [how]"
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Handing off only the boring work and keeping every interesting decision.",
+     "Not naming the authority level, then overriding choices later.",
+     "Checking in so often that it feels like watching over their shoulder.",
+     "Taking the work back the first time it is done differently than you would."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "meeting-agenda",
+  "category": "meetings",
+  "icon": "clipboard",
+  "minutes": 10,
+  "title": "Meeting Agenda Template",
+  "summary": "Build an agenda that states the purpose, frames each item as an outcome with an owner and a time box, and ends with clear next steps.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use it for any meeting you call, from a weekly team meeting to a one time working session. Send it at least a day ahead so people can prepare, or decide they are not needed. If you cannot write the purpose in one sentence, the meeting may not be ready to happen."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Write the purpose as the result you want: “Agree on the Q3 hiring plan,” not “Discuss hiring.”",
+     "Frame each item as a decision, an input you need, or an update, and name who leads it.",
+     "Put the items that need decisions first, while energy is high.",
+     "Give each item a time box and keep to it. Park anything that runs over.",
+     "Attach any pre read and ask people to read it before, not during, the meeting.",
+     "Always save the last 5 minutes to confirm who does what by when."
+    ]
+   },
+   {
+    "heading": "Agenda",
+    "template": "[MEETING NAME]\n[Date], [start and end time], [place or link]\nAttendees: [names]\n\nPURPOSE\nBy the end of this meeting we will [result].\n\nPRE READ (please review before)\n• [document or link]\n\nAGENDA\n1. [Item] ([minutes] min)\n   Lead: [name]\n   Goal: ☐ Decide ☐ Get input ☐ Share update\n   Outcome we want: [what done looks like]\n2. [Item] ([minutes] min)\n   Lead: [name]\n   Goal: ☐ Decide ☐ Get input ☐ Share update\n   Outcome we want: [what done looks like]\n3. [Item] ([minutes] min)\n   Lead: [name]\n   Goal: ☐ Decide ☐ Get input ☐ Share update\n   Outcome we want: [what done looks like]\n\nPARKING LOT\n• [topics to handle later]\n\nLAST 5 MINUTES: WHO DOES WHAT BY WHEN\n• [Action], [owner], [date]\n• [Action], [owner], [date]\n• Decisions made: [list]\n• Who will send the recap: [name]"
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Agenda items that are just topics, like “Budget,” so nobody knows what is expected.",
+     "Inviting people “just in case” instead of sharing the notes with them.",
+     "Running out of time before the action items, so nothing moves.",
+     "Letting the loudest voice set the pace. Invite quieter people in by name."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "decision-meeting",
+  "category": "meetings",
+  "icon": "git-branch",
+  "minutes": 20,
+  "title": "Decision Meeting Template",
+  "summary": "Run a meeting that ends in a clear decision, with options weighed, roles agreed, dissent heard, and a plan to share the outcome.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use it when a choice affects several people or teams, when a decision has stalled across many meetings, or when people disagree. Fill in the top half before the meeting and share it with attendees, so the time together goes to weighing options, not explaining them."
+   },
+   {
+    "heading": "Agree on how the decision gets made",
+    "bullets": [
+     "Decide: one person makes the call after hearing input. Fast and clear.",
+     "Consult: the decider asks specific people for their view first, then decides.",
+     "Agree: the group must reach a choice everyone can support. Slower, but builds buy in.",
+     "Say which approach you are using at the start, and who the decider is."
+    ]
+   },
+   {
+    "heading": "How to run it",
+    "bullets": [
+     "Start by reading the decision question aloud and checking everyone understands it the same way.",
+     "Agree on the criteria before discussing options, so the debate stays focused.",
+     "Ask for concerns directly: “What would make this fail?” Invite quieter voices first.",
+     "Write down dissent in the notes. Disagreeing and then committing is healthy.",
+     "If the decision touches performance, conduct, pay, or legal matters, involve HR before the meeting."
+    ]
+   },
+   {
+    "heading": "Decision template",
+    "template": "DECISION MEETING\n[Date], [time], [place or link]\n\nTHE DECISION\nWe need to decide: [one clear question]\nDecide by: [date]\nWhy now: [context, cost of waiting]\n\nWHO DECIDES AND HOW\nDecider: [name]\nApproach: ☐ Decide ☐ Consult ☐ Agree\nInput from: [names]\nKept informed: [names or groups]\n\nCRITERIA (what a good choice must do)\n1. [criterion]\n2. [criterion]\n3. [criterion]\n\nOPTIONS\nA. [option]\n   Pros: [list]\n   Cons and risks: [list]\nB. [option]\n   Pros: [list]\n   Cons and risks: [list]\nC. [option]\n   Pros: [list]\n   Cons and risks: [list]\n\nDECISION\nWe chose: [option]\nBecause: [reason, tied to criteria]\n\nDISSENT AND CONCERNS\n• [name or role]: [concern], how we’ll address it: [step]\n\nCOMMUNICATING IT\n• Who needs to hear: [people or teams]\n• Who tells them: [name]\n• How and when: [channel, date]\n• Key message: [one or two sentences]\n\nNEXT STEPS\n☐ [Action], [owner], [date]\n☐ [Action], [owner], [date]\nRevisit on: [date, if needed]"
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Leaving without saying the decision out loud, so people walk away with different versions.",
+     "Asking for input on a decision that is already made. Be honest about what is open.",
+     "Treating silence as agreement.",
+     "Forgetting to tell the people affected, who then hear about it secondhand."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "meeting-recap",
+  "category": "meetings",
+  "icon": "send",
+  "minutes": 10,
+  "title": "Meeting Recap Email Template",
+  "summary": "Send a short recap within the hour so everyone leaves with the same decisions, owners, and dates.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use it after any meeting where something was decided, assigned, or left open. A recap turns a good conversation into shared commitments, gives people who missed the meeting a clear picture, and saves you from the “I thought we agreed…” conversation two weeks later."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Send it within the hour, while memories are fresh and people can still correct you.",
+     "Lead with decisions. Most readers only need to know what changed.",
+     "Give every action item one owner and a real date, not “ASAP” or “next week.”",
+     "List open questions with the person who will find the answer.",
+     "Keep it short enough to read on a phone in under a minute.",
+     "Ask people to reply by a set time if anything is wrong or missing."
+    ]
+   },
+   {
+    "heading": "Recap email template",
+    "template": "Subject: Recap: [meeting name], [date]\n\nHi all,\n\nThanks for your time today. Here is what we agreed.\n\nDecisions\n• [Decision 1]\n• [Decision 2]\n\nAction items\n1. [Task]: [owner], by [date]\n2. [Task]: [owner], by [date]\n3. [Task]: [owner], by [date]\n\nOpen questions\n• [Question]: [who will find out], by [date]\n\nNext meeting\n[Date and time], [location or link]\nFocus: [main topic]\n\nIf I missed or misstated anything, please reply by [time] so we can fix it.\n\nThanks,\n[Your name]"
+   },
+   {
+    "heading": "Example",
+    "body": "Decisions: we will launch the new onboarding checklist on March 3. Action items: 1. Update the checklist with IT steps: Priya, by Feb 21. 2. Brief team leads: Marcus, by Feb 26. Open questions: does payroll need a new form? Dana will confirm by Feb 20. Next meeting: Feb 27, 10:00, Room B."
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Writing minutes of who said what instead of what was decided.",
+     "Assigning tasks to “the team,” which means no one owns them.",
+     "Waiting until the next day, when details have already faded.",
+     "Burying the decisions under a long summary paragraph."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "one-on-one-template",
+  "category": "conversations",
+  "icon": "users",
+  "minutes": 15,
+  "title": "1:1 Meeting Template",
+  "summary": "Run regular one on ones that put their agenda first and end with clear commitments on both sides.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use it for your regular one on ones with each direct report, weekly or every other week. This time belongs to them: it is where you hear what is really going on, remove blockers, and support their growth. Status updates can live somewhere else."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Share the template ahead of time and invite them to add their topics first.",
+     "Start with their agenda, even if yours feels urgent. Your items go last.",
+     "Ask “How can I help?” and then wait. Silence gives them room to think.",
+     "Ask for feedback on yourself, not only give it. Thank them when they do.",
+     "Write down commitments from both of you and review them next time.",
+     "Protect the time. If you must move it, reschedule rather than cancel."
+    ]
+   },
+   {
+    "heading": "1:1 agenda template",
+    "template": "1:1: [their name] and [your name]\nDate: [date]\n\n1. Their topics (first)\n• [Topic]\n• [Topic]\n\n2. Wins since last time\n• [What went well]\n\n3. Challenges\n• [What is hard or stuck]\n\n4. How can I help?\n• [Support, decision, or blocker to remove]\n\n5. Growth\n• [Skill, goal, or opportunity they are working on]\n\n6. Feedback both ways\n• For them: [one specific observation]\n• For me: “What could I do differently?”\n\n7. Commitments\n☐ They will: [action], by [date]\n☐ I will: [action], by [date]"
+   },
+   {
+    "heading": "Running notes format",
+    "body": "Keep one shared document per person with the newest meeting at the top. Over time it becomes a record of their wins and growth, which makes reviews easier and fairer.",
+    "template": "[Date]\nTheir topics: [notes]\nWins: [notes]\nChallenges: [notes]\nHelp needed: [notes]\nGrowth: [notes]\nFeedback: [notes]\nCommitments:\n☐ [Owner]: [action], by [date]\nCarry over: [open items for next time]\n\n[Previous date]\n..."
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Turning the 1:1 into a status meeting about projects.",
+     "Doing most of the talking.",
+     "Canceling whenever things get busy, which signals they are not a priority.",
+     "Saving feedback for annual reviews instead of sharing it in the moment."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "feedback-planner",
+  "category": "conversations",
+  "icon": "message-square",
+  "minutes": 10,
+  "title": "Feedback Conversation Planner",
+  "summary": "Plan specific, fair feedback in ten minutes so the conversation stays on what happened and what comes next.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use it before giving feedback that matters, whether it is praise you want to land well or a change you need to ask for. Planning helps you stay specific, calm, and curious instead of vague or rushed. If the issue is ongoing performance or conduct, talk with HR before the conversation and follow your company’s process."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Pick one moment. One clear example beats a list of complaints.",
+     "Describe what you saw or heard, not your guess about their motives.",
+     "Explain the impact on the work, the team, or customers.",
+     "Open with a question and listen before you suggest a fix.",
+     "Agree on what good looks like from here, and set a date to check in.",
+     "Give it soon, in private, when you both have time to talk."
+    ]
+   },
+   {
+    "heading": "Feedback planner",
+    "template": "Feedback for: [name]\nDate to talk: [date]\n\n1. The moment\nWhen: [date, meeting, or task]\n\n2. What I observed\n[Facts only: what they said or did]\n\n3. The impact\n[Effect on the work, team, or customers]\n\n4. Opening question\n“[How did you feel that went?]”\n\n5. Expectation going forward\n[What good looks like next time]\n\n6. Follow up\nCheck in on: [date]\n☐ Noted what we agreed\n☐ Recognized the change when I saw it\n\nHR check\n☐ Is this part of an ongoing performance or conduct issue? If yes, talk with HR first."
+   },
+   {
+    "heading": "Example",
+    "body": "Moment: Tuesday’s client call. Observed: you interrupted the client three times while they were explaining their concern. Impact: they stopped sharing details, and we left without knowing what they need. Opening question: “How do you think the call went?” Going forward: let clients finish, then summarize what you heard before responding. Follow up: after Friday’s call."
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Using words like “always” and “never,” which invite a debate.",
+     "Hiding the real message between two compliments.",
+     "Waiting weeks, until the moment is hard to remember.",
+     "Skipping the follow up, so nothing changes."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "recognition-note",
+  "category": "team",
+  "icon": "award",
+  "minutes": 5,
+  "title": "Recognition Note Template",
+  "summary": "Write a specific thank you that names what someone did, why it mattered, and the strength it showed.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use it any time someone’s effort made a difference: a project shipped, a customer saved, a colleague helped, or a quiet habit that keeps the team running. Specific recognition tells people what to keep doing. A generic “great job” is forgotten by lunch."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Send it soon, ideally within a day or two of what they did.",
+     "Name the exact action, not just the outcome.",
+     "Connect it to the impact on customers, the team, or the goal.",
+     "Name the quality it showed, such as care, courage, or judgment.",
+     "Ask each person how they like to be recognized. Some love a public shout out; others would much rather get a private note."
+    ]
+   },
+   {
+    "heading": "Recognition note template",
+    "template": "Hi [name],\n\nI want to thank you for [what they did, specifically].\n\nBecause of that, [the impact on the team, customer, or goal].\n\nIt showed real [quality, such as care, initiative, or clear thinking], and it did not go unnoticed.\n\nThank you,\n[Your name]"
+   },
+   {
+    "heading": "Public recognition example",
+    "template": "Shout out to [name] for [what they did].\n\nThanks to that, [the impact].\n\nThis is a great example of [quality or team value]. Thank you, [name]!"
+   },
+   {
+    "heading": "Private recognition example",
+    "body": "Hi Sam, thank you for staying calm and walking the new vendor through our process step by step on Monday. Because of that, their first delivery arrived on time and correct. It showed real patience and clear thinking. I noticed, and I am grateful."
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Praising only results and never the effort or behavior behind them.",
+     "Recognizing the same few people while others go unseen.",
+     "Mixing recognition with a request or a correction.",
+     "Making someone take a public spotlight they did not want."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "change-announcement-checklist",
+  "category": "change",
+  "icon": "check-square",
+  "minutes": 20,
+  "title": "Change Announcement Checklist",
+  "summary": "Plan what to say before, during, and after you announce a change so people hear it clearly, early, and more than once.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use this whenever a change will affect how your team works: a new process, a reorg, a new tool, a shift in priorities, or a leadership change. Work through it a few days before the announcement and keep it open until the last follow up is done."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Write the why in two sentences before you write anything else.",
+     "Be honest about what you do not know yet, and say when you will know.",
+     "Tell managers first so they can answer questions from their teams.",
+     "Plan to repeat the message at least three times, in more than one channel.",
+     "Put follow up dates on your calendar now, not later."
+    ]
+   },
+   {
+    "heading": "Checklist",
+    "template": "CHANGE ANNOUNCEMENT CHECKLIST\nChange: [name of the change]\nAnnouncement date: [date]\n\nBEFORE\n☐ Why we are doing this: [two sentences]\n☐ What changes: [list]\n☐ What stays the same: [list]\n☐ What we do not know yet: [list, and when we will know]\n☐ Who hears first: [managers, key partners]\n☐ Manager briefing set for: [date]\n☐ Talking points shared with managers\n☐ Likely questions and answers drafted\n☐ Anything about jobs, pay, or roles reviewed with HR\n\nDURING\n☐ Main channel: [meeting, call, email]\n☐ Open with the why, then the what\n☐ Name what stays the same\n☐ Say what is still unknown\n☐ Invite questions: [how and where]\n☐ Share next steps and dates\n\nAFTER\n☐ Written summary sent: [date]\n☐ Repeat in: [team meeting, chat, 1:1s]\n☐ Questions log kept: [where]\n☐ Follow up check in 1: [date]\n☐ Follow up check in 2: [date]\n☐ Answers to open questions shared: [date]"
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Leading with the what and skipping the why.",
+     "Letting teams hear it before their managers do.",
+     "Announcing once and assuming everyone got it.",
+     "Guessing at answers instead of saying “I don’t know yet.”"
+    ]
+   },
+   {
+    "heading": "A note on people decisions",
+    "body": "If the change involves layoffs, role eliminations, pay, or other employment details, work with HR before you say anything. HR owns the plan, timing, and wording for those conversations. Your role is to communicate with care and point people to the right support."
+   }
+  ]
+ },
+ {
+  "id": "stakeholder-map",
+  "category": "change",
+  "icon": "map",
+  "minutes": 20,
+  "title": "Stakeholder Map",
+  "summary": "See who a change touches, what each person cares about, and which conversation to have with them and when.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use this at the start of any change or project that reaches beyond your own team. Mapping people early helps you avoid surprises, find support, and talk to the right people in the right order."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "List everyone affected, including people who will only feel it indirectly.",
+     "Rate influence and impact as high, medium, or low for each person or group.",
+     "Write what they care about in their words, not yours.",
+     "Talk first with people who are high on both influence and impact.",
+     "Update the map after each conversation; concerns change."
+    ]
+   },
+   {
+    "heading": "Stakeholder map",
+    "template": "STAKEHOLDER MAP\nChange: [name of the change]\nUpdated: [date]\n\n1. Person or group: [name]\n• Influence: [high, medium, low]\n• Impact on them: [high, medium, low]\n• What they care about: [goals, workload, customers]\n• Likely concerns: [what they may worry about]\n• Conversation: [inform, ask for input, partner]\n• When and how: [date, 1:1, meeting, email]\n• Owner: [who talks with them]\n\n2. Person or group: [name]\n• Influence: [high, medium, low]\n• Impact on them: [high, medium, low]\n• What they care about: [ ]\n• Likely concerns: [ ]\n• Conversation: [ ]\n• When and how: [ ]\n• Owner: [ ]\n\n(Copy the block for each person or group.)"
+   },
+   {
+    "heading": "Choosing the conversation",
+    "bullets": [
+     "High influence, high impact: partner early and shape the plan together.",
+     "High influence, low impact: keep them informed and ask for support.",
+     "Low influence, high impact: listen closely and check in often.",
+     "Low influence, low impact: share clear updates at key moments."
+    ]
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Mapping only senior people and missing the front line.",
+     "Assuming you know someone’s concerns without asking.",
+     "Filling in the map once and never looking at it again."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hard-conversation-prep",
+  "category": "conversations",
+  "icon": "shield",
+  "minutes": 20,
+  "title": "Hard Conversation Prep Sheet",
+  "summary": "Prepare for a difficult conversation so you can stay clear, calm, and fair when emotions run high.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use it before a conversation you are tempted to avoid: pushing back on a peer, addressing tension on the team, saying no to a request, or sharing news someone will not like. Twenty minutes of preparation helps you separate facts from feelings and choose your words before the pressure is on."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Write your goal for them and for you. If you cannot name both, wait.",
+     "Separate what anyone could verify from the story you are telling yourself.",
+     "Write your opening line word for word. The first sentence is the hardest.",
+     "Plan for two or three likely reactions, and keep your responses calm.",
+     "Know what is not up for negotiation before you walk in.",
+     "End with a clear next step, even if it is “let’s both think and meet Thursday.”"
+    ]
+   },
+   {
+    "heading": "Prep sheet",
+    "template": "Conversation with: [name]\nWhen and where: [private time and place]\n\n1. My goal\nFor them: [what I hope they gain]\nFor me: [what I need]\nFor us: [the relationship I want after]\n\n2. Facts vs. my story\nFacts: [what happened, verifiable]\nMy story: [what I am assuming]\n\n3. Opening line\n“[I’d like to talk about … because …]”\n\n4. Likely reactions and my response\n• If they [react], I will [respond]\n• If they [react], I will [respond]\n\n5. Not negotiable\n[What will not change]\n\n6. Next step\n[Action, owner, date]\n\nHR check\n☐ Talk with HR first if this involves performance, conduct, harassment, safety, or a legal question."
+   },
+   {
+    "heading": "When HR must be involved",
+    "body": "This sheet helps you communicate, not make HR decisions. Talk with HR and follow company policy before the conversation if it touches ongoing performance problems, possible discipline, misconduct, harassment or discrimination, safety, health or accommodation needs, or anything with legal risk. If someone shares something serious during the talk, listen, do not promise confidentiality, and take it to HR the same day."
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Opening with small talk that delays the real topic and raises anxiety.",
+     "Treating your story as fact and arguing for it.",
+     "Filling every silence instead of letting them think.",
+     "Leaving without an agreed next step."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "new-hire-30-60-90",
+  "category": "team",
+  "icon": "calendar",
+  "minutes": 25,
+  "title": "New Team Member 30 60 90 Day Plan",
+  "summary": "Welcome a new team member well and use check ins at 30, 60, and 90 days to build trust and clear expectations.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use this before a new person starts and through their first three months. It works for new hires and for people moving onto your team from elsewhere in the company."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Share the plan on day one so they know what to expect.",
+     "Put all three check ins on the calendar during week one.",
+     "Ask more than you tell; their fresh eyes are valuable.",
+     "Write down what success looks like and revisit it together.",
+     "If concerns come up about performance or conduct, talk with HR early."
+    ]
+   },
+   {
+    "heading": "Week one welcome",
+    "template": "WEEK ONE WELCOME\nName: [name]  Start date: [date]\n\n☐ Equipment, access, and logins ready before day one\n☐ Welcome message sent to the team\n☐ First day lunch or coffee: [who]\n☐ Buddy assigned: [name]\n☐ 1:1 to share the role, goals, and this plan\n☐ Introductions to key people: [names]\n☐ First small task to finish this week: [task]\n☐ 30, 60, and 90 day check ins scheduled"
+   },
+   {
+    "heading": "Check in conversations",
+    "template": "DAY 30: LEARN\n• What has surprised you so far?\n• What is clearer now, and what is still confusing?\n• Who has been most helpful? Who should you meet next?\n• How do you like to get feedback?\nSuccess looks like: [knows the team, tools, and priorities]\n\nDAY 60: CONTRIBUTE\n• What are you most proud of so far?\n• Where do you feel stuck or slowed down?\n• What would you change if you could?\n• What support do you need from me?\nSuccess looks like: [owns tasks with light guidance]\n\nDAY 90: OWN\n• What are you ready to own fully?\n• What goals do you want for the next quarter?\n• How is working with me going? What should I do differently?\n• Do you feel part of the team?\nSuccess looks like: [works independently, builds relationships]\n\nNotes and next steps: [ ]"
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Letting week one become a pile of reading with no real people.",
+     "Skipping check ins when things seem fine.",
+     "Waiting until day 90 to share that expectations were not clear."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "team-communication-charter",
+  "category": "team",
+  "icon": "message-square",
+  "minutes": 30,
+  "title": "Team Communication Charter",
+  "summary": "Agree as a team on which channel to use for what, how fast to reply, and how to flag what is urgent.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use this when messages get lost, people feel they must answer at all hours, or the team is new, growing, or working across locations. Build it together in one meeting, then revisit it every few months."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Draft it together; norms people help write are norms people follow.",
+     "Keep it to one page so it is easy to remember.",
+     "Model it yourself, especially the after hours norms.",
+     "Share it with every new team member in week one.",
+     "Review it each quarter and change what is not working."
+    ]
+   },
+   {
+    "heading": "Charter",
+    "template": "TEAM COMMUNICATION CHARTER\nTeam: [name]  Agreed on: [date]\n\nWHICH CHANNEL FOR WHAT\n• Chat: [quick questions, daily updates]\n• Email: [external partners, formal updates]\n• Meetings: [decisions, planning, sensitive topics]\n• Calls: [anything urgent or easily misread]\n\nRESPONSE TIMES\n• Chat: [within 4 working hours]\n• Email: [within 1 working day]\n• Urgent: [within 1 hour]\n\nAFTER HOURS\n• Working hours: [hours and time zones]\n• After hours messages: [no reply expected until next workday]\n• Use scheduled send when you can: [yes or no]\n\nDECISIONS\n• Where we record them: [shared doc, channel, tool]\n• Who records them: [meeting owner]\n• How we share them: [recap within 1 day]\n\nURGENT ISSUES\n• What counts as urgent: [customer impact, safety, deadline today]\n• How to flag it: [call, then message with “URGENT”]\n• Who to contact if I am out: [name]\n\nReview date: [date]"
+   },
+   {
+    "heading": "Questions to discuss together",
+    "bullets": [
+     "What message habits help us, and which ones wear us out?",
+     "When did something important get missed, and why?",
+     "What does “urgent” really mean for our work?",
+     "What do we each need to protect focus time?"
+    ]
+   },
+   {
+    "heading": "A note on safety and conduct",
+    "body": "This charter covers everyday communication. Safety concerns, harassment, and conduct issues follow company policy and go to HR or the right contact, not a team chat thread."
+   }
+  ]
+ },
+ {
+  "id": "weekly-team-update",
+  "category": "team",
+  "icon": "send",
+  "minutes": 15,
+  "title": "Weekly Team Update Template",
+  "summary": "Send a short weekly note that celebrates wins, keeps priorities clear, and surfaces blockers early.",
+  "sections": [
+   {
+    "heading": "When to use it",
+    "body": "Use this at the same time each week, such as Friday afternoon or Monday morning. A steady, short update cuts down on status meetings and helps people who missed a conversation stay in the loop."
+   },
+   {
+    "heading": "How to use it",
+    "bullets": [
+     "Keep it short enough to read in two minutes.",
+     "Name people in shout outs and say what they did.",
+     "Limit priorities to three so they stay meaningful.",
+     "Ask for help clearly: who, what, and by when.",
+     "Send it on the same day and time every week."
+    ]
+   },
+   {
+    "heading": "Update template",
+    "template": "Subject: Team update, week of [date]\n\nHi team,\n\nWINS AND SHOUT OUTS\n• [Name] [what they did and why it mattered]\n• [Win]\n\nTOP PRIORITIES THIS WEEK\n1. [Priority]\n2. [Priority]\n3. [Priority]\n\nCHANGES AND DECISIONS\n• [What changed or was decided, and why]\n\nBLOCKERS AND ASKS\n• [Blocker]: need [what] from [who] by [date]\n\nCOMING UP\n• [Date]: [event, deadline, or milestone]\n\nQuestions? Reply here or bring them to [meeting].\n\nThanks,\n[Your name]"
+   },
+   {
+    "heading": "Example",
+    "body": "Wins: Priya closed the vendor contract two days early, which saved our launch date. Priorities: finish testing, train support, and confirm the launch plan. Decision: we moved the launch to the 18th to give support more time. Ask: we need final copy from Marketing by Wednesday."
+   },
+   {
+    "heading": "Common mistakes",
+    "bullets": [
+     "Turning the update into a long list of every task.",
+     "Thanking “everyone” instead of naming specific people.",
+     "Burying an urgent ask at the bottom."
+    ]
+   }
+  ]
+ }
+]

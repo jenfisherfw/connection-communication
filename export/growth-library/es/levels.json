@@ -1,0 +1,37 @@
+[
+ {
+  "level": 1,
+  "title": "Líder emergente",
+  "xp": 0
+ },
+ {
+  "level": 2,
+  "title": "Oyente activo",
+  "xp": 150
+ },
+ {
+  "level": 3,
+  "title": "Comunicador claro",
+  "xp": 400
+ },
+ {
+  "level": 4,
+  "title": "Constructor de puentes",
+  "xp": 800
+ },
+ {
+  "level": 5,
+  "title": "Líder de confianza",
+  "xp": 1400
+ },
+ {
+  "level": 6,
+  "title": "Forjador de cultura",
+  "xp": 2200
+ },
+ {
+  "level": 7,
+  "title": "Conector en jefe",
+  "xp": 3200
+ }
+]

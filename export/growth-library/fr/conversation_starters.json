@@ -1,0 +1,34 @@
+[
+ {
+  "tag": "Lien",
+  "text": "Quelle partie de votre travail vous a donné le plus d’énergie ces derniers temps ?"
+ },
+ {
+  "tag": "Développement",
+  "text": "Quelle compétence voulez-vous développer cette année, et comment puis-je vous aider ?"
+ },
+ {
+  "tag": "Clarté",
+  "text": "Y a-t-il quelque chose dans vos sujets en cours qui vous semble flou ou mal aligné ?"
+ },
+ {
+  "tag": "Confiance",
+  "text": "Qu’est-ce que je fais qui vous complique le travail ?"
+ },
+ {
+  "tag": "Changement",
+  "text": "Qu’est-ce qui vous inquiète le plus dans les changements à venir, et qu’est-ce qui vous aiderait ?"
+ },
+ {
+  "tag": "Culture",
+  "text": "Qu’est-ce qui, dans la façon dont notre équipe travaille, est une chose que vous ne voudriez jamais perdre ?"
+ },
+ {
+  "tag": "1:1",
+  "text": "De quoi devrions-nous parler aujourd’hui que nous n’avions pas prévu ?"
+ },
+ {
+  "tag": "À distance",
+  "text": "Comment vivez-vous le travail à distance ? Qu’est-ce qui vous aiderait à rester en lien ?"
+ }
+]

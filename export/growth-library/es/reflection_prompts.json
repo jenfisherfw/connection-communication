@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "core-0",
+  "area": "trust",
+  "prompt": "¿Cuándo fue la última vez que alguien de tu equipo te contradijo abiertamente? ¿Qué hizo que se sintiera seguro, o no?"
+ },
+ {
+  "id": "core-1",
+  "area": "feedback",
+  "prompt": "Piensa en una retroalimentación que has estado posponiendo. ¿Cuál es la frase que necesitas decir?"
+ },
+ {
+  "id": "core-2",
+  "area": "listening",
+  "prompt": "En tu última 1:1, ¿qué porcentaje del tiempo hablaste tú? ¿Qué cambiaría si fuera el 30%?"
+ },
+ {
+  "id": "core-3",
+  "area": "recognition",
+  "prompt": "¿Quién hizo esta semana un trabajo excelente y discreto que nadie notó?"
+ },
+ {
+  "id": "core-4",
+  "area": "conflict",
+  "prompt": "¿Qué relación de trabajo se siente tensa ahora mismo? ¿Qué crees que esa persona necesita de ti?"
+ },
+ {
+  "id": "core-5",
+  "area": "change",
+  "prompt": "¿Qué cambio le estás pidiendo a tu equipo? ¿Cómo has explicado el porqué?"
+ },
+ {
+  "id": "core-6",
+  "area": "trust",
+  "prompt": "¿Qué compromiso hiciste con tu equipo que todavía no has cumplido?"
+ },
+ {
+  "id": "core-7",
+  "area": "change",
+  "prompt": "¿Qué se le está pidiendo a tu equipo que deje atrás con el cambio actual? ¿Has reconocido esa pérdida en voz alta?"
+ },
+ {
+  "id": "core-8",
+  "area": "culture",
+  "prompt": "¿Qué conducta en tu equipo has estado tolerando que no coincide con la cultura que quieres?"
+ },
+ {
+  "id": "core-9",
+  "area": "culture",
+  "prompt": "Si una nueva incorporación te observara durante una semana, ¿qué concluiría que tu equipo valora más?"
+ },
+ {
+  "id": "core-10",
+  "area": "meetings",
+  "prompt": "Mira tu calendario de la próxima semana. ¿Qué reunión podría ser un correo y cuál merece más tiempo del que tiene?"
+ },
+ {
+  "id": "core-11",
+  "area": "oneonones",
+  "prompt": "En tu última ronda de 1:1, ¿quién habló más? ¿Qué aprendiste que no podrías haber aprendido de otra forma?"
+ },
+ {
+  "id": "core-12",
+  "area": "digital",
+  "prompt": "Relee los últimos tres mensajes que enviaste a tu equipo. ¿Cómo sonarían si los leyeras en un día estresante?"
+ },
+ {
+  "id": "core-13",
+  "area": "presence",
+  "prompt": "¿Cuál es el mensaje que quieres que tu equipo recuerde de ti este mes? ¿Cuántas veces lo has dicho?"
+ },
+ {
+  "id": "w01-r1",
+  "area": "feedback",
+  "prompt": "¿Cuándo fue la última vez que notaste un pequeño problema y no dijiste nada? ¿Qué te costó esperar, a ti o a la otra persona?"
+ },
+ {
+  "id": "w01-r2",
+  "area": "feedback",
+  "prompt": "Piensa en el último elogio que diste. ¿Podría esa persona repetir exactamente qué hizo bien?"
+ },
+ {
+  "id": "w01-r3",
+  "area": "feedback",
+  "prompt": "¿Quién en tu equipo tendría dificultad para describir cómo ves su trabajo hoy? ¿Qué te ha impedido decírselo?"
+ },
+ {
+  "id": "w01-r4",
+  "area": "feedback",
+  "prompt": "Recuerda una vez en que te pusiste a la defensiva ante una retroalimentación. ¿Qué te habría ayudado a escucharla de verdad?"
+ },
+ {
+  "id": "w01-r5",
+  "area": "feedback",
+  "prompt": "¿Qué retroalimentación le debes a tu propio jefe? ¿Qué la hace sentir arriesgada y cómo podrías plantearla en torno a una meta compartida?"
+ },
+ {
+  "id": "w01-r6",
+  "area": "feedback",
+  "prompt": "¿Hay algún estándar en tu equipo que has dejado pasar porque plantearlo te parecía incómodo? ¿Qué haría falta para plantearlo hoy?"
+ },
+ {
+  "id": "w02-r1",
+  "area": "listening",
+  "prompt": "Cuando alguien se desahogó contigo esta semana, ¿qué tan rápido saltaste a dar consejos? ¿Qué pudiste haber pasado por alto?"
+ },
+ {
+  "id": "w02-r2",
+  "area": "listening",
+  "prompt": "Piensa en una pregunta que alguien te hizo hace poco. ¿Qué podría haber estado preguntando en realidad?"
+ },
+ {
+  "id": "w02-r3",
+  "area": "listening",
+  "prompt": "¿Qué inquietud has escuchado tantas veces que ya dejaste de escucharla de verdad?"
+ },
+ {
+  "id": "w02-r4",
+  "area": "listening",
+  "prompt": "¿Dónde estuvo tu atención en tus conversaciones de esta semana? ¿Qué te distrajo, y lo notó la otra persona?"
+ },
+ {
+  "id": "w02-r5",
+  "area": "listening",
+  "prompt": "Cuando alguien de tu equipo se alteró hace poco, ¿qué necesidad o preocupación pudo haber detrás?"
+ },
+ {
+  "id": "w02-r6",
+  "area": "listening",
+  "prompt": "Si mañana alguien te contara algo grave, ¿sabes exactamente qué pasos te pide seguir la política de tu empresa?"
+ },
+ {
+  "id": "w03-r1",
+  "area": "trust",
+  "prompt": "¿Qué le has contado a tu equipo sobre cómo trabajas, y qué les has preguntado sobre cómo trabajan ellos? ¿Qué lado es más débil?"
+ },
+ {
+  "id": "w03-r2",
+  "area": "trust",
+  "prompt": "¿Cuándo fue la última vez que dijiste “me equivoqué” frente a tu equipo? ¿Qué pasó después, o qué te detuvo?"
+ },
+ {
+  "id": "w03-r3",
+  "area": "trust",
+  "prompt": "¿Hay algo que le dijiste a tu equipo que está bien sin estar seguro de que lo esté? ¿Cómo sonaría una incertidumbre honesta?"
+ },
+ {
+  "id": "w03-r4",
+  "area": "trust",
+  "prompt": "¿Sabe tu equipo qué puedes mantener en confidencialidad y qué no? ¿Cómo lo sabrían antes de que importe?"
+ },
+ {
+  "id": "w03-r5",
+  "area": "trust",
+  "prompt": "¿Dónde se ha dañado la confianza en tu equipo, por ti o antes de ti? ¿Qué pequeña promesa podrías cumplir esta semana para empezar a repararla?"
+ },
+ {
+  "id": "w04-r1",
+  "area": "meetings",
+  "prompt": "En tu última reunión, ¿todos podrían haber dicho qué decisión venían a tomar antes de empezar? ¿Y tú?"
+ },
+ {
+  "id": "w04-r2",
+  "area": "meetings",
+  "prompt": "En tu última reunión híbrida o por video, ¿qué voz escuchaste menos? ¿Fue decisión de esa persona o del diseño de la reunión?"
+ },
+ {
+  "id": "w04-r3",
+  "area": "meetings",
+  "prompt": "Elige una reunión de esta semana. ¿Puedes decir quién es responsable de cada siguiente paso y para cuándo? Si no, ¿quién puede?"
+ },
+ {
+  "id": "w04-r4",
+  "area": "meetings",
+  "prompt": "¿Qué preocupación te compartió alguien después de una reunión que nunca salió en ella? ¿Qué la mantuvo fuera de la sala?"
+ },
+ {
+  "id": "w04-r5",
+  "area": "meetings",
+  "prompt": "¿Qué reunión de esta semana fue sobre todo actualizaciones que la gente podría haber leído? ¿Qué haría falta para pasarlas a escrito?"
+ },
+ {
+  "id": "w04-r6",
+  "area": "meetings",
+  "prompt": "¿Cuándo fue la última vez que le pediste a tu equipo que calificara una reunión que diriges? ¿Qué temes que te digan?"
+ },
+ {
+  "id": "w05-r1",
+  "area": "recognition",
+  "prompt": "Piensa en la última vez que le diste las gracias a alguien en el trabajo. ¿Nombraste lo que hizo y por qué importó, o solo dijiste gracias?"
+ },
+ {
+  "id": "w05-r2",
+  "area": "recognition",
+  "prompt": "¿Qué trabajo de tu equipo solo se nota cuando sale mal? ¿Quién lo hace, y cuándo le dijiste por última vez que lo ves?"
+ },
+ {
+  "id": "w05-r3",
+  "area": "recognition",
+  "prompt": "¿Sabes cómo le gusta a cada persona de tu equipo ser reconocida? ¿De quién tendrías que adivinarlo?"
+ },
+ {
+  "id": "w05-r4",
+  "area": "recognition",
+  "prompt": "¿De quién escuchas los logros sobre todo porque se sienta cerca de ti? ¿A quién de tu equipo podrías estar pasando por alto?"
+ },
+ {
+  "id": "w05-r5",
+  "area": "recognition",
+  "prompt": "¿Cuándo fue la última vez que le contaste a tu propio jefe algo excelente que hizo alguien de tu equipo, con nombre y detalles?"
+ },
+ {
+  "id": "w05-r6",
+  "area": "recognition",
+  "prompt": "Si mañana se hablara de ascensos, ¿qué dos resultados concretos podrías citar de cada persona de tu equipo?"
+ },
+ {
+  "id": "w06-r1",
+  "area": "oneonones",
+  "prompt": "En tu última 1:1, ¿quién definió la agenda? ¿Qué podría cambiar si la otra persona siempre empezara primero?"
+ },
+ {
+  "id": "w06-r2",
+  "area": "oneonones",
+  "prompt": "¿Cuántas 1:1 moviste o cancelaste este mes? ¿Qué mensaje pudo haberle enviado eso a cada persona?"
+ },
+ {
+  "id": "w06-r3",
+  "area": "oneonones",
+  "prompt": "¿Sabes qué quiere estar haciendo cada persona de tu equipo dentro de dos años? ¿A quién nunca se lo has preguntado?"
+ },
+ {
+  "id": "w06-r4",
+  "area": "oneonones",
+  "prompt": "La última vez que alguien te contó algo personal, ¿escuchaste para entender o te apuraste a resolverlo?"
+ },
+ {
+  "id": "w06-r5",
+  "area": "oneonones",
+  "prompt": "¿Cuándo pediste por última vez retroalimentación sobre ti a alguien de tu equipo? ¿Qué hiciste con la respuesta?"
+ },
+ {
+  "id": "w06-r6",
+  "area": "oneonones",
+  "prompt": "Si alguien te contara en una 1:1 algo que no puedes mantener en privado, ¿sabes exactamente a quién llamar y qué decir?"
+ },
+ {
+  "id": "w07-r1",
+  "area": "conflict",
+  "prompt": "Cuando algo te irritó esta semana, ¿qué tan rápido respondiste? ¿Qué habrían cambiado diez segundos más?"
+ },
+ {
+  "id": "w07-r2",
+  "area": "conflict",
+  "prompt": "Piensa en un desacuerdo entre dos personas de tu equipo. ¿Escuchaste a cada parte por separado, con sus propias palabras?"
+ },
+ {
+  "id": "w07-r3",
+  "area": "conflict",
+  "prompt": "Cuando alguien cuestionó tu idea hace poco, ¿qué sentiste primero y qué dijiste después?"
+ },
+ {
+  "id": "w07-r4",
+  "area": "conflict",
+  "prompt": "¿A qué colega evitas en silencio? ¿Sobre qué presión suya podrías preguntarle esta semana?"
+ },
+ {
+  "id": "w07-r5",
+  "area": "conflict",
+  "prompt": "¿Qué frase usas cuando te pones a la defensiva? ¿Cómo describiría tu equipo tu tono en ese momento?"
+ },
+ {
+  "id": "w07-r6",
+  "area": "conflict",
+  "prompt": "Si un compañero tratara injustamente a alguien de tu equipo, ¿qué tan seguro estás de que te lo contaría? ¿Por qué?"
+ },
+ {
+  "id": "w08-r1",
+  "area": "digital",
+  "prompt": "Mira tus respuestas más cortas de esta semana. ¿Cuáles pudieron sonar frías o despectivas para quien las recibió?"
+ },
+ {
+  "id": "w08-r2",
+  "area": "digital",
+  "prompt": "¿Qué pedido enviaste esta semana sin una fecha clara ni una definición de terminado? ¿Qué le costó a alguien?"
+ },
+ {
+  "id": "w08-r3",
+  "area": "digital",
+  "prompt": "¿Con quién de tu equipo te has comunicado sobre todo por escrito últimamente? ¿Cuándo escuchaste su voz por última vez?"
+ },
+ {
+  "id": "w08-r4",
+  "area": "digital",
+  "prompt": "¿A qué hora enviaste tu último mensaje de trabajo esta semana? ¿Qué pudo transmitirle a quien lo recibió?"
+ },
+ {
+  "id": "w08-r5",
+  "area": "digital",
+  "prompt": "Cuando un hilo se puso tenso esta semana, ¿seguiste escribiendo o pasaste a una llamada? ¿Qué habría cambiado hacerlo antes?"
+ },
+ {
+  "id": "w08-r6",
+  "area": "digital",
+  "prompt": "¿Qué mensaje estás evitando porque se siente cargado? ¿Qué diría una respuesta tranquila de dos oraciones?"
+ },
+ {
+  "id": "w09-r1",
+  "area": "change",
+  "prompt": "¿Quién en tu equipo podría sentir que un cambio actual amenaza su experiencia? ¿Cómo podrías darle a ese conocimiento un nuevo papel?"
+ },
+ {
+  "id": "w09-r2",
+  "area": "change",
+  "prompt": "¿Qué pregunta sobre un cambio próximo te da miedo recibir? ¿Cómo sonaría una respuesta honesta, aunque sea “todavía no lo sé”?"
+ },
+ {
+  "id": "w09-r3",
+  "area": "change",
+  "prompt": "Enumera lo que le pediste a tu equipo empezar a hacer este trimestre. Ahora, lo que le pediste dejar de hacer. ¿Qué lista es más larga?"
+ },
+ {
+  "id": "w09-r4",
+  "area": "change",
+  "prompt": "¿Estás implementando una decisión con la que en privado no estás de acuerdo? ¿Cómo podría estar leyéndolo ya tu equipo?"
+ },
+ {
+  "id": "w09-r5",
+  "area": "change",
+  "prompt": "¿Cuándo suavizaste por última vez una mala noticia para proteger a las personas? ¿Qué aprendieron de ti cuando llegó el panorama completo?"
+ },
+ {
+  "id": "w10-r1",
+  "area": "culture",
+  "prompt": "Mira las últimas tres cosas que reconociste en público. ¿Qué le dicen a tu equipo sobre en qué consiste realmente el trabajo?"
+ },
+ {
+  "id": "w10-r2",
+  "area": "culture",
+  "prompt": "¿Cuándo fue la última vez que hablaste primero y admitiste algo que podrías hacer mejor? ¿Qué dijeron los demás después?"
+ },
+ {
+  "id": "w10-r3",
+  "area": "culture",
+  "prompt": "¿Cómo reaccionaste la última vez que alguien te contó un error propio? ¿Te traería el siguiente antes o después?"
+ },
+ {
+  "id": "w10-r4",
+  "area": "culture",
+  "prompt": "Después de lo último que salió mal, ¿tu primera pregunta fue sobre quién o sobre qué? ¿Qué aprendió tu equipo de eso?"
+ },
+ {
+  "id": "w10-r5",
+  "area": "culture",
+  "prompt": "¿Qué diría tu equipo que es lo más difícil de decirte? ¿Qué has hecho, o dejado de hacer, para que sea así?"
+ },
+ {
+  "id": "w11-r1",
+  "area": "presence",
+  "prompt": "En tu última actualización al equipo, ¿cuál era el punto que más necesitaban escuchar? ¿Lo dijiste en tu primera frase?"
+ },
+ {
+  "id": "w11-r2",
+  "area": "presence",
+  "prompt": "En tu última videollamada, ¿adónde mirabas mientras hablabas, y qué hacía tu cara mientras hablaban los demás?"
+ },
+ {
+  "id": "w11-r3",
+  "area": "presence",
+  "prompt": "¿Cuándo cambian tu voz y tu ritmo bajo presión? ¿Qué sueles hacer en el minuto antes de empezar a hablar?"
+ },
+ {
+  "id": "w11-r4",
+  "area": "presence",
+  "prompt": "Piensa en tu última actualización a un alto líder. ¿Cuánto tardaste en llegar al punto, y qué le pediste?"
+ },
+ {
+  "id": "w11-r5",
+  "area": "presence",
+  "prompt": "¿Hay alguna noticia difícil que estés guardando para el momento adecuado? ¿Qué le está costando la espera a tu equipo ahora mismo?"
+ },
+ {
+  "id": "w11-r6",
+  "area": "presence",
+  "prompt": "Cuando alguien te cuestionó frente a un grupo hace poco, ¿qué hicieron tu cuerpo y tu voz? ¿Cómo se habría visto mantenerte firme?"
+ },
+ {
+  "id": "w12-r1",
+  "area": "feedback",
+  "prompt": "La última vez que uno de tus gerentes evitó una conversación difícil, ¿lo acompañaste para que la tuviera o la resolviste tú en silencio? ¿Qué aprendió?"
+ },
+ {
+  "id": "w12-r2",
+  "area": "feedback",
+  "prompt": "¿Qué retroalimentación le has dado a la misma persona más de dos veces? ¿Qué harás distinto la tercera vez?"
+ },
+ {
+  "id": "w12-r3",
+  "area": "feedback",
+  "prompt": "¿Qué comentarios públicos sobre tu equipo todavía te molestan? ¿Le dijiste a esa persona, en privado y con detalle, cómo te llegó?"
+ },
+ {
+  "id": "w12-r4",
+  "area": "feedback",
+  "prompt": "¿Qué podría escribir tu equipo sobre ti en una encuesta anónima que nunca te ha dicho en la cara?"
+ },
+ {
+  "id": "w12-r5",
+  "area": "feedback",
+  "prompt": "Si tu jefe le preguntara a tu equipo qué tan justo eres al repartir oportunidades, ¿qué diría? ¿Qué evidencia señalaría?"
+ },
+ {
+  "id": "w12-r6",
+  "area": "feedback",
+  "prompt": "Cuando un alto líder se equivoca frente a tu equipo, ¿se lo dices a él, a tu equipo o a nadie? ¿Por qué?"
+ },
+ {
+  "id": "w12-r7",
+  "area": "feedback",
+  "prompt": "Cuando algo sale muy mal, ¿cuál suele ser tu primera frase? ¿Ayuda a la gente a pensar con claridad o la paraliza?"
+ },
+ {
+  "id": "w13-r1",
+  "area": "listening",
+  "prompt": "La última vez que alguien te dijo algo poco halagador sobre ti, ¿cuál fue tu primera frase? ¿Fue una pregunta o una explicación?"
+ },
+ {
+  "id": "w13-r2",
+  "area": "listening",
+  "prompt": "¿Qué sabe la gente que está dos niveles debajo de ti sobre tu área que tú no sabes? ¿Cuándo les preguntaste directamente por última vez?"
+ },
+ {
+  "id": "w13-r3",
+  "area": "listening",
+  "prompt": "Piensa en la última vez que alguien te trajo una mala noticia. ¿Qué le enseñaron tu cara y tus primeras palabras sobre traer la próxima?"
+ },
+ {
+  "id": "w13-r4",
+  "area": "listening",
+  "prompt": "¿Las críticas de qué colega hacia tu equipo sueles descartar por venir de quien vienen? ¿Y si una parte fuera cierta?"
+ },
+ {
+  "id": "w13-r5",
+  "area": "listening",
+  "prompt": "¿Quién de tu equipo dejó de traerte problemas últimamente? ¿Qué hiciste la última vez que lo hizo?"
+ },
+ {
+  "id": "w13-r6",
+  "area": "listening",
+  "prompt": "Cuando el enojo de alguien en el trabajo era en realidad duelo, miedo o agotamiento, ¿cómo respondiste? ¿Qué necesitaba que escucharas?"
+ },
+ {
+  "id": "w13-r7",
+  "area": "listening",
+  "prompt": "¿Qué sospechas que dice tu equipo de ti cuando no estás presente? ¿Qué haría falta para escucharlo directamente?"
+ },
+ {
+  "id": "w14-r1",
+  "area": "trust",
+  "prompt": "¿Qué disculpa has dado más de una vez por lo mismo? ¿Qué tendría que cambiar realmente para que fuera la última?"
+ },
+ {
+  "id": "w14-r2",
+  "area": "trust",
+  "prompt": "¿Qué promesas hicieron tu antecesor o la empresa que tu equipo todavía recuerda? ¿Las has nombrado en voz alta?"
+ },
+ {
+  "id": "w14-r3",
+  "area": "trust",
+  "prompt": "¿Hay algún colega en quien dejaste de confiar en silencio? ¿Se lo dijiste, o solo empezaste a trabajar a su alrededor?"
+ },
+ {
+  "id": "w14-r4",
+  "area": "trust",
+  "prompt": "¿Qué te contó alguien este mes que no te correspondía compartir? ¿Lo trataste así en cada detalle?"
+ },
+ {
+  "id": "w14-r5",
+  "area": "trust",
+  "prompt": "¿Cuándo fue la última vez que desautorizaste a uno de tus gerentes? ¿Su equipo vio la reparación, o solo la reversión?"
+ },
+ {
+  "id": "w14-r6",
+  "area": "trust",
+  "prompt": "Si alguien de tu equipo tuviera una inquietud seria, ¿creería que reportarla llevaría a algo? ¿Qué pruebas le has dado?"
+ },
+ {
+  "id": "w14-r7",
+  "area": "trust",
+  "prompt": "¿Qué has anunciado antes de que fuera seguro? ¿Qué te costaría decir “todavía no está confirmado” la próxima vez?"
+ },
+ {
+  "id": "w15-r1",
+  "area": "meetings",
+  "prompt": "Elige una decisión que tengas pendiente. ¿Todas las personas involucradas saben quién toma la decisión final y cómo se tomará?"
+ },
+ {
+  "id": "w15-r2",
+  "area": "meetings",
+  "prompt": "Piensa en la última vez que tu grupo “estuvo de acuerdo” en una reunión. ¿Cómo sabes que fue un sí real y no solo silencio?"
+ },
+ {
+  "id": "w15-r3",
+  "area": "meetings",
+  "prompt": "¿Qué decisión ha reabierto tu equipo u organización más de una vez? ¿Qué faltó la primera vez que se tomó?"
+ },
+ {
+  "id": "w15-r4",
+  "area": "meetings",
+  "prompt": "Cuando un líder sénior se une a tus reuniones, ¿cómo cambia la conversación? ¿Cómo cambia tu propio comportamiento?"
+ },
+ {
+  "id": "w15-r5",
+  "area": "meetings",
+  "prompt": "¿Cuándo fue la última vez que te comprometiste con una decisión contra la que argumentaste? ¿Qué le dijiste a tu equipo?"
+ },
+ {
+  "id": "w15-r6",
+  "area": "meetings",
+  "prompt": "Si mañana llegara una crisis, ¿tu equipo sabría quién decide y con qué rapidez? ¿Cuándo lo dejaste claro por última vez?"
+ },
+ {
+  "id": "w15-r7",
+  "area": "meetings",
+  "prompt": "En tu última reunión de decisión, ¿ya tenías una postura tomada? ¿Lo sabían las personas en la sala?"
+ },
+ {
+  "id": "w16-r1",
+  "area": "recognition",
+  "prompt": "Elige a una persona de tu equipo. ¿Qué tipo de reconocimiento le quedaría de verdad: elogio, un reto nuevo, flexibilidad o visibilidad? ¿Cómo lo sabes?"
+ },
+ {
+  "id": "w16-r2",
+  "area": "recognition",
+  "prompt": "Revisa los últimos diez mensajes de elogio que enviaste. ¿Cuántos decían exactamente qué hizo la persona? ¿Qué palabras has usado de más?"
+ },
+ {
+  "id": "w16-r3",
+  "area": "recognition",
+  "prompt": "Cuando reconoces a alguien que reporta a uno de tus gerentes, ¿ese gerente se entera primero? ¿Cómo podría sentirse si no?"
+ },
+ {
+  "id": "w16-r4",
+  "area": "recognition",
+  "prompt": "¿Quién fuera de tu equipo te ayudó a tener éxito este mes? ¿Su jefe y sus líderes saben lo que hizo?"
+ },
+ {
+  "id": "w16-r5",
+  "area": "recognition",
+  "prompt": "La última vez que tu equipo estuvo agotado, ¿qué tipo de agradecimiento ofreciste? ¿Preguntaste qué ayudaría de verdad?"
+ },
+ {
+  "id": "w16-r6",
+  "area": "recognition",
+  "prompt": "Cuenta a quiénes reconociste el último mes. ¿Quién falta, y qué dice eso sobre a dónde va tu atención?"
+ },
+ {
+  "id": "w16-r7",
+  "area": "recognition",
+  "prompt": "La última vez que presentaste un logro a líderes sénior, ¿qué nombres dijiste en voz alta? ¿Cuáles dejaste fuera?"
+ },
+ {
+  "id": "w17-r1",
+  "area": "oneonones",
+  "prompt": "Elige a una persona de tu equipo. ¿En qué está intentando mejorar ahora mismo, y cuándo le preguntaste por eso por última vez?"
+ },
+ {
+  "id": "w17-r2",
+  "area": "oneonones",
+  "prompt": "La última vez que alguien te trajo un problema, ¿lo resolviste tú o le ayudaste a resolverlo? ¿Qué sabía al salir que no sabía antes?"
+ },
+ {
+  "id": "w17-r3",
+  "area": "oneonones",
+  "prompt": "¿Quién de tu equipo está listo para un reto que todavía no le has ofrecido? ¿Qué te ha frenado?"
+ },
+ {
+  "id": "w17-r4",
+  "area": "oneonones",
+  "prompt": "¿Qué parte de tu propio trabajo podrías entregarle a alguien como oportunidad de crecimiento este trimestre? ¿Qué te hace aferrarte a ella?"
+ },
+ {
+  "id": "w17-r5",
+  "area": "oneonones",
+  "prompt": "Si tu persona más fuerte atendiera mañana la llamada de un reclutador, ¿te lo diría? ¿Qué diría que le falta aquí?"
+ },
+ {
+  "id": "w17-r6",
+  "area": "oneonones",
+  "prompt": "La última vez que diste un no decepcionante, ¿la persona se fue con una razón real y un siguiente paso, o solo con tu compasión?"
+ },
+ {
+  "id": "w17-r7",
+  "area": "oneonones",
+  "prompt": "¿Los gerentes que lideras tienen 1:1 reales con su gente? ¿Cómo lo sabes, más allá de preguntarles?"
+ },
+ {
+  "id": "w18-r1",
+  "area": "conflict",
+  "prompt": "Cuando un debate en tu equipo se calentó hace poco, ¿lo encauzaste o lo cortaste? ¿Qué pudo haber ganado el equipo con el resto?"
+ },
+ {
+  "id": "w18-r2",
+  "area": "conflict",
+  "prompt": "¿Qué dos personas a tu alrededor dejaron de hablarse? ¿Qué cambio específico has notado pero no has nombrado?"
+ },
+ {
+  "id": "w18-r3",
+  "area": "conflict",
+  "prompt": "¿Hay otro equipo contra el que estás armando un expediente en silencio? ¿Cómo sería invitarlo a resolverlo contigo?"
+ },
+ {
+  "id": "w18-r4",
+  "area": "conflict",
+  "prompt": "¿Qué desacuerdo entre personas que lideras resolviste por ellas? ¿Qué habrían aprendido resolviéndolo solas?"
+ },
+ {
+  "id": "w18-r5",
+  "area": "conflict",
+  "prompt": "¿Qué conflicto recurrente en tu equipo podría venir de algo que tú haces? ¿Quién podría decírtelo con honestidad?"
+ },
+ {
+  "id": "w18-r6",
+  "area": "conflict",
+  "prompt": "La última vez que no estuviste de acuerdo con un par, ¿cómo llegó el tema a tu jefe? ¿Ambos describirían esa escalada de la misma forma?"
+ },
+ {
+  "id": "w18-r7",
+  "area": "conflict",
+  "prompt": "Si esta noche un conflicto en tu equipo se volviera amenazante, ¿tus líderes sabrían llamar de inmediato a Recursos Humanos? ¿Se los has dicho alguna vez?"
+ },
+ {
+  "id": "w19-r1",
+  "area": "digital",
+  "prompt": "¿Quién en tu equipo paga el precio de los horarios de tus reuniones? ¿Cuándo fue la última vez que tomaste tú el horario incómodo?"
+ },
+ {
+  "id": "w19-r2",
+  "area": "digital",
+  "prompt": "Piensa en lo último que tu equipo realmente tenía que hacer. ¿Una persona nueva podría encontrarlo en menos de un minuto? ¿Dónde estaba en realidad?"
+ },
+ {
+  "id": "w19-r3",
+  "area": "digital",
+  "prompt": "¿Qué decisión de esta semana se tomó en un hilo que algunas personas no vieron a tiempo? ¿Quién necesitaba opinar y no pudo?"
+ },
+ {
+  "id": "w19-r4",
+  "area": "digital",
+  "prompt": "¿Qué usas como prueba de que tu gente a distancia está comprometida? ¿Mide su trabajo o solo qué tan visibles son?"
+ },
+ {
+  "id": "w19-r5",
+  "area": "digital",
+  "prompt": "¿Qué mensaje que enviaste esta semana usaba palabras que en realidad no elegiste? ¿Quien lo leyó reconocería tu voz?"
+ },
+ {
+  "id": "w19-r6",
+  "area": "digital",
+  "prompt": "¿Qué expectativa sobre responder fuera de horario estás transmitiendo sin querer? ¿De dónde la aprendiste?"
+ },
+ {
+  "id": "w19-r7",
+  "area": "digital",
+  "prompt": "Mira los últimos tres retos o encargos importantes que asignaste. ¿Cuántos fueron para las personas que ves en persona más seguido?"
+ },
+ {
+  "id": "w20-r1",
+  "area": "change",
+  "prompt": "¿Qué cambio que lanzaste este año ha perdido fuerza en silencio? ¿Qué te ha dicho o mostrado la gente sobre el porqué?"
+ },
+ {
+  "id": "w20-r2",
+  "area": "change",
+  "prompt": "¿Qué gerente de tu equipo está absorbiendo presión desde ambos lados ahora mismo? ¿Qué hiciste esta semana para cargar parte de ella?"
+ },
+ {
+  "id": "w20-r3",
+  "area": "change",
+  "prompt": "¿Qué cambio sigues defendiendo sobre todo porque tú lo impulsaste? ¿Qué te costaría decir que no está funcionando?"
+ },
+ {
+  "id": "w20-r4",
+  "area": "change",
+  "prompt": "Cuando alguien dejó tu equipo, ¿qué dijiste en voz alta sobre esa persona y su trabajo? ¿Qué dijo tu silencio?"
+ },
+ {
+  "id": "w20-r5",
+  "area": "change",
+  "prompt": "¿Dónde está alguien de tu equipo esquivando un cambio en silencio? ¿Qué inquietud legítima podría haber detrás?"
+ },
+ {
+  "id": "w20-r6",
+  "area": "change",
+  "prompt": "¿Qué cambio en tu equipo depende del entusiasmo de una sola persona líder? ¿Qué lo mantendría vivo si se fuera mañana?"
+ },
+ {
+  "id": "w20-r7",
+  "area": "change",
+  "prompt": "¿Qué promesa hiciste durante un cambio difícil que no podías controlar del todo? ¿Cómo la dirías hoy?"
+ },
+ {
+  "id": "w21-r1",
+  "area": "culture",
+  "prompt": "¿Qué aprendió tu integrante más reciente sobre cómo funcionan realmente las cosas aquí en su primera semana? ¿Quién se lo enseñó, y es lo que tú le habrías enseñado?"
+ },
+ {
+  "id": "w21-r2",
+  "area": "culture",
+  "prompt": "Elige uno de los valores declarados de tu equipo. ¿Cuándo fue la última vez que premiaste, o pediste, lo contrario? ¿Alguien más lo notó?"
+ },
+ {
+  "id": "w21-r3",
+  "area": "culture",
+  "prompt": "¿Qué parte de tu equipo ves menos: un turno, una sede o quienes trabajan a distancia? ¿Qué creen sobre el resto del equipo?"
+ },
+ {
+  "id": "w21-r4",
+  "area": "culture",
+  "prompt": "¿Qué ritual del equipo se saltaría la gente en silencio si pudiera? ¿Para qué servía originalmente, y todavía lo cumple?"
+ },
+ {
+  "id": "w21-r5",
+  "area": "culture",
+  "prompt": "Cuando dices que alguien encaja muy bien, ¿qué quieres decir en realidad? ¿Las mismas palabras describirían a alguien muy distinto a ti?"
+ },
+ {
+  "id": "w21-r6",
+  "area": "culture",
+  "prompt": "¿A quién le dejas pasar ciertos comportamientos porque sus resultados son buenos? ¿Qué está aprendiendo el resto del equipo de eso?"
+ },
+ {
+  "id": "w21-r7",
+  "area": "culture",
+  "prompt": "Después del último gran tropiezo de tu equipo, ¿quién habló primero en la siguiente reunión? ¿Qué dejó de decir la gente después?"
+ },
+ {
+  "id": "w22-r1",
+  "area": "presence",
+  "prompt": "¿Qué aprendió de ti el último grupo al que te uniste en tus primeros diez minutos? ¿Qué te habría gustado que aprendiera?"
+ },
+ {
+  "id": "w22-r2",
+  "area": "presence",
+  "prompt": "¿Cómo se ve tu estrés desde afuera: tu cara, tu ritmo, tus mensajes? ¿Quién de tu equipo lo notaría primero?"
+ },
+ {
+  "id": "w22-r3",
+  "area": "presence",
+  "prompt": "Cuando un líder sénior te interrumpe, ¿qué sueles hacer en los siguientes diez segundos? ¿Cómo sonaría responder primero con lo principal?"
+ },
+ {
+  "id": "w22-r4",
+  "area": "presence",
+  "prompt": "¿Hay algún número que compartiste hace poco del que no estás del todo seguro? ¿Qué costaría decirlo ahora en lugar de después?"
+ },
+ {
+  "id": "w22-r5",
+  "area": "presence",
+  "prompt": "En tu última conversación tensa con un cliente o socio, ¿cuánto hablaste antes de nombrar su problema real?"
+ },
+ {
+  "id": "w22-r6",
+  "area": "presence",
+  "prompt": "Si algo detuviera tu operación mañana por la mañana, ¿cuál sería tu primera frase para tu equipo? ¿A quién tendrías que llamar primero?"
+ },
+ {
+  "id": "w22-r7",
+  "area": "presence",
+  "prompt": "Cuando te critican frente a otros, ¿tu primer impulso es defenderte, explicar o desviar? ¿Cómo sonaría la curiosidad tranquila en su lugar?"
+ },
+ {
+  "id": "w23-r1",
+  "area": "feedback",
+  "prompt": "¿Qué reglas no escritas sobre la retroalimentación sigue hoy tu equipo? ¿Una persona nueva las aprendería por lo que dices o por lo que haces?"
+ },
+ {
+  "id": "w23-r2",
+  "area": "feedback",
+  "prompt": "¿Cuál de los gerentes a tu cargo da sobre todo críticas, y cuál sobre todo elogios? ¿En qué has acompañado a cada uno últimamente?"
+ },
+ {
+  "id": "w23-r3",
+  "area": "feedback",
+  "prompt": "¿Cuándo fue la última vez que las personas de tu equipo se dieron retroalimentación útil sin que tú estuvieras presente? ¿Qué lo hizo posible, o qué lo impidió?"
+ },
+ {
+  "id": "w23-r4",
+  "area": "feedback",
+  "prompt": "¿Habrá algo en tu próxima conversación de evaluación que sea noticia para quien lo escuche? ¿Qué conversación necesitas tener antes?"
+ },
+ {
+  "id": "w23-r5",
+  "area": "feedback",
+  "prompt": "Cuando tu equipo dice “todo está bien”, ¿cómo sabes si es verdad? ¿Qué pregunta te daría una respuesta más honesta?"
+ },
+ {
+  "id": "w23-r6",
+  "area": "feedback",
+  "prompt": "¿Cuándo fue la última vez que recibiste retroalimentación difícil frente a otros? ¿Qué aprendió la sala de tu forma de responder?"
+ },
+ {
+  "id": "w23-r7",
+  "area": "feedback",
+  "prompt": "¿Cuáles de tus propios mensajes sobre la retroalimentación pudo la gente llevar demasiado lejos, o no lo suficiente? ¿Cómo lo averiguarías?"
+ },
+ {
+  "id": "w24-r1",
+  "area": "listening",
+  "prompt": "En tu última sesión pensada para escuchar, ¿qué parte del tiempo fuiste tú quien habló? ¿Qué recortarías la próxima vez?"
+ },
+ {
+  "id": "w24-r2",
+  "area": "listening",
+  "prompt": "¿Qué te dijo tu equipo en la última encuesta o ronda de retroalimentación? ¿Podrían nombrar algo que haya cambiado gracias a eso?"
+ },
+ {
+  "id": "w24-r3",
+  "area": "listening",
+  "prompt": "Cuando te enteras de algo sobre el equipo de un gerente por su propia gente, ¿cómo incluyes a ese gerente sin exponer a nadie?"
+ },
+ {
+  "id": "w24-r4",
+  "area": "listening",
+  "prompt": "¿Quiénes, por su horario o ubicación, son los últimos en enterarse de las noticias y los que menos probablemente sean consultados? ¿Cuándo irás a verlos?"
+ },
+ {
+  "id": "w24-r5",
+  "area": "listening",
+  "prompt": "¿Qué voz falta en tu escucha por el idioma, la jerarquía o la costumbre? ¿Qué le facilitaría hablar?"
+ },
+ {
+  "id": "w24-r6",
+  "area": "listening",
+  "prompt": "¿Qué petición escuchaste pero decidiste no aceptar? ¿Las personas que la hicieron llegaron a conocer tu respuesta y tus razones?"
+ },
+ {
+  "id": "w24-r7",
+  "area": "listening",
+  "prompt": "Si mañana una retroalimentación anónima señalara una inquietud grave, ¿sabes exactamente a quién llamar y qué te pide tu política?"
+ },
+ {
+  "id": "w25-r1",
+  "area": "trust",
+  "prompt": "Cuando alguien te dio una opinión honesta este mes, ¿qué pasó con ella? ¿Pudo notarlo por lo que hiciste después?"
+ },
+ {
+  "id": "w25-r2",
+  "area": "trust",
+  "prompt": "¿De qué área se queja más tu equipo? ¿Qué dice tu gente de ella a clientes o colegas cuando tú no estás?"
+ },
+ {
+  "id": "w25-r3",
+  "area": "trust",
+  "prompt": "¿Qué te han contado en confianza tus gerentes últimamente? ¿Alguna vez confirmaste algo a medias por lo que no negaste?"
+ },
+ {
+  "id": "w25-r4",
+  "area": "trust",
+  "prompt": "¿Cuál de los gerentes a tu cargo tiene la confianza más baja en su equipo? ¿Qué has hecho al respecto, además de notarlo?"
+ },
+ {
+  "id": "w25-r5",
+  "area": "trust",
+  "prompt": "¿Qué tranquilidad te han pedido dar que en realidad no puedes garantizar? ¿Cómo sonaría una versión honesta?"
+ },
+ {
+  "id": "w25-r6",
+  "area": "trust",
+  "prompt": "¿Qué grupo de tu organización tiene más razones para desconfiar de la dirección? ¿Qué pequeña promesa podrías cumplirle este mes?"
+ },
+ {
+  "id": "w25-r7",
+  "area": "trust",
+  "prompt": "Si tu organización enfrentara mañana una crisis pública, ¿cómo se enteraría primero tu gente? ¿Cómo te gustaría que se enterara?"
+ },
+ {
+  "id": "w26-r1",
+  "area": "meetings",
+  "prompt": "Mira la última agenda de tu equipo directivo. ¿Qué temas realmente necesitaban a ese grupo y cuáles podría haber resuelto su responsable solo?"
+ },
+ {
+  "id": "w26-r2",
+  "area": "meetings",
+  "prompt": "¿Cuánto tiempo pasa la gente preparándose para presentarte algo? ¿Cuánto de ese tiempo es defensa y no pensamiento útil?"
+ },
+ {
+  "id": "w26-r3",
+  "area": "meetings",
+  "prompt": "En tus reuniones entre sedes o híbridas, ¿qué ubicación habla menos? ¿Es su elección o tu diseño?"
+ },
+ {
+  "id": "w26-r4",
+  "area": "meetings",
+  "prompt": "¿Cuántas horas de reuniones creas para otras personas cada semana? ¿Cuál eliminarías si supieras que a nadie le importaría?"
+ },
+ {
+  "id": "w26-r5",
+  "area": "meetings",
+  "prompt": "¿Cuál de los gerentes a tu cargo dirige reuniones que la gente teme? ¿Alguna vez observaste una, o solo te lo han contado?"
+ },
+ {
+  "id": "w26-r6",
+  "area": "meetings",
+  "prompt": "¿Qué es lo más difícil que tu organización no está diciendo en voz alta? ¿Dónde aparecería si planearas tu próxima gran reunión?"
+ },
+ {
+  "id": "w26-r7",
+  "area": "meetings",
+  "prompt": "En una reunión que presides, ¿qué conducta has permitido que nunca aceptarías en privado? ¿Qué aprendió la sala de eso?"
+ },
+ {
+  "id": "w27-r1",
+  "area": "recognition",
+  "prompt": "Si dejaras de reconocer a la gente durante un mes, ¿alguien de tu equipo seguiría reconociendo a los demás? ¿Qué te dice eso?"
+ },
+ {
+  "id": "w27-r2",
+  "area": "recognition",
+  "prompt": "¿Qué gerente que conoces es el mejor haciendo crecer a su gente? ¿Cuándo fue la última vez que sus propios líderes se lo agradecieron de forma específica?"
+ },
+ {
+  "id": "w27-r3",
+  "area": "recognition",
+  "prompt": "Piensa en un programa de reconocimiento que diriges o usas. ¿A quién premia con facilidad, y quién tendría que esforzarse más para que lo note?"
+ },
+ {
+  "id": "w27-r4",
+  "area": "recognition",
+  "prompt": "Cuando el dinero escasea, ¿qué formas de reconocimiento puedes seguir ofreciendo libremente? ¿Cuáles has usado de verdad este año?"
+ },
+ {
+  "id": "w27-r5",
+  "area": "recognition",
+  "prompt": "¿Qué gerente con quien trabajas casi nunca reconoce a su equipo? ¿Qué creencia podría haber detrás, y alguna vez se lo has preguntado?"
+ },
+ {
+  "id": "w27-r6",
+  "area": "recognition",
+  "prompt": "¿Qué turno, sede o puesto de tu área ves con menos frecuencia? ¿Cómo podría eso influir en el trabajo de quién notas?"
+ },
+ {
+  "id": "w27-r7",
+  "area": "recognition",
+  "prompt": "Si mañana alguien cuestionara en público la justicia del reconocimiento en tu área, ¿qué datos podrías mostrarle? ¿Qué revelarían?"
+ },
+ {
+  "id": "w28-r1",
+  "area": "oneonones",
+  "prompt": "En tu última 1:1 con un gerente que te reporta, ¿cuántos minutos fueron sobre esa persona como líder y no sobre su equipo?"
+ },
+ {
+  "id": "w28-r2",
+  "area": "oneonones",
+  "prompt": "¿Qué llevaste a tu última 1:1 con tu propio jefe? ¿Qué necesitas de esa persona que todavía no le has pedido?"
+ },
+ {
+  "id": "w28-r3",
+  "area": "oneonones",
+  "prompt": "Elige a un gerente que lideras. ¿Cómo suenan de verdad sus 1:1 con su gente? ¿Qué estás suponiendo sin haber preguntado?"
+ },
+ {
+  "id": "w28-r4",
+  "area": "oneonones",
+  "prompt": "Si dejaras tu puesto el próximo mes, ¿quién podría ocupar tu lugar? ¿Cuándo fue la última vez que lo hablaste directamente con esa persona?"
+ },
+ {
+  "id": "w28-r5",
+  "area": "oneonones",
+  "prompt": "Cuando alguien te cuenta algo sobre su jefe, ¿qué haces después? ¿Quien te lo contó se sentiría protegido por eso?"
+ },
+ {
+  "id": "w28-r6",
+  "area": "oneonones",
+  "prompt": "¿Qué líder de tu equipo sería el menos propenso a decirte que está agotado? ¿Qué señales podrías estar pasando por alto?"
+ },
+ {
+  "id": "w28-r7",
+  "area": "oneonones",
+  "prompt": "¿Qué preocupación sobre tu equipo suavizaste u omitiste en una 1:1 con tu jefe? ¿Qué haría falta para plantearla con claridad?"
+ },
+ {
+  "id": "w29-r1",
+  "area": "conflict",
+  "prompt": "Cuando uno de tus gerentes te trajo un conflicto hace poco, ¿lo resolviste tú o lo acompañaste para que lo resolviera? ¿Qué aprendió en cada caso?"
+ },
+ {
+  "id": "w29-r2",
+  "area": "conflict",
+  "prompt": "¿Cómo hablas de un colega con quien chocas cuando no está presente? ¿Qué podría estar copiando tu equipo?"
+ },
+ {
+  "id": "w29-r3",
+  "area": "conflict",
+  "prompt": "¿Por qué recurso compites con otro departamento? ¿Alguna vez comparaste sus casos lado a lado con su líder?"
+ },
+ {
+  "id": "w29-r4",
+  "area": "conflict",
+  "prompt": "¿Qué conflicto a tu alrededor vuelve una y otra vez? ¿Qué tienen en común las últimas tres explosiones, además de las personas?"
+ },
+ {
+  "id": "w29-r5",
+  "area": "conflict",
+  "prompt": "¿Cuándo fue la última vez que no estuviste de acuerdo con tu jefe y no dijiste nada? ¿Qué te costó ese silencio a ti o a tu equipo?"
+ },
+ {
+  "id": "w29-r6",
+  "area": "conflict",
+  "prompt": "¿Cada uno de tus gerentes sabe qué conflictos debe llevar directo a Recursos Humanos? ¿Cuándo hablaste de eso con ellos por última vez?"
+ },
+ {
+  "id": "w29-r7",
+  "area": "conflict",
+  "prompt": "En un conflicto reciente, ¿hacia qué lado te inclinaste antes de escuchar a ambos? ¿Qué hizo que esa persona fuera más fácil de creer?"
+ },
+ {
+  "id": "w30-r1",
+  "area": "digital",
+  "prompt": "¿Adónde va realmente tu equipo para encontrar algo importante? ¿Todos darían la misma respuesta?"
+ },
+ {
+  "id": "w30-r2",
+  "area": "digital",
+  "prompt": "¿Qué tiempo de respuesta en el chat cree tu equipo que esperas? ¿Alguna vez lo dijiste en voz alta, o lo adivinaron?"
+ },
+ {
+  "id": "w30-r3",
+  "area": "digital",
+  "prompt": "¿Qué mensajes de tu equipo esta semana los redactó una IA? ¿Cuáles de ellos debieron escribirse con la voz propia de alguien?"
+ },
+ {
+  "id": "w30-r4",
+  "area": "digital",
+  "prompt": "¿Cuándo fue la última vez que le mandaste un mensaje fuera de horario a alguien que te reporta? ¿Qué querías decir, y qué pudo haber entendido?"
+ },
+ {
+  "id": "w30-r5",
+  "area": "digital",
+  "prompt": "Piensa en una decisión reciente. ¿Cómo se habría enterado de ella, y de sus razones, alguien en otra zona horaria?"
+ },
+ {
+  "id": "w30-r6",
+  "area": "digital",
+  "prompt": "¿Qué escribiste hace poco en un chat privado que te incomodaría ver en una captura de pantalla?"
+ },
+ {
+  "id": "w30-r7",
+  "area": "digital",
+  "prompt": "¿Qué norma del equipo flexibilizas en silencio para la gente de más alto nivel? ¿Qué aprende tu equipo cuando lo ve?"
+ },
+ {
+  "id": "w31-r1",
+  "area": "change",
+  "prompt": "En tu último gran cambio, ¿cuántas horas tuvieron tus gerentes entre escucharlo y explicarlo? ¿Qué necesitaban que no recibieron?"
+ },
+ {
+  "id": "w31-r2",
+  "area": "change",
+  "prompt": "¿Qué gerente de tu equipo transmite los cambios con un encogimiento de hombros o un suspiro? ¿Qué inquietud podría necesitar que lleves arriba?"
+ },
+ {
+  "id": "w31-r3",
+  "area": "change",
+  "prompt": "Si dos equipos se unieron bajo tu liderazgo, ¿la forma de trabajar de quién ha ganado más veces? ¿Era la mejor o solo la del equipo más grande?"
+ },
+ {
+  "id": "w31-r4",
+  "area": "change",
+  "prompt": "Piensa en un cambio que estás planeando ahora. ¿Quién hace el trabajo que afecta, y cuándo verá el diseño por primera vez?"
+ },
+ {
+  "id": "w31-r5",
+  "area": "change",
+  "prompt": "Cuenta los cambios que tu primera línea está absorbiendo este trimestre. ¿Cuál pausarías si tuvieras que elegir hoy?"
+ },
+ {
+  "id": "w31-r6",
+  "area": "change",
+  "prompt": "¿De qué fracaso de cambio pasado todavía bromea tu equipo? ¿Qué haría falta para nombrarlo con honestidad antes de tu próximo lanzamiento?"
+ },
+ {
+  "id": "w31-r7",
+  "area": "change",
+  "prompt": "En un cambio que patrocinas, ¿dónde te ha visto o escuchado la gente este mes? ¿Qué adivinarían sobre tu compromiso?"
+ },
+ {
+  "id": "w32-r1",
+  "area": "culture",
+  "prompt": "¿Qué conducta les pides a tus gerentes que modelen? ¿Cuándo fue la última vez que te vieron hacerla bajo presión?"
+ },
+ {
+  "id": "w32-r2",
+  "area": "culture",
+  "prompt": "¿Qué número de cultura citas más seguido? ¿Qué historia contarían quienes no respondieron?"
+ },
+ {
+  "id": "w32-r3",
+  "area": "culture",
+  "prompt": "¿Qué costumbre de “aquí las cosas son así” viviste en carne propia? ¿Quién sigue pagando el precio?"
+ },
+ {
+  "id": "w32-r4",
+  "area": "culture",
+  "prompt": "Si tu equipo se fusionó o absorbió a otro grupo, ¿qué reglas no escritas siguen siendo distintas? ¿Alguna vez las nombraste en voz alta?"
+ },
+ {
+  "id": "w32-r5",
+  "area": "culture",
+  "prompt": "¿Cuándo fue la última vez que un líder sénior actuó en contra de un valor que anunció? ¿Qué dijiste, y qué dejaste sin decir?"
+ },
+ {
+  "id": "w32-r6",
+  "area": "culture",
+  "prompt": "Si esta semana alguien te trajera una inquietud sobre un líder, ¿sabrías exactamente cómo llevarla a RR. HH.? ¿Qué haría que confiara en el proceso?"
+ },
+ {
+  "id": "w32-r7",
+  "area": "culture",
+  "prompt": "¿Qué valor le pediste a tu equipo que viviera y tú rompiste este mes? ¿Lo asumiste, o esperaste que nadie lo notara?"
+ },
+ {
+  "id": "w33-r1",
+  "area": "presence",
+  "prompt": "Cuando alguien a quien acompañas tiene dificultades frente a un grupo, ¿intervienes o te haces a un lado? ¿Qué aprendería si lo intentara de nuevo mientras tú observas?"
+ },
+ {
+  "id": "w33-r2",
+  "area": "presence",
+  "prompt": "En la última sala donde eras la persona de menor rango, ¿qué sabías que nadie más sabía? ¿Lo dijiste?"
+ },
+ {
+  "id": "w33-r3",
+  "area": "presence",
+  "prompt": "Cuando un par con más antigüedad presiona para saltarse un paso que fijaste, ¿qué sueles hacer? ¿Qué voz se pierde cuando cedes?"
+ },
+ {
+  "id": "w33-r4",
+  "area": "presence",
+  "prompt": "¿En qué plan le estás pidiendo a la gente que crea ahora mismo? ¿Qué podrían comprobar en 90 días para saber si es real?"
+ },
+ {
+  "id": "w33-r5",
+  "area": "presence",
+  "prompt": "Cuando hablas en nombre de tu organización, ¿podrías enumerar a qué puedes comprometerte y a qué no? Intenta escribir ambas listas."
+ },
+ {
+  "id": "w33-r6",
+  "area": "presence",
+  "prompt": "En tu última negociación tensa, ¿cuál era tu límite y lo dijiste con claridad? ¿Qué te tentó a ceder?"
+ },
+ {
+  "id": "w33-r7",
+  "area": "presence",
+  "prompt": "¿Cuándo fue la última vez que callaste mientras se hacía un compromiso que sabías que estaba mal? ¿Qué frase podrías haber dicho?"
+ },
+ {
+  "id": "w34-r1",
+  "area": "conflict",
+  "prompt": "Piensa en una conversación difícil que estás posponiendo. ¿Puedes escribir en una frase el resultado que quieres para esa persona, más una pregunta para escuchar su versión?"
+ },
+ {
+  "id": "w34-r2",
+  "area": "conflict",
+  "prompt": "En tu última conversación difícil, ¿cuántas frases dijiste antes de nombrar el tema real?"
+ },
+ {
+  "id": "w34-r3",
+  "area": "conflict",
+  "prompt": "Cuando alguien llora o se enoja contigo, ¿qué sueles hacer: seguir adelante, retroceder o hacerle lugar? ¿Qué pasa después?"
+ },
+ {
+  "id": "w34-r4",
+  "area": "conflict",
+  "prompt": "Cuando una conversación difícil se desvía hacia la conducta de otra persona o un tema más grande, ¿cómo la traes de vuelta sin descartar el punto?"
+ },
+ {
+  "id": "w34-r5",
+  "area": "conflict",
+  "prompt": "En tu última conversación difícil, ¿quién nombró los próximos pasos, tú o la otra persona? ¿Hoy los describirían igual?"
+ },
+ {
+  "id": "w34-r6",
+  "area": "conflict",
+  "prompt": "¿Qué acuerdo de una conversación difícil pasada nunca revisaste? ¿Cómo sonaría hacer el seguimiento esta semana?"
+ },
+ {
+  "id": "w34-r7",
+  "area": "conflict",
+  "prompt": "¿Cuándo salió mal una de tus conversaciones difíciles? ¿Qué parte te tocaba asumir, y lo dijiste con claridad?"
+ },
+ {
+  "id": "w35-r1",
+  "area": "change",
+  "prompt": "Cuando algo se rompe en el trabajo, ¿qué dices en los primeros diez minutos? ¿Saben las personas cuándo llega tu próxima actualización?"
+ },
+ {
+  "id": "w35-r2",
+  "area": "change",
+  "prompt": "¿Podrías explicar el protocolo de emergencia de tu sitio sin buscarlo? ¿Quién de tu equipo nunca lo ha leído?"
+ },
+ {
+  "id": "w35-r3",
+  "area": "change",
+  "prompt": "¿Cuándo dejaste por última vez que un plazo desplazara una pregunta de seguridad, aunque fuera un momento? ¿Qué harías distinto ahora?"
+ },
+ {
+  "id": "w35-r4",
+  "area": "change",
+  "prompt": "Si hoy llamara a tu equipo un periodista o un cliente asustado, ¿a dónde iría la llamada? ¿Lo sabe todo tu equipo?"
+ },
+ {
+  "id": "w35-r5",
+  "area": "change",
+  "prompt": "En una crisis, ¿quién decide en tu empresa qué se revela y cuándo? ¿Alguna vez le preguntaste cómo funciona?"
+ },
+ {
+  "id": "w35-r6",
+  "area": "change",
+  "prompt": "Si tu equipo recibiera una noticia devastadora mañana, ¿cómo llegaría al programa de asistencia al empleado? ¿Tú conoces el número?"
+ },
+ {
+  "id": "w35-r7",
+  "area": "change",
+  "prompt": "Después de tu último incidente o semana difícil, ¿alguien revisó qué salió bien y qué falló? ¿Qué se le escapó a esa revisión?"
+ },
+ {
+  "id": "w36-r1",
+  "area": "oneonones",
+  "prompt": "¿Quién en tu equipo lidera sin el título, en un turno o en una reunión a la que casi no vas? ¿Qué evidencia tienes más allá de tus impresiones?"
+ },
+ {
+  "id": "w36-r2",
+  "area": "oneonones",
+  "prompt": "Piensa en tu propio primer mes como gerente. ¿Qué te hubiera gustado que alguien te dijera, y se lo has dicho a tu líder más nuevo?"
+ },
+ {
+  "id": "w36-r3",
+  "area": "oneonones",
+  "prompt": "¿Qué has delegado solo de nombre? ¿Cuándo volviste a meterte por última vez, y qué le enseñó eso a esa persona?"
+ },
+ {
+  "id": "w36-r4",
+  "area": "oneonones",
+  "prompt": "¿El nombre de quién has mencionado este trimestre en una sala donde no estaba? ¿Quién de tu equipo no tiene a nadie que haga eso por él o ella?"
+ },
+ {
+  "id": "w36-r5",
+  "area": "oneonones",
+  "prompt": "Si dejaras tu puesto en diez semanas, ¿qué decisiones te seguirían trayendo? ¿Qué podrías empezar a entregar esta semana?"
+ },
+ {
+  "id": "w37-r1",
+  "area": "culture",
+  "prompt": "¿Qué te trajo tu equipo esta semana que podrían haber decidido por su cuenta? ¿Qué les hizo pensar que te necesitaban?"
+ },
+ {
+  "id": "w37-r2",
+  "area": "culture",
+  "prompt": "¿Cuáles reglas de tu equipo escribiste tú solo? ¿Cómo las redactaría el equipo si las escribiera hoy?"
+ },
+ {
+  "id": "w37-r3",
+  "area": "culture",
+  "prompt": "¿Qué rehiciste o ajustaste en silencio después de delegarlo este mes? ¿Estaba realmente mal, o simplemente no era tu estilo?"
+ },
+ {
+  "id": "w37-r4",
+  "area": "culture",
+  "prompt": "Cuando hay desacuerdos en tu equipo, ¿con qué frecuencia acuden primero a ti? ¿Qué has hecho para convertirte en el atajo?"
+ },
+ {
+  "id": "w37-r5",
+  "area": "culture",
+  "prompt": "Si mañana quedaras sin contacto durante tres semanas, ¿qué decisiones se frenarían? ¿Quién podría tomarlas si lo preparas desde ahora?"
+ },
+ {
+  "id": "w38-r1",
+  "area": "trust",
+  "prompt": "Piensa en el líder que eras el pasado enero. ¿Qué diría tu equipo que ha cambiado más? ¿Se lo has preguntado directamente?"
+ },
+ {
+  "id": "w38-r2",
+  "area": "trust",
+  "prompt": "¿Qué hábito esperabas cambiar este año que sigue ahí? ¿Qué le ha costado a tu equipo, y lo has dicho en voz alta?"
+ },
+ {
+  "id": "w38-r3",
+  "area": "trust",
+  "prompt": "¿Quién de tu equipo creció más este año? ¿Sabe que lo notaste, y sabe exactamente qué viste?"
+ },
+ {
+  "id": "w38-r4",
+  "area": "trust",
+  "prompt": "De todo lo que practicaste este año, ¿qué uno o dos hábitos marcaron la mayor diferencia? ¿Cuál querría más tu equipo que mantengas?"
+ },
+ {
+  "id": "w38-r5",
+  "area": "trust",
+  "prompt": "¿Quién te ayudó a ser mejor líder este año? ¿A qué líder más nuevo podrías ayudar de la misma forma el próximo año?"
+ }
+]
